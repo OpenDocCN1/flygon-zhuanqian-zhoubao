@@ -59,7 +59,7 @@ def process(path):
             new_lines.insert(title_idx + 1, '作者：龙哥')
             changed = True
 
-    # 把开头自我介绍里的“我是 XX”改为“我是龙哥”（标题后前20行内）
+    # 把开头自我介绍里的“我是 XX”改为“我是 XXX”（标题后前20行内）
     if title_idx is not None:
         j = title_idx + 1
         scanned = 0

@@ -22,7 +22,7 @@ LangGPT 知识库入口： http://feishu.langgpt.ai/
 
 ![](img/zhuanqian_24db3f4cbde725d740b72f06470c3a2a.png)
 
-Hello 各位好，我是龙哥，感谢 AIGCLink 给到这次交流的机会，很高兴和大家聊聊提示词的话题。
+Hello 各位好，我是 XXX，感谢 AIGCLink 给到这次交流的机会，很高兴和大家聊聊提示词的话题。
 
 ![](img/zhuanqian_79f1c4798b21c987f4ea0b4efb8397f1.png)
 
@@ -30,7 +30,7 @@ Hello 各位好，我是龙哥，感谢 AIGCLink 给到这次交流的机会，�
 
 ![](img/zhuanqian_035ce8298d4c5b1a74f7a81dc78a2807.png)
 
-先做个简单自我介绍，我是龙哥，大家叫我江树即可。正职是算法工程师，业余一直钻研并分享提示词相关的方法论。
+先做个简单自我介绍，我是 XXX，大家叫我江树即可。正职是算法工程师，业余一直钻研并分享提示词相关的方法论。
 
 ![](img/zhuanqian_7a4426a4205c789a76bd658be2f1f048.png)
 
