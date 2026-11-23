@@ -1,6 +1,6 @@
 # 切入AI代写细分赛道收入5W的复盘
 
-> 来源：[https://ai.feishu.cn/docx/FPwCdVwWXoTeQkxRXSPcynkQnvh](https://ai.feishu.cn/docx/FPwCdVwWXoTeQkxRXSPcynkQnvh)
+> 来源：[https://zx3ho4k4t3x.feishu.cn/docx/FPwCdVwWXoTeQkxRXSPcynkQnvh](https://zx3ho4k4t3x.feishu.cn/docx/FPwCdVwWXoTeQkxRXSPcynkQnvh)
 
 # 一、花雨碎碎念
 
