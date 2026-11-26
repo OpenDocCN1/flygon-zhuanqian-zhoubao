@@ -1,6 +1,6 @@
 # 首个付费RPA案例：船期数据自动抓取，实战分享与收入复盘
 
-大家好，我是Rovy，长期潜心于RPA与智能体落地应用。此次完成了人生中首个收费自动化任务，核心是围绕船期信息打造一套自动采集方案。整个开发周期大约30天，客户验收通过，实际收入920元，同步拿下影刀高级开发者证书。现将全过程复盘如下，供同行参考。
+大家好，我是XXX，长期潜心于RPA与智能体落地应用。此次完成了人生中首个收费自动化任务，核心是围绕船期信息打造一套自动采集方案。整个开发周期大约30天，客户验收通过，实际收入920元，同步拿下影刀高级开发者证书。现将全过程复盘如下，供同行参考。
 
 ---
 
@@ -151,7 +151,6 @@ PETREL ARROW
 
 ```
 给出捕获这个元素下面元素值的xpath路径【/html/body/div[13]/div[2]/div/div[4]/div/div[1]/div[1]/table/tbody/tr[6]/th[2]】
-
 
 【&lt;tr&gt;                                                                                                                                                                                                                                              &lt;th&gt;船长：&lt;/th&gt;                                                                                                                                                                                                                               &lt;td id=&quot;si__length&quot; title=&quot;200米&quot;&gt;200米&lt;/td&gt;                                                                                                                                                                                                                                 &lt;th class=&quot;xh-highlight&quot;&gt;目的地：&lt;/th&gt;                                                                                                                                                                                                                             &lt;td id=&quot;si_dest&quot; title=&quot;PECHY&quot; class=&quot;&quot;&gt;PECHY&lt;/td&gt;                                                                                                                                                                                                                    &lt;/tr&gt;】
 ```

@@ -4,7 +4,7 @@
 
 # 先说说为什么要做这个工具
 
-你好，我是tiger，主打智能体落地实践，目标是把n8n玩透，带一万人进入智能体时代。
+你好，我是XXX，主打智能体落地实践，目标是把n8n玩透，带一万人进入智能体时代。
 
 我的本职工作是项目经理，简单说就是在各种🛰️群里跟进问题进度，掌握项目动态。
 
@@ -372,7 +372,7 @@ GitHub Pages 是 GitHub 提供的一项静态网站托管服务，允许您直�
 
 ## 第七个节点：通过HTTP请求部署到GitHub Pages
 
-URL：https://api.github.com/repos/fanwenzhu/tigerAI-blog/contents/static/{{$items('配置群聊参数')[0].json.group_name}}-wechat-daily-report-{{$now.format('yyyy-MM-dd')}}.html
+URL：https://api.github.com/repos/fanwenzhu/XXXAI-blog/contents/static/{{$items('配置群聊参数')[0].json.group_name}}-wechat-daily-report-{{$now.format('yyyy-MM-dd')}}.html
 
 ![](img/1c158c7019128d3694ab448397b6fe48.png)
 
@@ -392,13 +392,13 @@ URL：https://api.github.com/repos/fanwenzhu/tigerAI-blog/contents/static/{{$ite
 
 ![](img/741d38a15afbcc11cd658ed4d75cf465.png)![](img/98063e8cfaaefe6dd1f95c44f4a8ae82.png)
 
-主流程文件：[微信群聊主工作流（tigerAI）.json](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/AShbbOUqYoEiyOxpUHqcw6qrnWh)
+主流程文件：[微信群聊主工作流（XXXAI）.json](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/AShbbOUqYoEiyOxpUHqcw6qrnWh)
 
 ## 子流程搭建
 
 ![](img/552b270111a657d27c4c8303c4c7f1ca.png)![](img/1bef79f4bb0ba3d3c1bb3e335cf22f96.png)
 
-子流程文件：[微信群聊子工作流（tigerAI）.json](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/WleGbrmXRoQz2KxxeouczZ73nQg)
+子流程文件：[微信群聊子工作流（XXXAI）.json](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/WleGbrmXRoQz2KxxeouczZ73nQg)
 
 整套方案采用“主流程 + 子流程”结构，目的是让后期维护更轻松、运行更快速、模块更好复用。
 

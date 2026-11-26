@@ -2,7 +2,7 @@
 
 > 来源：[https://fdbs3cqzmm.feishu.cn/docx/BqE1dJwvkoNXcPxbcTLcp7DMnPb](https://fdbs3cqzmm.feishu.cn/docx/BqE1dJwvkoNXcPxbcTLcp7DMnPb)
 
-> 你好，我是方可乐。
+> 你好，我是XXX。
 
 > 一名 30 岁以上的程序员，长期钻研 AI 编程。借助 Cursor 等工具，已经交付过一百多个微型产品，涵盖在线网站（计划做到 500 个）、浏览器扩展、🛰️小程序、AI 智能体，以及基于检索增强生成的知识库系统。
 

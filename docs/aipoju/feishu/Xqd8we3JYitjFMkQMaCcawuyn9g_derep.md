@@ -2,7 +2,7 @@
 
 来源：https://svox0dxsvym.feishu.cn/docx/ZkdpdBtxZocTRfxVuCucJbV5nGh
 
-我是龙哥，长期研究自动化流程与AI应用，专注分享RPA、智能体及编程类提效方法。
+我是XXX，长期研究自动化流程与AI应用，专注分享RPA、智能体及编程类提效方法。
 
 ## 场景痛点
 

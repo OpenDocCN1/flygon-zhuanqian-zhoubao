@@ -562,4 +562,4 @@ The students ~~completed~~ **finished** their assignment before the deadline.
 
 学会使用这些工具，不是为了跟风，而是在为未来的自己积累能力。好的工具永远不会取代思考，它只会让你的思考拥有更高的维度、更深的洞察、更暖的人文关怀。
 
-我是「云中江树」，持续为你分享AI工具、使用方法与观点。
+我是XXX，持续为你分享AI工具、使用方法与观点。

@@ -2,7 +2,7 @@
 
 > 来源：[https://rvfdqgohv5q.feishu.cn/docx/QHCudVLmSoPWEZxpMS9cQg55ndg](https://rvfdqgohv5q.feishu.cn/docx/QHCudVLmSoPWEZxpMS9cQg55ndg)
 
-各位好，我是林月半子，正在上手 Codex。用 AI 出图现在挺普遍，我也封装了个生图 Skill，在 Codex 里一句话就能生成一张封面图。
+各位好，我是XXX，正在上手 Codex。用 AI 出图现在挺普遍，我也封装了个生图 Skill，在 Codex 里一句话就能生成一张封面图。
 
 不过实际用起来，你可能碰到过这类困境：AI 出的图通常需要反复调整。v1 改排版，v2 换穿搭，v3 调配饰……等到第五版，翻回聊天记录，早就分不清哪张图对应哪句指令了。
 
@@ -43,8 +43,6 @@
 所有内容——画布状态、图片版本、批注记录——都用 SQLite 写进本地磁盘。关掉 Codex 再打开，之前的工作还在。它不是那种浏览器刷新一下就消失的临时小玩意儿。
 
 **第三层：批注流程。**
-
-这是灵魂部分。画布顶部有一排按钮：「批注」「备注」「复制批注指令」「提交给 Codex」。你在图上画圈、加文字，点一下「提交给 Codex」，系统就会把批注转成一条结构化指令，直接发给 Codex 执行。
 
 ![](img/4d5477b5c55b3a2d8d6c67c4377e08c2.png)
 

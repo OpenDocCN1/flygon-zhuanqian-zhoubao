@@ -1,8 +1,8 @@
-# 信息管理实战：小七姐亲测工具与方法
+# 信息管理实战：XXX亲测工具与方法
 
 > 来源：[https://vxc3hj17dym.feishu.cn/docx/MnD5d9fhDoPg2hxo3dYc5lqMnXc](https://vxc3hj17dym.feishu.cn/docx/MnD5d9fhDoPg2hxo3dYc5lqMnXc)
 
-> 作者：[**小七姐**](https://vxc3hj17dym.feishu.cn/wiki/RxnSw84QIiC63KkBrofc2altnuf)**         **免费知识星球：[**Prompt 星球**](https://t.zsxq.com/15KhQ0RE7)
+> 作者：[**XXX**](https://vxc3hj17dym.feishu.cn/wiki/RxnSw84QIiC63KkBrofc2altnuf)**         **免费知识星球：[**Prompt 星球**](https://t.zsxq.com/15KhQ0RE7)
 
 不少读者私信我，想知道我日常都靠哪些工具来管理信息。下面这篇就是我实战过后总结的实用清单与方法论。全文以“拎得清、看得到、想得起、用得上”四个核心原则为骨架，把信息甄别、知识体系搭建、灵感捕捉和内容创作串起来，帮你快速理清这些工具的使用方式。
 
@@ -324,8 +324,6 @@
 
 ![](img/13444a9819f0b348bab586982d36d884.png)
 
-本文是直播的文字稿，直播回放请自行在B站搜索：万能的小七姐-工具箱大揭秘
+本文是直播的文字稿，直播回放请自行在B站搜索：万能的XXX-工具箱大揭秘
 
-> 我是小七姐，正在研究如何用 AI 搭建高效的 PKM（知识管理体系）和赋能元能力
-
-> 感兴趣的朋友欢迎加我🛰️交流学习：se7en319
+> 我是XXX，正在研究如何用 AI 搭建高效的 PKM（知识管理体系）和赋能元能力

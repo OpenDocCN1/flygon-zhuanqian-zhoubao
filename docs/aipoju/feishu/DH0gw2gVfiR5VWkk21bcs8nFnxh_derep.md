@@ -202,7 +202,6 @@ async def main(args):
     SuSaiBlankSi_Init= key_value.get(&quot;SuSaiBlankSi&quot;, 0)
     SuSaiStarSi_Init =  key_value.get(&quot;SuSaiStarSi&quot;, 0)
 
-
     HaiBinFreeData_Init = key_value.get(&quot;HaiBinFreeData&quot;, 0)
     HaiBin10Data_Init = key_value.get(&quot;HaiBin10Data&quot;, 0)
     HaiBin39Data_Init = key_value.get(&quot;HaiBin39Data&quot;, 0)
@@ -372,8 +371,6 @@ def myCount(KangHaoData,SusaiData,HaibinData,has_kanghao,has_haibin,has_susai):
         print(f&quot;Fields解析失败: {e}&quot;)
         key_value = {}
 
-
-
     KangHaoFreeData_Init = key_value.get(&quot;KangHaoFreeData&quot;, 0)
     KangHao10Data_Init = key_value.get(&quot;KangHao10Data&quot;, 0)
     KangHao39Data_Init = key_value.get(&quot;KangHao39Data&quot;, 0)
@@ -387,8 +384,6 @@ def myCount(KangHaoData,SusaiData,HaibinData,has_kanghao,has_haibin,has_susai):
     KangHaoBlankSi_Init= key_value.get(&quot;KangHaoBlankSi&quot;, 0)
     KangHaoStarSi_Init =  key_value.get(&quot;KangHaoStarSi&quot;, 0)
 
-
-
     SuSaiFreeData_Init = key_value.get(&quot;SuSaiFreeData&quot;, 0)
     SuSai10Data_Init = key_value.get(&quot;SuSai10Data&quot;, 0)
     SuSai39Data_Init = key_value.get(&quot;SuSai39Data&quot;, 0)
@@ -401,7 +396,6 @@ def myCount(KangHaoData,SusaiData,HaibinData,has_kanghao,has_haibin,has_susai):
     SuSaiWeizhiFufeiSi_Init = key_value.get(&quot;SuSaiWeizhiFufeiSi&quot;, 0)
     SuSaiBlankSi_Init= key_value.get(&quot;SuSaiBlankSi&quot;, 0)
     SuSaiStarSi_Init =  key_value.get(&quot;SuSaiStarSi&quot;, 0)
-
 
     HaiBinFreeData_Init = key_value.get(&quot;HaiBinFreeData&quot;, 0)
     HaiBin10Data_Init = key_value.get(&quot;HaiBin10Data&quot;, 0)
@@ -735,8 +729,6 @@ BJ Fogg在《Tiny Habits》（《福格行为模型》）里有一句名言：Pe
 总之就是给自己正反馈，永远不让自己感到挫折，不让自己难受，这样才能保持持续改变的动力。
 
 # 结语
-
-特别感谢龙哥，我时常看到他的辛苦，没有他就没有这个赚钱的生态。
 
 感谢赚钱里的众多同事，正是他们营造的积极向上的氛围，让我感受到了极大的温暖。
 

@@ -2,7 +2,7 @@
 
 > 来源：[https://mailabmarket.feishu.cn/docx/MvScdmPpjo9uBPxRLy4c19Q8nbe](https://mailabmarket.feishu.cn/docx/MvScdmPpjo9uBPxRLy4c19Q8nbe)
 
-各位好，我是明鉴，一名实战沉淀一年半的赚钱探索者。
+各位好，我是XXX，一名实战沉淀一年半的赚钱探索者。
 
 职业路径从 RPA 起步，现已成长为 AI 智能体出海获客公司的首席产品官，曾多次担任赚钱 RPA 训练营教练，策划过多场线下交流，服务过数十支不同规模的客户团队。
 
@@ -496,5 +496,3 @@ async def main(args: Args) -&gt; Output:
 两种方法的本质相同：**都通过 Coze 中的“xhs_note_detail”插件获取📕笔记的全部信息，**并以 JSON 格式输出，再借助多维表格中的“信息提取”字段捷径提取关键信息。
 
 这样一来，在做📕账号对标拆解环节时，就能快速、精准、细致地完成分析，效率直接拉满。
-
-特别感谢龙哥，感谢赚钱！

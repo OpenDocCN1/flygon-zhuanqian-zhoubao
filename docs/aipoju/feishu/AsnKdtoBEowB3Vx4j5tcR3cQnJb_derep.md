@@ -2,7 +2,7 @@
 
 > 来源：[https://drwnsc5veu.feishu.cn/docx/AsnKdtoBEowB3Vx4j5tcR3cQnJb](https://drwnsc5veu.feishu.cn/docx/AsnKdtoBEowB3Vx4j5tcR3cQnJb)
 
-各位好，我是云中江树。
+各位好，我是XXX。
 
 有没有想过让电脑听懂人话？三分钟之内，我在Mac上用AI完成了十个B站视频的下载、五篇英文论文的翻译，还启动了一款早已找不到图标的软件——这就是Claude Code联手终端工具的实际效果。
 

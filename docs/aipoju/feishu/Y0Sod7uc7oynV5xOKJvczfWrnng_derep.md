@@ -1,6 +1,6 @@
 # RPA批量生产生僻字图，📕商单变现全流程（附工具包）
 
-大家好，我是大胡子，长期专注于RPA实战与落地，目前已打磨70余款商业化机器人（累计超100个RPA项目）。
+大家好，我是XXX，长期专注于RPA实战与落地，目前已打磨70余款商业化机器人（累计超100个RPA项目）。
 
 这次要拆解的是近期在📕很火的【生僻字】图片项目。同样的玩法，也完全适用于视频号和抖音。核心思路是用RPA实现批量量产，搭建账号矩阵。下面我把完整步骤拆解给大家：启动RPA机器人后，它会逐行读取Excel，把生僻字自动转成图片并保存到本地文件夹。
 
@@ -173,7 +173,6 @@ class PowerPointEditor:
         if self.ppt_app:
             self.ppt_app.Quit()
             del self.ppt_app
-
 
 #ppt_path = r&quot;E:\workspace\rpa\影刀\生僻字\temp.pptx&quot;
 #output_path = r&quot;E:\workspace\rpa\影刀\生僻字\output_png&quot;

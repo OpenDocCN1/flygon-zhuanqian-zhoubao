@@ -438,7 +438,6 @@ const endTimeUTC = DateTime.now().setZone(&#x27;utc&#x27;);
 // 计算筛选的开始时间点
 const startTimeUTC = endTimeUTC.minus({ days: daysAgo });
 
-
 // --- 3. 获取、筛选并格式化数据 ---
 const allItems = $input.all();
 

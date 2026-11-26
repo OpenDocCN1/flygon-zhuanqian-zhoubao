@@ -1,6 +1,6 @@
 # K2.5 + OpenClaw：部署与 Discord 远控指南
 
-各位好，我是甲木。刚刷到 X 平台消息，OpenClaw 官方建议把 Kimi 2.5 接入 Clawdbot，我当晚就赶紧整理了这份实操教程。
+各位好，我是XXX。刚刷到 X 平台消息，OpenClaw 官方建议把 Kimi 2.5 接入 Clawdbot，我当晚就赶紧整理了这份实操教程。
 
 ![](img/9b2bc280d30993886b1c17c857950b80.png)
 

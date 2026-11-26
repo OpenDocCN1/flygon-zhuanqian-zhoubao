@@ -2,7 +2,7 @@
 
 > 来源：[https://metafengai.feishu.cn/docx/Fm47dhmD5oclZExCXdCc8JQPnXf](https://metafengai.feishu.cn/docx/Fm47dhmD5oclZExCXdCc8JQPnXf)
 
-嗨，大家好，我是元峰。欢迎来到 AI 赚钱社群。
+嗨，大家好，我是XXX。欢迎来到 AI 赚钱社群。
 
 最近应“AI 赚钱”官方邀请，我给社群朋友们做了一场《Sora 2 深度实战与案例拆解》的线上分享。这是我头一回把 Sora 的实战经验整理成一套完整的课件——说实话，这个点子酝酿好久了，一直拖着没动，趁着这次机会终于把 PPT “逼”出来了。
 

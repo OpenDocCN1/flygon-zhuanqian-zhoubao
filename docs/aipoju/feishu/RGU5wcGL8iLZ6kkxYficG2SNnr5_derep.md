@@ -2,7 +2,7 @@
 
 来源：https://dxr9qmoialm.feishu.cn/docx/SnredfvrboHvaKxHqWRcAzzanns
 
-各位好，我是俊哥。加入赚钱行动家社群也将近两个月。此前在字节跳动等头部互联网企业任职，并在国资央企累计了十五年以上的互联网与云计算从业经验，涵盖 IaaS、PaaS、SaaS、公有云、混合云、容器、微服务以及人工智能应用等方向。目前专注于 AI 企业培训、AI 编程及出海落地，希望将 AI 真正落地，赋能有需要的客户，实现降本增效。
+各位好，我是XXX。加入赚钱行动家社群也将近两个月。此前在字节跳动等头部互联网企业任职，并在国资央企累计了十五年以上的互联网与云计算从业经验，涵盖 IaaS、PaaS、SaaS、公有云、混合云、容器、微服务以及人工智能应用等方向。目前专注于 AI 企业培训、AI 编程及出海落地，希望将 AI 真正落地，赋能有需要的客户，实现降本增效。
 
 今天继续分享实操干货。本人技术出身，属于内向型人格，最近因一些私人事情情绪有些低落，幸好有龙哥及时帮我做心理疏导，特此感谢龙哥与赚钱社群，也让我更坚定了继续前行的决心，在这个时代遇到贵人实属不易。
 
@@ -194,7 +194,7 @@ claude mcp remove &quot;playwright&quot; -s user
 
 ![](img/b188dbb60ef3961c0c335816f01e0864.png)
 
-[俊哥AI的抖音 - 抖音_2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/MhqfbL2GXorcinxrjdvcRSRgnmc)
+[XXXAI的抖音 - 抖音_2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/MhqfbL2GXorcinxrjdvcRSRgnmc)
 
 ![](img/c9b14789b3f8f907b05cdcd1fa8b45dd.png)
 

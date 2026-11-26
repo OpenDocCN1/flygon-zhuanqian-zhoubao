@@ -2,7 +2,7 @@
 
 > 来源：[https://xcnpidz82m12.feishu.cn/docx/OyPmdpb7eobuasxrf8fc7TyPnYd](https://xcnpidz82m12.feishu.cn/docx/OyPmdpb7eobuasxrf8fc7TyPnYd)
 
-> 你好，我是书文，AI绘画和视频领域的实践者。
+> 你好，我是XXX，AI绘画和视频领域的实践者。
 
 > 摄影行业十年，2024年起转向AI绘画与AI视频，专注微课视频制作。离职后全身心投入AI，靠商业订单突破六位数，目前微课视频零退单。
 

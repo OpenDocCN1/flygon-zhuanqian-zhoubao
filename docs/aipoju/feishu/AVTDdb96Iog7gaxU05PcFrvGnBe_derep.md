@@ -1,6 +1,6 @@
 # AI建筑设计快速上手：线稿秒变彩图，三步搞定效果图
 
-大家好，我是吴东子。
+大家好，我是XXX。
 
 简单来说，AI建筑设计就是利用AI绘画程序，将只有黑白线条的建筑草图，转化为丰富多彩的逼真渲染图。
 
@@ -372,7 +372,7 @@ Lora:Delfino _ Plaza
 此外，我们还整理了一份室内设计提示词分类表，撰写时可供参考。
 
 ![](img/0891909f81082da718b7c67ca5123bbd.png)
-[吴东子的建筑设计关键词分类查询](https://ry5hwpuf7b.feishu.cn/sheets/EMsjsHPNahgSIhtmLnEcAj5dnld?from=from_copylink)
+[XXX的建筑设计关键词分类查询](https://ry5hwpuf7b.feishu.cn/sheets/EMsjsHPNahgSIhtmLnEcAj5dnld?from=from_copylink)
 
 #### 末世废土：
 
@@ -454,12 +454,12 @@ Lora:<Lora:lwpm-v0.1P:1>
 
 文中包含了我之前发布的全部文章，后续也会持续更新实用的 AI 实操内容。
 
-我是吴东子，以大白话方式分享可落地的 AI 内容，我们下期文章再见！
+我是XXX，以大白话方式分享可落地的 AI 内容，我们下期文章再见！
 
 网盘链接：https://pan.baidu.com/s/1ykkDLluXc_E9cC7_tK7Gwg?pwd=wdz6
 
 提取码：wdz6
 
-室内设计关键词查询：[吴东子的建筑设计关键词分类查询](https://ry5hwpuf7b.feishu.cn/sheets/EMsjsHPNahgSIhtmLnEcAj5dnld?from=from_copylink)
+室内设计关键词查询：[XXX的建筑设计关键词分类查询](https://ry5hwpuf7b.feishu.cn/sheets/EMsjsHPNahgSIhtmLnEcAj5dnld?from=from_copylink)
 
-吴东子AI账号简介：https://ry5hwpuf7b.feishu.cn/wiki/space/7283841978071072772?ccm_open_type=lark_wiki_spaceLink
+XXXAI账号简介：https://ry5hwpuf7b.feishu.cn/wiki/space/7283841978071072772?ccm_open_type=lark_wiki_spaceLink

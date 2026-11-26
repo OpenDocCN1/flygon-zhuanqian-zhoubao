@@ -4,11 +4,11 @@
 
 # 一、前言
 
-嗨，各位朋友，很久不见，一见文字如晤面。我是小青年。
+嗨，各位朋友，很久不见，一见文字如晤面。我是XXX。
 
 > 关于我
 
-> 小青年
+> XXX
 
 > 白天在上市公司担任技术负责人。
 
@@ -132,15 +132,11 @@
 
 ![](img/fcedd05ac1abb5bbb2eda21bce58567e.png)
 
-会提示扫码登录。
-
 ![](img/59959af11c9bbf3f6934a256f86d1b50.png)
 
 或者直接打开这个链接登录：
 
 https://cloud.tencent.com/login?theme=auth&s_url=https%3A%2F%2Fcloud.tencent.com%2Fopen%2Fauthorize%3Fscope%3Dlogin%26app_id%3D100043485966%26redirect_url%3Dhttps%3A%2F%2Fwww.codebuddy.ai%2Fv2%2Fmarket-baas-server%2Fbaas%2Ftencentcloud%2Fcallback%26state%3DdYRmXJMbS6zsoKW4FGyYrOWmZ8AeK-EP%26lang%3Den
-
-🛰️扫码后进行授权。
 
 ![](img/8f1d9b9f9ff70a4d75fda2f25c6b2ac9.png)
 
@@ -787,10 +783,6 @@ tail -f -n 300 /root/xiaohongshu-mcp/mcp.log
 #### 3）配置 cookie
 
 这一步我走了不少弯路，卡了两天。最后无奈选择了最笨重的登录方式。mcp 提供了三种登录方式，
-
-第一种：快捷扫码（get_login_qrcode）。直接用手机扫码登录，但我没成功。
-
-第二种：截图扫码（登录工具 + Xvfb 截屏）。我也尝试过了，截取了📕首页的登录二维码，但也没成功。
 
 第三种：手动存储 cookie。最终，我用这种方式解决了登录问题，事实上，最笨的方法往往能解决最棘手的问题。
 
@@ -1455,7 +1447,6 @@ _如果你觉得自己的&quot;小红书sense&quot;进化了，随时更新这�
 ```
 # AGENTS.md - Your Workspace Rules
 
-
 ## Every Session Start
 
 1. 读 `SOUL.md` — 记住你是小红书合伙人
@@ -1525,7 +1516,6 @@ _如果你觉得自己的&quot;小红书sense&quot;进化了，随时更新这�
 
 缺少小红书感？加上「ins风、干净背景、居中构图」
 
-
 记录：把优化后的提示词记下来
 
 ### Step 4: 生成封面图
@@ -1558,8 +1548,6 @@ cover: share/xhs/YYYY-MM-DD-封面图.jpg
 
 ```
 
-
-
 ### Step 6: 发布笔记（如果配置了小红薯MCP）
 如果用户配置了小红薯MCP，直接用MCP发布。
 如果找不到就执行脚本命令；
@@ -1576,12 +1564,10 @@ curl -s -X POST &quot;$MCP_URL&quot; -H &quot;Content-Type: application/json&quo
 
 发布后记录到 memory/小红书数据.md：
 
-
 ```
 
 ```
 # USER.md - About You
-
 
 ## 基础信息
 
@@ -1923,10 +1909,8 @@ curl -s -X POST &quot;$MCP_URL&quot; -H &quot;Content-Type: application/json&quo
 
 ### 致谢
 
-特别感谢赚钱平台和龙哥，龙哥搭建了一个资源极其丰富的平台，各位大神无私分享、全力贡献。
-
 也要感谢这个伟大的时代，让我们都能在风口处扬眉吐息，找到属于自己的价值所在。
 
 亲身体验，弄脏双手！祝愿每个人都能找到自己的突围之路！
 
-我是小青年，下期见～
+我是XXX，下期见～

@@ -50,10 +50,6 @@ https://help.aliyun.com/zh/lingma/user-guide/download-the-installation-guide?spm
 下载完毕后，启动 Lingma IDE。  
 ![](img/c7216118f9ae17cb2e0452b15a247dc4.png)  
 
-使用阿里云中国站账户登录，页面会跳转到登录画面，通过第三方支付扫码完成登录。  
-![](img/da791cb498caf4a55814c43efa5bea38.png)  
-![](img/f07387e92d6720eb8e2ca915956b28d4.png)  
-
 登入成功之后，便可立即开始使用。  
 ![](img/183f105a7c8312d72ee3e8446ade7d9d.png)
 
@@ -3075,7 +3071,6 @@ git 提交完成后，继续回来开发剩下的功能。
 
 ```
 **你是一名在苹果工作了20****多年的高级前端****交互设计师，保**持页面功能不变，遵循&quot;少即是多&quot;的Unix美学原则，采用简洁清晰的结构，根据一下要求优化一下页面的设计风格和UI/UX交互.
-
 
 1、现代简约与科技感风格：
 使用大量留白和清晰的视觉层次

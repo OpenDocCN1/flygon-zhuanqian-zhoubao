@@ -2,7 +2,7 @@
 
 > 来源：[https://drwnsc5veu.feishu.cn/docx/C9AOdmoZ6oQGCLxwyAYcGmNHnag](https://drwnsc5veu.feishu.cn/docx/C9AOdmoZ6oQGCLxwyAYcGmNHnag)
 
-你好，我是小林。最近花了半个月时间游学，拜访了多位编程和人工智能领域的前沿专家。本文汇集了我的思考、案例拆解和未来判断，全部来自一线实战经验。
+你好，我是XXX。最近花了半个月时间游学，拜访了多位编程和人工智能领域的前沿专家。本文汇集了我的思考、案例拆解和未来判断，全部来自一线实战经验。
 
 ## 一、AI 编程的深度思考
 
@@ -831,7 +831,6 @@ console.log(a - b);
    - `-` 运算符只能用于数字运算。
    - JavaScript会尝试将字符串 `5` 转换为数字（得到 `5`），然后执行减法，结果为 `3`。
 
-
 ### 示例代码与输出
 ```javascript
 
@@ -844,7 +843,6 @@ console.log(a + b); // 输出：52（字符串拼接）
 console.log(a - b); // 输出：3（数字减法）
 
 ```
-
 
 ### 答案解释
 1. **加法结果 `52`**：

@@ -2,7 +2,7 @@
 
 > 来源：[https://r1t27dy36n4.feishu.cn/docx/URv3dcphioook9x1zgickqVmnSb](https://r1t27dy36n4.feishu.cn/docx/URv3dcphioook9x1zgickqVmnSb)
 
-各位好，我是马克。简单聊聊我的经历：
+各位好，我是XXX。简单聊聊我的经历：
 
 > 专注短视频自媒体的AI博主  
 > 抖音单平台首月涨粉破两万  
@@ -1016,8 +1016,6 @@ https://github.com/jianchang512/ChatTTS-ui
 > 第一次发布视频是没有原创按钮的，多发几条就会出现，后期出现原创按钮后，可以将之前的视频补上原创的
 
 ### 2、视频号发布（电脑端）
-
-#### 1）登录网址，🛰️扫码登录
 
 视频号电脑网址：https://channels.weixin.qq.com/
 

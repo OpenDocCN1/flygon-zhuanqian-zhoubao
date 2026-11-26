@@ -2,7 +2,7 @@
 
 > 来源：[https://a0e3bazi4ho.feishu.cn/docx/NFo1dk4GkoDwfyx2j4Cc9UNznje](https://a0e3bazi4ho.feishu.cn/docx/NFo1dk4GkoDwfyx2j4Cc9UNznje)
 
-你好，我是子奕。长期专注智能体效率提升与👸号商业变现，同时也是机械工业出版社《DeepSeek超简单入门》的作者。
+你好，我是XXX。长期专注智能体效率提升与👸号商业变现，同时也是机械工业出版社《DeepSeek超简单入门》的作者。
 
 ## 先说原因：为什么要搭这套系统
 
@@ -73,8 +73,6 @@
 2. 打开 WorkBuddy，进入「连接器」页面。
 
 3. 找到「飞书」连接器，点击「授权」。
-
-4. 用飞书扫码登录，授权 WorkBuddy 访问你的飞书账号。
 
 5. 授权成功后，WorkBuddy 会自动安装 lark-cli 等命令行工具，后续解析飞书表格 URL、同步记录都会用到。
 
@@ -303,13 +301,7 @@ http://localhost:3000/dash/accounts
 
 1. 点击「添加账号」按钮。
 
-2. 会弹出一个二维码。
-
 3. 用🛰️扫一扫，授权登录。
-
-> ⚠️ 提醒：🛰️读书账号的登录态没有固定过期时间，一般几天左右。如果发现文章不更新了，回到这个页面重新扫码登录。
-
-wewe-rss 是通过🛰️读书账号间接获取👸号文章的。🛰️读书和🛰️👸号是互通的，你在🛰️读书里能订阅的👸号，wewe-rss 就能帮你监控。所以扫码时一定要使用能正常登录🛰️读书的那个🛰️号。
 
 ### 4.3 添加👸号
 
@@ -396,8 +388,6 @@ pip install pandas requests beautifulsoup4 openpyxl lxml
 ```
 pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pandas requests beautifulsoup4 openpyxl lxml
 ```
-
-> 📝 备注：若你正在使用 WorkBuddy 自带的 Python 环境，上述库可能已预装。可运行 python -c "import pandas, requests, bs4, openpyxl, lxml" 进行检查，若未出现报错则表示已安装，无需重复操作。
 
 ---
 
@@ -559,7 +549,6 @@ if hasattr(sys.stderr, &quot;reconfigure&quot;):
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_FILE = BASE_DIR / &quot;.env&quot;
 
-
 def _load_dotenv(env_path: Path) -&gt; None:
     &quot;&quot;&quot;简单解析 KEY=VALUE 形式的 .env 文件，不覆盖已存在的环境变量。&quot;&quot;&quot;
     if not env_path.exists():
@@ -577,9 +566,7 @@ def _load_dotenv(env_path: Path) -&gt; None:
             if key and key not in os.environ:
                 os.environ[key] = value
 
-
 _load_dotenv(ENV_FILE)
-
 
 # -----------------------------------------------------------------------------
 # 配置读取与校验
@@ -593,7 +580,6 @@ def _require_env(name: str, hint: str = &quot;&quot;) -&gt; str:
         msg += f&quot;\n请在环境变量或 {ENV_FILE} 中设置。&quot;
         raise SystemExit(msg)
     return value
-
 
 WWE_RSS_BASE = os.environ.get(&quot;WWE_RSS_BASE&quot;, &quot;http://localhost:3000&quot;).rstrip(&quot;/&quot;)
 FEISHU_BASE_URL = _require_env(
@@ -657,7 +643,6 @@ def _make_session() -&gt; requests.Session:
     session.mount(&quot;http://&quot;, HTTPAdapter(max_retries=retries))
     return session
 
-
 SESSION = _make_session()
 
 # -----------------------------------------------------------------------------
@@ -704,7 +689,6 @@ def init_library_db() -&gt; None:
         )
         conn.commit()
 
-
 # -----------------------------------------------------------------------------
 # 时间工具
 # -----------------------------------------------------------------------------
@@ -716,12 +700,10 @@ def yesterday_boundaries(tz_name: str = TIMEZONE) -&gt; tuple[int, int]:
     yesterday = today - timedelta(days=1)
     return int(yesterday.timestamp()), int(today.timestamp())
 
-
 def format_datetime(ts: int | None) -&gt; str:
     if ts is None:
         return &quot;&quot;
     return datetime.fromtimestamp(ts, ZoneInfo(TIMEZONE)).strftime(&quot;%Y-%m-%d %H:%M:%S&quot;)
-
 
 # -----------------------------------------------------------------------------
 # 读取 wewe-rss 源数据
@@ -748,7 +730,6 @@ def get_yesterday_articles(start_ts: int, end_ts: int) -&gt; list[dict]:
             rows.append(dict(row))
     return rows
 
-
 # -----------------------------------------------------------------------------
 # 获取公众号 Feed（复用 wewe-rss 全文能力）
 # -----------------------------------------------------------------------------
@@ -760,7 +741,6 @@ def fetch_account_feed(mp_id: str, limit: int = 200) -&gt; dict[str, dict]:
     resp = SESSION.get(url, params=params, timeout=REQUEST_TIMEOUT)
     resp.raise_for_status()
     return _parse_atom(resp.text)
-
 
 def _parse_atom(xml_text: str) -&gt; dict[str, dict]:
     ns = {&quot;atom&quot;: &quot;http://www.w3.org/2005/Atom&quot;}
@@ -784,7 +764,6 @@ def _parse_atom(xml_text: str) -&gt; dict[str, dict]:
     logger.info(&quot;[Feed] 解析到 %d 篇文章&quot;, len(entries))
     return entries
 
-
 def html_to_text(html: str) -&gt; str:
     if not html:
         return &quot;&quot;
@@ -795,13 +774,11 @@ def html_to_text(html: str) -&gt; str:
     lines = [line.strip() for line in text.splitlines() if line.strip()]
     return &quot;\n&quot;.join(lines)
 
-
 def truncate_text(text: str, max_length: int = FEISHU_TEXT_MAX_LENGTH) -&gt; str:
     &quot;&quot;&quot;截断文本到指定长度，保留尾部提示。&quot;&quot;&quot;
     if not text or len(text) &lt;= max_length:
         return text
     return text[: max_length - 20] + &quot;\n...[内容已截断]&quot;
-
 
 # -----------------------------------------------------------------------------
 # 飞书多维表格同步
@@ -832,9 +809,7 @@ def _resolve_lark_cli() -&gt; tuple[list[str], bool]:
             return [str(cmd_path)], True
     return [&quot;lark-cli&quot;], False
 
-
 _LARK_CLI_CMD, _LARK_CLI_SHELL = _resolve_lark_cli()
-
 
 def _run_lark_cli(args: list[str], check: bool = True, cwd: str | None = None) -&gt; dict:
     &quot;&quot;&quot;调用 lark-cli 并解析 JSON 输出。&quot;&quot;&quot;
@@ -860,7 +835,6 @@ def _run_lark_cli(args: list[str], check: bool = True, cwd: str | None = None) -
         return {}
     logger.debug(&quot;[Feishu] 返回: %s&quot;, json.dumps(data, ensure_ascii=False)[:500])
     return data
-
 
 def find_record_by_article_id(base_token: str, table_id: str, article_id: str) -&gt; str | None:
     &quot;&quot;&quot;按文章ID查找飞书记录，返回 record_id 或 None。&quot;&quot;&quot;
@@ -897,7 +871,6 @@ def find_record_by_article_id(base_token: str, table_id: str, article_id: str) -
         return record_id_list[0]
     return None
 
-
 def build_feishu_payload(art: dict) -&gt; dict:
     &quot;&quot;&quot;构造飞书记录字段映射。&quot;&quot;&quot;
     content_text = truncate_text(art.get(&quot;content_text&quot;, &quot;&quot;))
@@ -912,7 +885,6 @@ def build_feishu_payload(art: dict) -&gt; dict:
         &quot;抓取时间&quot;: format_datetime(art.get(&quot;fetched_at&quot;)),
         &quot;更新时间&quot;: format_datetime(int(time.time())),
     }
-
 
 def sync_article_to_feishu(art: dict, base_token: str, table_id: str) -&gt; bool:
     &quot;&quot;&quot;同步单篇文章到飞书，已存在则更新，不存在则创建。&quot;&quot;&quot;
@@ -953,7 +925,6 @@ def sync_article_to_feishu(art: dict, base_token: str, table_id: str) -&gt; bool
             payload_file.unlink()
         except OSError:
             pass
-
 
 # -----------------------------------------------------------------------------
 # 存储与导出
@@ -996,7 +967,6 @@ def save_articles(articles: list[dict]) -&gt; None:
             )
         conn.commit()
 
-
 def log_sync(checked: int, enriched: int, failed: int, note: str = &quot;&quot;) -&gt; None:
     with sqlite3.connect(LIB_DB_PATH) as conn:
         conn.execute(
@@ -1004,7 +974,6 @@ def log_sync(checked: int, enriched: int, failed: int, note: str = &quot;&quot;)
             (int(time.time()), checked, enriched, failed, note),
         )
         conn.commit()
-
 
 def export_to_excel_and_csv() -&gt; None:
     with sqlite3.connect(LIB_DB_PATH) as conn:
@@ -1071,7 +1040,6 @@ def export_to_excel_and_csv() -&gt; None:
         logger.warning(&quot;[Export] 备份文件被占用，跳过写入&quot;)
     except Exception as exc:
         logger.error(&quot;[Export] 备份写入失败: %s&quot;, exc)
-
 
 # -----------------------------------------------------------------------------
 # 主流程
@@ -1154,7 +1122,6 @@ def run() -&gt; None:
         len(enriched) - len(failed_ids),
         len(feishu_failed_ids),
     )
-
 
 if __name__ == &quot;__main__&quot;:
     try:
@@ -1317,8 +1284,6 @@ wewe-rss 会持续抓取新的👸号文章，若每天都全量同步，飞书�
 ### 8.2 创建飞书企业自建应用
 
 1. 访问飞书开放平台：https://open.feishu.cn/
-
-1. 使用飞书账号扫码或密码登录。
 
 1. 登录后，点击页面顶部或左侧的「开发者后台」。
 
@@ -1491,10 +1456,8 @@ from pathlib import Path
 
 import requests
 
-
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_FILE = BASE_DIR / &quot;.env&quot;
-
 
 def _load_dotenv(env_path: Path) -&gt; None:
     &quot;&quot;&quot;简单解析 KEY=VALUE 形式的 .env 文件，不覆盖已存在的环境变量。&quot;&quot;&quot;
@@ -1513,9 +1476,7 @@ def _load_dotenv(env_path: Path) -&gt; None:
             if key and key not in os.environ:
                 os.environ[key] = value
 
-
 _load_dotenv(ENV_FILE)
-
 
 def _require_env(name: str, hint: str = &quot;&quot;) -&gt; str:
     value = os.environ.get(name, &quot;&quot;).strip()
@@ -1527,11 +1488,9 @@ def _require_env(name: str, hint: str = &quot;&quot;) -&gt; str:
         raise SystemExit(msg)
     return value
 
-
 APP_ID = _require_env(&quot;FEISHU_APP_ID&quot;, &quot;飞书企业自建应用的 App ID&quot;)
 APP_SECRET = _require_env(&quot;FEISHU_APP_SECRET&quot;, &quot;飞书企业自建应用的 App Secret&quot;)
 CHAT_ID = os.environ.get(&quot;FEISHU_CHAT_ID&quot;, &quot;&quot;)
-
 
 def get_tenant_token() -&gt; str:
     url = &quot;https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal&quot;
@@ -1540,7 +1499,6 @@ def get_tenant_token() -&gt; str:
     if data.get(&quot;code&quot;) != 0:
         raise Exception(f&quot;获取 tenant_access_token 失败: {data}&quot;)
     return data[&quot;tenant_access_token&quot;]
-
 
 def send_text(token: str, chat_id: str, text: str) -&gt; dict:
     url = &quot;https://open.feishu.cn/open-apis/im/v1/messages?receive_id_type=chat_id&quot;
@@ -1552,7 +1510,6 @@ def send_text(token: str, chat_id: str, text: str) -&gt; dict:
     }
     resp = requests.post(url, headers=headers, json=payload)
     return resp.json()
-
 
 if __name__ == &quot;__main__&quot;:
     # 获取消息文本（从命令行参数或 stdin）

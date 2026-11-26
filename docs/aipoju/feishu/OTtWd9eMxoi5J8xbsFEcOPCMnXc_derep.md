@@ -151,8 +151,6 @@ N8N的几个关键特性，非常适合AI视频创作者或项目开发者作为
 
 [Workflow-video-draft-5681.zip](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/F0OGbkxuwoMXpIxXF87cqn7pnUd)
 
-这是上个月参考赚钱星球的帖子手动搭建的，特别感谢焦哥，相关文档链接：https://breakout.findyiai.com/topic-details/5125414282552144
-
 # 五、零基础上手：N8N本地部署全流程
 
 > n8n官方项目地址：https://github.com/n8n-io/n8n

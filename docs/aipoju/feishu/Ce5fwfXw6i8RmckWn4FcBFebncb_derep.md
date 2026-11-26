@@ -2,7 +2,7 @@
 
 来源：https://rizt54v3rsw.feishu.cn/docx/PJIJd3N61ofBU8xODXVccBeMnFg
 
-过去一个月，我跟着 AI 编程训练营用 Claude Code 完成了从页面制作到线上部署的全流程，全程 AI 协作。我是会欧耶，主攻 AI 编程与智能体方向。
+过去一个月，我跟着 AI 编程训练营用 Claude Code 完成了从页面制作到线上部署的全流程，全程 AI 协作。我是XXX，主攻 AI 编程与智能体方向。
 
 这份复盘囊括环境搭建、模型更换、Git 操作、Vercel 部署等环节，把踩过的坑和总结都整理出来了，供后来者参考，希望能帮你少走弯路。
 
@@ -758,12 +758,6 @@ GitHub 是一个代码存放平台，可以：
 #### 三个核心命令
 
 虽然 Git 指令很多，但日常最常用的就三个：
-
-```
-git add .             # 把修改加入&quot;待保存清单&quot;
-git commit -m &quot;说明&quot;  # 拍快照，写上备注
-git push              # 上传到 GitHub
-```
 
 好消息是，Claude Code 能自动执行这些命令，你只需告诉它"推送到 GitHub"即可。
 

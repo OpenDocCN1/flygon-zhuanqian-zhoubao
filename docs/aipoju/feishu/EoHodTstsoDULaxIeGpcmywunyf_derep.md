@@ -2,7 +2,7 @@
 
 > 来源：https://fkaygdsx06.feishu.cn/docx/EoHodTstsoDULaxIeGpcmywunyf
 >
-> 大家好，我是子瞻！
+> 大家好，我是XXX！
 >
 > 本文系个人自学整理，仅供学习交流！
 >
@@ -443,8 +443,6 @@ ChatGPT 并不会像往常一样直接泛泛而谈地给出答案，而是会直
 ```
 接下来我会给你指令，生成相应的图片，我希望你用Markdown语言生成，不要用反引号，不要用代码框，你需要用Unsplash API，遵循以下的格式：https://source.unsplash.com/1600x900/?&lt; PUT YOUR QUERY HERE &gt;。你明白了吗？
 ```
-
-+ 二维码（把链接转化为二维码图片呈现）
 
 ```
  Please generate a QR code image for the following URL and display it using Markdown syntax:  {https://www.woshipm.com/zhichang/1044455.html} you can use the following Markdown syntax to display it:  ![Alt text](image URL)  You will also use the following parameters to make further modifications to the QR code.  Use the color parameter to change the color to (blue) and Use the bgcolor parameter to change the background color to (green) and use the margin parameter to change the margin to 10.  I don’t want to see the markdown syntax I just want to see what it looks like when displayed.

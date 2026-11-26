@@ -1,6 +1,6 @@
 # 用 codeBuddy 快速搭建电商管理后台
 
-你好，我是小林，元Coding 的主理人。这次的案例是我和亦辰共同完成的。
+你好，我是XXX，元Coding 的主理人。这次的案例是我和亦辰共同完成的。
 
 ### 一、codeBuddy 网页开发实录
 
@@ -23,8 +23,6 @@
 除了自动预览，下方还有“Publish CloudStudio”按钮，点击后即可自动部署到远程服务器。
 
 ![](img/0915c0b0d0b4a393323754cf2e9b4a48.png)
-
-部署完成后，系统还会生成一个二维码，方便直接访问。
 
 ![](img/75797c8ee4355abcf4da3a0ce1af5888.png)
 
@@ -1759,8 +1757,6 @@ MIT License
 ![](img/81feddc58b16300cb5ab50b5e0762216.png)
 
 系统会直接生成预览链接：[h](http://7f44378cad7c48949907169eb5d2e8e9.ap-singapore.myide.io/)ttp://7f44378cad7c48949907169eb5d2e8e9.ap-singapore.myide.io
-
-除了链接，还会配套输出一个预览二维码。
 
 ![](img/4dc6f23e6d6dc1ef2af3eb434b5a09e6.png)
 

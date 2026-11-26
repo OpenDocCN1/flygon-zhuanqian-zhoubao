@@ -519,6 +519,4 @@ https://chat.openai.com/g/g-xXABmZyGI-jian-yan-li-jie-da-shi
 
 引用 @凉白开 老师在朋友圈发文：「现在给我的感觉，就像是三体里叶文洁按下了发射键，虽然当下依然波澜不惊，但未来的一切都已被颠覆。」
 
-> 对教育 + AI 感兴趣的朋友，欢迎添加我的🛰️交流（MQSam2019），备注「赚钱」。
-
 ![](img/87b99c6f90da5c90fb87b4b2f3ea8fd4.png)

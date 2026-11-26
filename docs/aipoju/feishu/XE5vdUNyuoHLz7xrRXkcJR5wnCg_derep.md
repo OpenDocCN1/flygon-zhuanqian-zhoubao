@@ -2,7 +2,7 @@
 
 > 来源：https://esouqpttmy.feishu.cn/docx/XE5vdUNyuoHLz7xrRXkcJR5wnCg
 
-各位朋友，我是元峰，持有“17颗AI之心”身份。“万人大航海”计划现已起航，我担任本期数字人赛道的教练，一直在关注数字人领域的新玩法。最近刚好发现了一个新案例。
+各位朋友，我是XXX，持有“17颗AI之心”身份。“万人大航海”计划现已起航，我担任本期数字人赛道的教练，一直在关注数字人领域的新玩法。最近刚好发现了一个新案例。
 
 AI爱好者们注意，又一新玩法来袭！本次升级内容[手把手教你制作 3 个月涨粉 46 W 的“AI 数字人短视频+CPS卖货”账号](https://esouqpttmy.feishu.cn/docx/CEGqd7uPpoNVVqxxGR9cdmaznBb?from=from_copylink)差异巨大。还记得几个月前推文吗？当时采用的是 Heygen 平台内置的公共模板数字人。几个月过去，观众对这类同质化内容早已失去兴趣。
 
@@ -159,7 +159,7 @@ AI爱好者们注意，又一新玩法来袭！本次升级内容[手把手教�
 
 视频上传后，需要录制一段同意声明。简单朗读免责声明，确认授权 HeyGen 使用你的视频来创建和使用你的数字人分身。
 
-> 我，元峰，特此声明，我授权 HeyGen 使用我的视频来创作 HeyGen Avatar 并在我的 HeyGen 帐户中使用它。
+> 我，XXX，特此声明，我授权 HeyGen 使用我的视频来创作 HeyGen Avatar 并在我的 HeyGen 帐户中使用它。
 >
 > I, Metafeng, hereby declare that I authorize HeyGen to use the footage of me to build a HeyGen Avatar and use it in my HeyGen account.
 >

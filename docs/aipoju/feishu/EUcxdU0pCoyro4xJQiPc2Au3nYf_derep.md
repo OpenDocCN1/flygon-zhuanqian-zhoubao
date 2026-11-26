@@ -2,7 +2,7 @@
 
 > 来源：[https://k4h4dcpi91.feishu.cn/docx/EUcxdU0pCoyro4xJQiPc2Au3nYf](https://k4h4dcpi91.feishu.cn/docx/EUcxdU0pCoyro4xJQiPc2Au3nYf)
 
-各位朋友，大家好，我是李千万。2022年开始接触自媒体，做过📕，也运营过视频号，如今主攻视频号赛道。
+各位朋友，大家好，我是XXX。2022年开始接触自媒体，做过📕，也运营过视频号，如今主攻视频号赛道。
 
 从2022年12月正式开始做视频号到现在，我在视频号累计变现已经100万，也带了一批取得成绩的学员。这一路走来，我经历了视频号风口的五个阶段：
 

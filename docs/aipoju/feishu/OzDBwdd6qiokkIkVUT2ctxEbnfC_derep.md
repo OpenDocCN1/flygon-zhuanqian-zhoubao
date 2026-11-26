@@ -1,6 +1,6 @@
 # Coze 工作流怎么学？从零开始接单变现
 
-你好，我是小林。这篇文章把 Coze 工作流从入门到变现、再到接高客单订单的完整方法梳理了一遍，供你参考。
+你好，我是XXX。这篇文章把 Coze 工作流从入门到变现、再到接高客单订单的完整方法梳理了一遍，供你参考。
 
 # 一、快速上手核心方法
 
@@ -1143,7 +1143,6 @@ async function main({ params }: Args): Promise&lt;Output&gt; {
 &quot;output1&quot;:&quot;&quot;,
 &quot;output2&quot;:&quot;&quot;
 }
-
 
 ## 要求
 - 紧扣材料，引用原文关键信息

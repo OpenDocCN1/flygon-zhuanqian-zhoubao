@@ -1,6 +1,6 @@
 # 四位上班族，业余做私域，年入八位数
 
-我是私域文姐。在北京打拼七年，后来在深圳落地三年，这座南方城市已成我新的家。出乎意料的是，最近两个月我又以跨城奔波者身份回到北京——先后参加了赚钱乔迁庆典和行动家年会。
+我是XXX。在北京打拼七年，后来在深圳落地三年，这座南方城市已成我新的家。出乎意料的是，最近两个月我又以跨城奔波者身份回到北京——先后参加了赚钱乔迁庆典和行动家年会。
 
 身兼宝妈与职场人，我的行程非常紧凑：周五下班就赶机场飞北京，周日深夜赶回深圳，周一准时回到公司岗位。每次在首都机场听到凌晨登机广播，看着飞往深圳的登机牌，总会不由自主地笑笑——当妈妈又当职场人，谁没有熬过夜、赶过飞机去追梦？
 
@@ -66,7 +66,7 @@
 ![](img/e056b5f9a3f292d1ed3c43cad723612c.png)
 ![](img/6c0463f8c42ad4f0432be84f5af955a8.png)
 
-[私域文姐-0420赚钱.pdf](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Kb9mbp9nqo68G3xytX7cq2pXnzc)
+[XXX-0420赚钱.pdf](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Kb9mbp9nqo68G3xytX7cq2pXnzc)
 
 接下来是深圳大冲的分享。他凭借1500位好友完成100万GMV，又有哪些金句与我们见面呢？
 

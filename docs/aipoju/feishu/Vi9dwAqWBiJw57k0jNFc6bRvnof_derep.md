@@ -2,7 +2,7 @@
 
 > 来源：[https://y1wlzvhuwaa.feishu.cn/docx/NulwdtTjXotFOpx9y75cMs0Kngb](https://y1wlzvhuwaa.feishu.cn/docx/NulwdtTjXotFOpx9y75cMs0Kngb)
 
-你好，我是向善AIGC。
+你好，我是XXX。
 
 本期跟大家分享一个完整实录：不用写一行代码，利用扣子空间做出“初中数学知识点网站”，并零成本发布到阿里云 OSS。整个开发过程完全靠跟 AI 智能体对话完成。下面是我的复盘总结，如有不妥之处，欢迎指正。
 
@@ -154,8 +154,6 @@ pnpm run build
 ## 对象存储 OSS
 
 阿里云：https://www.aliyun.com
-
-登录阿里云平台，可以通过支付宝或淘宝扫码登录。
 
 ![](img/a785784d4700650bd59ba3acc6dd0bb6.png)
 

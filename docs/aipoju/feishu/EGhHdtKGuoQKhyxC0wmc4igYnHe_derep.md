@@ -132,15 +132,11 @@ lark-cli --version
 
 1. 终端会输出一个验证 URL，复制这个链接到浏览器打开
 
-1. 用你的飞书 App 扫码登录，完成自动配置
-
 终端提示 "初始化成功"，这一步就完成了。
 
 ### Step 7：飞书 CLI 登录授权
 
 1. 在 VS Code 终端执行登录命令：`lark-cli auth login`
-
-1. 终端输出授权链接，打开后用飞书 App 扫码，点击 "授权"
 
 1. 验证登录：执行 `lark-cli auth status`
 
@@ -187,15 +183,11 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 ![](img/7b6e03d47721da956e25363cad3267e8.png)
 
-### 坑 3：执行 auth login，报错 "not configured"，没有二维码/链接
-
 **原因**：跳过了初始化配置步骤，CLI 没有分配飞书应用身份，无法发起登录。
 
 **解决方案**：
 
 1. 先在 Claude Code 终端执行初始化命令：`lark-cli config init --new`
-
-1. 复制终端输出的 URL，浏览器打开，飞书扫码完成配置
 
 1. 配置成功后，再执行 `lark-cli auth login`
 
@@ -453,8 +445,6 @@ Claude Code 帮你搭建一个“作业提交表单”，包含照片上传、�
 只要你的工作包含“采集数据—汇总分析—反馈行动”这个闭环，都可以套用这个模式：
 
 > Claude Code 设计 → 飞书表格收集 → Claude Code 做分析
-
-家校联络可以、作业管理可以、教研活动报名可以、开放日预约可以、毕业班升学意向调查可以……
 
 工具摆在那里，流程也摆在那里。
 

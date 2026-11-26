@@ -2,7 +2,7 @@
 
 来源：[https://esouqpttmy.feishu.cn/docx/BG55duLUpo3jSSx5E7NclQc5nmh](https://esouqpttmy.feishu.cn/docx/BG55duLUpo3jSSx5E7NclQc5nmh)
 
-各位好，我是元峰，主攻AI数字人营销获客与带货实操训练。
+各位好，我是XXX，主攻AI数字人营销获客与带货实操训练。
 
 本次重点聊聊营销获客，不再展开带货——数字人直播带货大家已经很熟悉，但AI获客方面，不少人还在用低效的传统方式。
 
@@ -110,9 +110,9 @@ AI数字人-伟豪
 
 ![](img/487ba6ab0a66f07b5836d36ef1d0f272.png)
 
-[Flow-人人都能做电影的时代来了-元峰.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/WaD1bYdhRoHVQgxhjG0cO1UdnPc)
+[Flow-人人都能做电影的时代来了-XXX.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/WaD1bYdhRoHVQgxhjG0cO1UdnPc)
 
-AI数字人-元峰
+AI数字人-XXX
 
 接下来展示的是“真人克隆AI数字人”的实际应用。技术已经非常成熟，能以假乱真，制作出的数字人与真人几乎无法区分。通过这种技术，我们可以创建一个数字人，外形、动作、声音都与真人一模一样，不仅提升了内容创作效率，还给创作者更大的自由度，甚至为那些没有时间或条件拍摄的人，提供了全新的创作方式。
 
@@ -391,11 +391,7 @@ AI数字人可以提升制作效率，但AI终究只是工具，真正决定成�
 
 ![](img/198f086f02b0f549444f1e626b34e856.png)
 
-如果你希望系统学习AI数字人营销获客，我们的“赚钱行动营”正在火热报名。千万别等报名关闭了才来问能不能补名额。
-
 现在就行动，让AI成为你获客的超级武器！
-
-> 【AI数字人营销增长获客】赚钱行动报名链接直达：https://breakout.findyiai.com/details/26d07f1b-acac-4f81-8daf-525922fbd461/70c36cd7-0dc4-4362-8645-fb9cc476a10e
 
 > 第6期相较于第5期，主要升级如下：
 

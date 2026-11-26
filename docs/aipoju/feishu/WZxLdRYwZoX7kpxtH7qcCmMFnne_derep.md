@@ -2,7 +2,7 @@
 
 来源：https://ry5hwpuf7b.feishu.cn/docx/WZxLdRYwZoX7kpxtH7qcCmMFnne
 
-你好，我是吴东子。
+你好，我是XXX。
 
 二月份以来，AI赛道持续升温，各种变现机会不断涌现。
 
@@ -492,6 +492,6 @@ NVIDIA显卡，2060以上最好。
 
 以上就是这期内容的全部了。如果你对AI感兴趣，欢迎持续关注，也可以把这篇分享给身边想学AI实操的朋友。
 
-我是吴东子，擅长用奶奶都听得懂的方式，讲落地可执行的AI干货。我们下期文章再见！
+我是XXX，擅长用奶奶都听得懂的方式，讲落地可执行的AI干货。我们下期文章再见！
 
-吴东子AI账号简介：https://ry5hwpuf7b.feishu.cn/wiki/space/7283841978071072772?ccm_open_type=lark_wiki_spaceLink
+XXXAI账号简介：https://ry5hwpuf7b.feishu.cn/wiki/space/7283841978071072772?ccm_open_type=lark_wiki_spaceLink

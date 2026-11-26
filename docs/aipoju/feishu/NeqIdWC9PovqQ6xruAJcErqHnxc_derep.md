@@ -2,9 +2,9 @@
 
 > 来源：[https://ry5hwpufb.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpufb.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)
 
-大家好，我是吴东子
+大家好，我是XXX
 
-> 全部干货更新在👸号「吴东子AI」
+> 全部干货更新在👸号「XXXAI」
 
 本文是Stable Diffusion系列的第三弹，聚焦ControlNet完整攻略。
 
@@ -952,9 +952,9 @@ ControlNet 参数设定：
 
 随着 AI 技术不断迭代升级，未来还会有新模型、新技术出现，AI 绘画最终或许能做到——生成的图与脑海中想象的画面一致。
 
-如果你对 AI 感兴趣，可以关注我的👸号：吴东子 AI，也欢迎分享给身边想学 AI 技术的朋友。里面有我之前发过的所有文章，之后也会持续更新实用的 AI 教程。
+如果你对 AI 感兴趣，可以关注我的👸号：XXX AI，也欢迎分享给身边想学 AI 技术的朋友。里面有我之前发过的所有文章，之后也会持续更新实用的 AI 教程。
 
-你好，我是吴东子。
+你好，我是XXX。
 
 我一直致力于用“大白话”拆解复杂知识，确保哪怕是没接触过的长辈也能听得懂、学得会。我分享的每一条内容，都是经得起实践检验、可以直接落地的干货。
 
@@ -963,4 +963,4 @@ ControlNet 参数设定：
 📁 网盘资源：https://pan.baidu.com/s/1EFXv7dgWu2vIH86gwSpfkQ?pwd=4dxj
 🔑 提取码：4dxj
 
-📖 吴东子AI账号简介：https://ry5hwpuf7b.feishu.cn/wiki/space/7283841978071072772?ccm_open_type=lark_wiki_spaceLink
+📖 XXXAI账号简介：https://ry5hwpuf7b.feishu.cn/wiki/space/7283841978071072772?ccm_open_type=lark_wiki_spaceLink

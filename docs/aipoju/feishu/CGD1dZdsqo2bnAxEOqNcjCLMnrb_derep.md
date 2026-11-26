@@ -2,7 +2,7 @@
 
 > 来源：[https://my.feishu.cn/docx/CGD1dZdsqo2bnAxEOqNcjCLMnrb](https://my.feishu.cn/docx/CGD1dZdsqo2bnAxEOqNcjCLMnrb)
 
-大家好，我是兔女财，赚钱社群老朋友，星火讲师、优秀教练和领队。
+大家好，我是XXX，赚钱社群老朋友，星火讲师、优秀教练和领队。
 
 先亮实测成绩：我在生产台里只输入一个店名——“炊烟小炒黄牛肉（长沙 7mall 店）”，15 分钟后，一篇达标笔记就躺在待发布区：3 版不同角度的文案、6 张竖版配图（1024×1536，智能直出、已去水印），状态自动流转到“待发布”。
 

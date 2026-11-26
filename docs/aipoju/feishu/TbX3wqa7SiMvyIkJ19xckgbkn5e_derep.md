@@ -2,7 +2,7 @@
 
 来源：https://j1ohuigiiff.feishu.cn/docx/V4D1dF3uToKsylxwT9PcTjsynqf
 
-# 00丨起源：我是如何走上AI变现之路的
+# 00丨起源：我是XXX之路的
 
 ![](img/1dc4d29a2ee5da6654e14cd951aa2ea6.png)
 
@@ -415,5 +415,3 @@ AI代写绝对是正反馈最快，副业的最好方向，就现在，动起来
 ### 觉得这篇写得不错，欢迎点个赞~感谢大家收看
 
 # 要是你还是动不起来，加我领根鞭子，让毛姐抽你两下，鞭策鞭策你
-
-# **🛰️：FinCnc0622**

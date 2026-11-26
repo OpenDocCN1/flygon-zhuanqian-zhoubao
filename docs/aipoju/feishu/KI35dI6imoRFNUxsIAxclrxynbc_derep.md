@@ -229,11 +229,7 @@ hermes setup gateway
 
 ![](img/d6cbf591f5d9088df983ea380f39318a.png)
 
-扫码，按回车键
-
 ![](img/c7b43da12ef2ebe833e042d8188803a4.png)
-
-浏览器打开链接，扫码，按照页面提示操作
 
 ![](img/e62b592de07deb64974b12a65d224504.png)
 
@@ -255,11 +251,7 @@ hermes setup gateway
 
 ![](img/e8ffd85a887a946f731a39e4ea2fd79e.png)
 
-扫码，按回车键
-
 ![](img/668c6cd5475eca1fc703edcb0f28c3cd.png)
-
-扫码，选择配对审批
 
 ![](img/1dc6970bc9a858eb3998870cea2af73e.png)
 
@@ -278,8 +270,6 @@ hermes setup gateway
 按空格键选中，再按回车键
 
 ![](img/07ec34db24d5cec4f094d3f619b343bb.png)
-
-扫码接入，选择配对审批
 
 ![](img/32b70766b39109ec0023471f015449f7.png)
 

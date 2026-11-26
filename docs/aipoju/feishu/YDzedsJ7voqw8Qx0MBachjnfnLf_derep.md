@@ -2,7 +2,7 @@
 
 来源：[https://n385jfibvu.feishu.cn/docx/YDzedsJ7voqw8Qx0MBachjnfnLf](https://n385jfibvu.feishu.cn/docx/YDzedsJ7voqw8Qx0MBachjnfnLf)
 
-我是皮特，长期专注智能内容创作，在自媒体圈里算是个老玩家了。
+我是XXX，长期专注智能内容创作，在自媒体圈里算是个老玩家了。
 
 前几天，社群里有位同伴甩给我一张截图，我一看就惊讶得合不拢嘴。
 

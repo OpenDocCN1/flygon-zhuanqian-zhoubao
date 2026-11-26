@@ -2,7 +2,7 @@
 
 > 来源：[https://yf4niapxuw.feishu.cn/docx/KLVJdgFklo2nFFxygY7cMcQ2nyb](https://yf4niapxuw.feishu.cn/docx/KLVJdgFklo2nFFxygY7cMcQ2nyb)
 
-大家好，我是云珞。今年春节我留在了城市里，主业连续加班三次，业余时间则持续录制DeepSeek教程短视频。
+大家好，我是XXX。今年春节我留在了城市里，主业连续加班三次，业余时间则持续录制DeepSeek教程短视频。
 
 露不脸的AI教程在视频号上很难爆，我从去年11月8日起就在抖音和📕发布AI内容，两个平台都涨粉过万，唯独视频号一直没起色。
 

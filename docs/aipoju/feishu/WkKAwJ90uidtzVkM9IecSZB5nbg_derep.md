@@ -1,10 +1,10 @@
-# 👨🏻‍💻 刘海 HaiPro 个人使用手册 👨🏻‍💻
+# 👨🏻‍💻 XXX HaiPro 个人使用手册 👨🏻‍💻
 
 > 来源：https://nanfangshaonian.feishu.cn/docx/S3BadE1mio71MuxYxqIcFx2sn3g
 
 ### [主页](https://nanfangshaonian.feishu.cn/wiki/WkKAwJ90uidtzVkM9IecSZB5nbg) | [过往文章](https://nanfangshaonian.feishu.cn/wiki/Yrd5w5S8tiNkVZkERjicjefanme) | [个人站点](http://haipro.vip/) | [作品集](https://nanfangshaonian.feishu.cn/wiki/G8oYw4BkMiqTgrkjHcdcMFW6neh) | [关于作者](https://nanfangshaonian.feishu.cn/docx/S3BadE1mio71MuxYxqIcFx2sn3g#VC3NdwhoVo1SLTxLF07c8nfxnLh)
 
-我是刘海，网名 HaiPro，拥有七年全栈开发经验。结合自身兴趣与认知，我目前专注 AI 提示词工程方向，目标是成长为前沿 AI 独立开发者，生活与工作基地在上海。
+我是XXX，网名 HaiPro，拥有七年全栈开发经验。结合自身兴趣与认知，我目前专注 AI 提示词工程方向，目标是成长为前沿 AI 独立开发者，生活与工作基地在上海。
 
 🏷 个人标签：AI 全栈应用工程师 | 七年全栈开发经验 | 00 后 | 每月更新作者 | ENFP-T 人格
 
@@ -68,7 +68,7 @@
 
 ![](img/1f7c48d4ad1afbd4b4fb260cff8a80a3.png)
 
-我最近注册了即刻账号：[刘海 HaiPro](https://web.okjike.com/u/cb70fed1-b601-465e-a070-b801fec89551)
+我最近注册了即刻账号：[XXX HaiPro](https://web.okjike.com/u/cb70fed1-b601-465e-a070-b801fec89551)
 
 ![](img/89b4fd5b2540e087374ff82960713330.png)
 

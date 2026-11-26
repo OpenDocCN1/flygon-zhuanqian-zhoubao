@@ -88,8 +88,6 @@
 
 1.  **👸号**
 
-很多品牌将👸号视作🛰️内的“官网”，能在👸号菜单栏或文章自动回复中放置客服链接、二维码等，方便用户咨询，同样适合售前场景。
-
 1.  **小程序**
 
 搭建商城的品牌，客户在🛰️内浏览小程序时，可以通过接入的🛰️客服一键咨询产品或订单问题，更适合售中和售后场景。
@@ -111,8 +109,6 @@
 接入🛰️客服后，可以覆盖用户售前、售中、售后全场景的客服服务，满足APP用户的多样化咨询需求。
 
 1.  **企业官网**
-
-企业官网配置🛰️客服后，用户在浏览官网时，若有咨询需求，可直接扫码与客服对话，推荐用于售前咨询。
 
 ### 客户群/客户单聊中接入🛰️客服
 
@@ -186,7 +182,6 @@ app = Flask(__name__)
 TOKEN = &quot;******************&quot;
 EncodingAESKey = &quot;************************&quot;
 
-
 @app.route(&#x27;/callback&#x27;, methods=[&#x27;GET&#x27;, &#x27;POST&#x27;])
 def callback():
     print(&quot;callback&quot;)
@@ -212,12 +207,10 @@ def callback():
         # 解析数据并处理
         return &#x27;success&#x27;
 
-
 @app.route(&#x27;/&#x27;, methods=[&#x27;GET&#x27;, &#x27;POST&#x27;])
 def callback1():
     print(&quot;callback&quot;)
     return &#x27;success&#x27;
-
 
 def url_decode(encoded_str, use_plus=False):
     &quot;&quot;&quot;
@@ -237,7 +230,6 @@ def url_decode(encoded_str, use_plus=False):
         # unquote仅解码%xx格式，不处理&#x27;+&#x27;
         return unquote(encoded_str)
 
-
 def check_base64_padding(base64_str: str) -&gt; str:
     &quot;&quot;&quot;
     检查并补充Base64编码所需的填充字符&#x27;=&#x27;
@@ -251,7 +243,6 @@ def check_base64_padding(base64_str: str) -&gt; str:
     if remainder != 0:
         base64_str += &#x27;=&#x27; * (4 - remainder)
     return base64_str
-
 
 def aes_cbc_decrypt(ciphertext: str, key: str) -&gt; Optional[str]:
     &quot;&quot;&quot;
@@ -302,7 +293,6 @@ def aes_cbc_decrypt(ciphertext: str, key: str) -&gt; Optional[str]:
         print(f&quot;发生意外错误: {str(e)}&quot;)
         return None
 
-
 if __name__ == &#x27;__main__&#x27;:
     # 注意：生产环境需要修改为0.0.0.0，并且确保端口开放
     # 微信服务器需要能访问到你的服务，可能需要端口映射或使用内网穿透
@@ -338,8 +328,6 @@ if __name__ == &#x27;__main__&#x27;:
 ### itChat：网页端轻量方案
 
 项目地址：https://github.com/littlecodersh/ItChat?tab=readme-ov-file
-
-itChat 依托🛰️网页端官方接口，通过模拟网页端扫码登录获取会话权限，进而调用接口收发消息。本质上，它就是调用官方开放的网页交互接口，无需破解或 Hook 🛰️客户端。
 
 但它也有局限：2021 年以后，🛰️收紧了网页端 API 权限，群管理、朋友圈等功能大多失效，目前只能做基础文本收发，登录过于频繁也容易触发封号。
 
@@ -408,7 +396,6 @@ Gewechat 采用“协议逆向 + 客户端行为模拟”的混合思路，通�
 import torch
 import torch.nn as nn
 from transformers import BertModel, BertTokenizer
-
 
 class IntentClassifier(nn.Module):
     &quot;&quot;&quot;基于BERT的意图分类器&quot;&quot;&quot;
@@ -483,7 +470,6 @@ import re
 # 环境变量优化（适配RTX 3060 Laptop GPU的6GB显存）
 os.environ[&quot;PYTORCH_CUDA_ALLOC_CONF&quot;] = &quot;max_split_size_mb:64&quot;  # 更小的内存块拆分，适配小显存
 os.environ[&quot;CUDA_LAUNCH_BLOCKING&quot;] = &quot;1&quot;
-
 
 class LocalQwenIntentClassifier:
     def __init__(self, local_model_path=&quot;D:/model/Qwen/unsloth/Qwen3-1.7B-unsloth-bnb-4bit&quot;):
@@ -634,7 +620,6 @@ class LocalQwenIntentClassifier:
             &quot;confidence&quot;: &quot;高&quot; if matched_intent != &quot;未识别&quot; else &quot;低&quot;
         }
 
-
 # 测试代码
 if __name__ == &quot;__main__&quot;:
     classifier = LocalQwenIntentClassifier()
@@ -664,7 +649,6 @@ import time
 
 # 配置日志，只输出警告及以上级别信息
 logging.basicConfig(level=logging.WARNING)
-
 
 class LMStudioIntentClassifier:
     &quot;&quot;&quot;
@@ -891,7 +875,6 @@ class LMStudioIntentClassifier:
                 &quot;error&quot;: str(e)
             }
 
-
 # 测试代码
 if __name__ == &quot;__main__&quot;:
     &quot;&quot;&quot;
@@ -1099,7 +1082,6 @@ logge**r = setup_logger()
 # 加载环境变量（从.env文件读取API密钥等配置）
 load_dotenv()
 
-
 class LLMClient:
     &quot;&quot;&quot;
     LLM客户端封装类（单例模式）
@@ -1235,7 +1217,6 @@ from threading import Lock
 
 logger = logging.getLogger(&quot;feishu_token_manager&quot;)
 
-
 class FeishuTokenManager:
     &quot;&quot;&quot;单例模式的飞书令牌管理器&quot;&quot;&quot;
     _instance = None
@@ -1339,7 +1320,6 @@ from monitor_config import (
 
 logger = setup_logger()
 
-
 class FeishuRecorder:
     &quot;&quot;&quot;飞书记录器单例类&quot;&quot;&quot;
     _instance = None
@@ -1441,7 +1421,6 @@ class FeishuRecorder:
 
         return False
 
-
     def _format_record_time(self, record: dict):
         &quot;&quot;&quot;格式化时间为飞书兼容格式&quot;&quot;&quot;
         try:
@@ -1458,7 +1437,5 @@ class FeishuRecorder:
 ```
 
 私域智能体，欢迎交流
-
-想和更多人一起探讨私域智能体吗？可以添加我的🛰️，好友申请时备注“私域智能体”，我们一起深度交流、分享经验。
 
 ![](img/e3d0e6d8ec9585d19e6ea5306224a8fd.png)

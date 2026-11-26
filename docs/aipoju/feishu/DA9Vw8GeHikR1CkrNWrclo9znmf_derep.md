@@ -2,7 +2,7 @@
 
 来源：[https://lacbnuivxb9.feishu.cn/docx/C3tydIfHWoOG0WxmIONcsfodnzh](https://lacbnuivxb9.feishu.cn/docx/C3tydIfHWoOG0WxmIONcsfodnzh)
 
-各位好，我是水月，AI 龙哥盟联合创始人，西安线下分享会嘉宾，AI 翻唱实战营首席教练，同时负责赚钱行动系统。
+各位好，我是XXX，AI 龙哥盟联合创始人，西安线下分享会嘉宾，AI 翻唱实战营首席教练，同时负责赚钱行动系统。
 
 近期 Cursor 热度很高，正好龙哥提到要上线“AI 之心”排行榜，我就拿 Cursor 试了试。结果让我很意外——它的表现远超我想象，我觉得这才是 AI 编程工具该走的方向。
 

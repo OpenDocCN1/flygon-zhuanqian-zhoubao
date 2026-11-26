@@ -366,8 +366,6 @@ Agent体验链接:https://www.xingliu.art/r/x8y2c67
 
 ![](img/329e726383784aa78cbda041305fcd9e.png)
 
-备注：通过链接进入，可以观察设计Agent的动态运作流程，了解任务的完整实现路径。
-
 此海报的分享链接：https://www.xingliu.art/r/yiyk70y
 
 ## 三、画布编辑功能 Tab

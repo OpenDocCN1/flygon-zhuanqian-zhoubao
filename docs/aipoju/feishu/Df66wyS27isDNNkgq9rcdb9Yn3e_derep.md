@@ -1,8 +1,8 @@
-# N8N🛰️节点开发实记：Claude Code全流程拆解（小石）
+# N8N🛰️节点开发实记：Claude Code全流程拆解（XXX）
 
 > 来源：[https://arhw4sutfj.feishu.cn/docx/TNCTddZ1toAFkQxuRBfcL518n2g](https://arhw4sutfj.feishu.cn/docx/TNCTddZ1toAFkQxuRBfcL518n2g)
 
-你好，我是小石。最近一直在研究AI视频、AI智能体和AI编程的结合，在使用Claude Code的过程中发现，N8N把消息或视频文件推送到🛰️并不方便，插件市场也没找到现成方案。于是我尝试用Claude Code独立开发，经过几天的摸索，终于做出了这个节点，名为n8n-nodes-weixin-wechat。欢迎大家试用并反馈问题。
+你好，我是XXX。最近一直在研究AI视频、AI智能体和AI编程的结合，在使用Claude Code的过程中发现，N8N把消息或视频文件推送到🛰️并不方便，插件市场也没找到现成方案。于是我尝试用Claude Code独立开发，经过几天的摸索，终于做出了这个节点，名为n8n-nodes-weixin-wechat。欢迎大家试用并反馈问题。
 
 接下来我把整个开发思路和踩过的坑整理出来，供大家参考，希望借助Claude Code能让插件开发变得更轻松~
 
@@ -1080,8 +1080,6 @@ npm install n8n-nodes-hello-world
 
 ![](img/0a3e70d30cb482532a00adaea7a00ea0.png)
 
-举例来说，我曾尝试过基于🛰️扫码登录的方案，结果小号被封禁了整整两周。
-
 ![](img/db182d6ea49e1db9da35a6b0afa4d7da.png)
 
 ![](img/55633c2b69fba77cd29283f395d24e22.png)
@@ -1104,12 +1102,6 @@ API网关层（中间层）
 ├── Node.js + Express
 ├── 统一接口设计
 └── 错误处理和日志
-
-微信服务层（后端）
-├── 个人微信：Python + wxauto
-├── 企业微信：官方API
-└── 双层临时文件系统（核心创新）
-```
 
 其中最值得称道的是**双层临时文件系统**，这也是整个项目里最有价值的技术创新点。
 

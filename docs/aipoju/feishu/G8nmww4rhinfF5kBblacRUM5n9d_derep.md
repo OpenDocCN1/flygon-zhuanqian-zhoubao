@@ -100,8 +100,6 @@ lark-cli auth login
 lark-cli auth login --recommend
 ```
 
-执行后会生成一个链接，把它复制到浏览器打开，在飞书里扫码确认即可。
-
 ![](img/bc9e722954ba9368c20df43ebd717182.png)
 
 授权范围如下图所示👇🏻：

@@ -605,8 +605,6 @@ text
 
 ### 第五步：手机端配对（约 10 分钟）
 
-在 App Store 或 Google Play 搜索「Orca」并安装。桌面端 Orca 进入 Settings → Mobile，生成二维码，用手机扫码。
-
 在 Orca Mobile 的通知设置里，只保留两类推送：
 
 +   「需要你审批 / 回答」

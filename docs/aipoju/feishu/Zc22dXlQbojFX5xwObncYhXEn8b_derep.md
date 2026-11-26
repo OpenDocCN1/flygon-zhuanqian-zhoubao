@@ -2,7 +2,7 @@
 
 来源：[https://drwnsc5veu.feishu.cn/docx/Zc22dXlQbojFX5xwObncYhXEn8b](https://drwnsc5veu.feishu.cn/docx/Zc22dXlQbojFX5xwObncYhXEn8b)
 
-各位好，我是小林。近段时间，我陆续参加了多家互联网大厂及投资机构的线下交流会，从中汲取了许多启发。
+各位好，我是XXX。近段时间，我陆续参加了多家互联网大厂及投资机构的线下交流会，从中汲取了许多启发。
 
 ![](img/f5fdc27b2da920b7207cb836c222dc92.png)
 
@@ -202,7 +202,6 @@ AI 与我们现实生活的结合是可以预见的，比如摄像头的 AI 化�
 
 ```
 **主要改进和新增功能****
-
 
 儿童友好的界面****设计：
 ****使用明亮的色****彩和圆角设**计

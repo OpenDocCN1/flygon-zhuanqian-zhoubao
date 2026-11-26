@@ -2,7 +2,7 @@
 
 > 来源：[https://ccav9ey9jd.feishu.cn/docx/QcQVdH7jWollF3xD9H5cmrFgn4c](https://ccav9ey9jd.feishu.cn/docx/QcQVdH7jWollF3xD9H5cmrFgn4c)
 
-你好，我是亿舟ovo（曾用名“一舟”，后因重名更改为现名）。
+你好，我是XXX名“一舟”，后因重名更改为现名）。
 
 这篇文章源于我运营日语账号的实践。在那个过程中，我尝试了大量 AI 技巧，让单条视频的制作时间从 40 分钟缩减到 10 分钟。这让我深刻体会到，AI 几乎能与任何项目结合，显著提升效率。于是我把整个过程梳理成文，希望能启发大家，助力实现自动化创作。
 
