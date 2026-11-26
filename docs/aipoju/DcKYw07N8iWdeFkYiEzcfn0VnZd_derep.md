@@ -8,7 +8,7 @@
 
 **发布时间：2026.05.01**
 
-**特别提示⚠️：为了让大家方便复制提示词，本 SOP 暂不加权限。未经团队书面许可，请勿用于商业传播、转售或培训，违规者将承担法律责任，本资料目前只对 AI 破局社群成员开放。**
+**特别提示⚠️：为了让大家方便复制提示词，本 SOP 暂不加权限。未经团队书面许可，请勿用于商业传播、转售或培训，违规者将承担法律责任，本资料目前只对 AI 赚钱社群成员开放。**
 
 ![](img/bb24e885fa78b5b89a67f2174563acaf.png)
 
@@ -122,11 +122,11 @@ RSS 是一个历史悠久且极其实用的协议，能让各类网站将新内�
 
 RSS 的价值在于：你不再受平台算法决定浏览什么，而是自主订阅感兴趣的信息源，再交给 Codex 进行筛选与整理。常见订阅工具包括 Folo、Reeder（Mac/iOS）、FreshRSS（自部署，适合团队）、Inoreader（网页端）、RSSHub（谷歌插件）。
 
-#### 1、WeWeRSS：把微信公众号变成 RSS
+#### 1、WeWeRSS：把🛰️👸号变成 RSS
 
-微信公众号官方并不提供 RSS 订阅。WeWeRSS 通过微信读书账号，把公众号的新文章转成标准 RSS 格式，解决了这个痛点。配置完成后，你可以用任意 RSS 阅读器订阅公众号，并接入 Codex 的选题整理流程，实现每日自动生成选题池。
+🛰️👸号官方并不提供 RSS 订阅。WeWeRSS 通过🛰️读书账号，把👸号的新文章转成标准 RSS 格式，解决了这个痛点。配置完成后，你可以用任意 RSS 阅读器订阅👸号，并接入 Codex 的选题整理流程，实现每日自动生成选题池。
 
-建议 Codex 安装并部署 WeWeRSS，用来监控你关注的 AI 博主。虽然目前需要手动扫码登录微信读书账号，但效果不错。（前提：本地已安装 Docker）
+建议 Codex 安装并部署 WeWeRSS，用来监控你关注的 AI 博主。虽然目前需要手动扫码登录🛰️读书账号，但效果不错。（前提：本地已安装 Docker）
 
 > 示例：在本地部署 https://github.com/cooderl/wewe-rss.git
 
@@ -134,7 +134,7 @@ RSS 的价值在于：你不再受平台算法决定浏览什么，而是自主�
 
 > 打开网址，对应本地 3000 端口，
 
-> 准备几个公众号账号，只需一篇公众号文章，点击左上角【添加】即可
+> 准备几个👸号账号，只需一篇👸号文章，点击左上角【添加】即可
 
 > 告诉 AI，让他监控这些账号
 
@@ -292,9 +292,9 @@ Anthropic 官方 Skill（github.com/anthropics/skills，质量有保障）
 | --- | --- | --- |
 | lark-doc | 抓取飞书文档并做内容提炼 | 把飞书里的SOP导入知识库 |
 | lark-base | 读写飞书多维表格 | 把选题池、资产表录入飞书 |
-| wechat-mp-writer | 公众号完整文章写作与发布 | 内容发布环节 |
-| wechat-topic-intelligence | 监控公众号热点并生成选题池 | 每日选题自动化 |
-| knowledge-pipeline | 从飞书/公众号/网页采集知识到Obsidian | 批量归档整理 |
+| wechat-mp-writer | 👸号完整文章写作与发布 | 内容发布环节 |
+| wechat-topic-intelligence | 监控👸号热点并生成选题池 | 每日选题自动化 |
+| knowledge-pipeline | 从飞书/👸号/网页采集知识到Obsidian | 批量归档整理 |
 | find-skills | 搜索并安装合适的Skill | 不知道用什么时先问它 |
 
 ## 怎么找到合适的 Skill
@@ -347,11 +347,11 @@ clawhub.ai/skills由社区运营，收录大量社区贡献的Skill，按功能�
 
 ### 2、Obsidian 同步插件
 
-除了Obsidian Web Clipper，还能用get笔记或微信消息同步。
+除了Obsidian Web Clipper，还能用get笔记或🛰️消息同步。
 
-#### 微信信息同步
+#### 🛰️信息同步
 
-微信服务号：笔记同步助手。输入obsidian，下载软件、配置apikey使用插件、转发给笔记同步助手，Obsidian点击左侧同步即可。
+🛰️服务号：笔记同步助手。输入obsidian，下载软件、配置apikey使用插件、转发给笔记同步助手，Obsidian点击左侧同步即可。
 
 ![](img/a1791cf6022084d05bef47ef217677cc.png)
 
@@ -521,7 +521,7 @@ Karpathy强调，为Agent打造良好的工作环境，比赋予它更强大的�
 
 我们的做法十分直接：电脑中只保留两个真正的根目录，一个用于存放原始资料，另一个用于存放知识系统。
 
-原始资料统一存放在 /Users/shitengda/Documents/AI内容工厂资料库。这里存放的是你电脑里真实存在的文件，涵盖飞书导出的文档、课程资料、公众号素材、短视频素材、合同发票、项目资产、脚本和工具代码等。
+原始资料统一存放在 /Users/shitengda/Documents/AI内容工厂资料库。这里存放的是你电脑里真实存在的文件，涵盖飞书导出的文档、课程资料、👸号素材、短视频素材、合同发票、项目资产、脚本和工具代码等。
 
 知识系统统一存放于 /Users/shitengda/Documents/Obsidian。这里包括Obsidian仓库、LLM Wiki项目、自动化脚本和生成的知识图谱页面。
 
@@ -561,7 +561,7 @@ AI内容工厂资料库/
 
 - 下载后还没确定用途的文件，先暂存在 00_待处理收件箱。
 - 把文章、报告、飞书导出、会议记录等资料，归入 01_知识输入。
-- 准备直接用于公众号、课程、短视频、海报的素材，放进 02_内容工厂。
+- 准备直接用于👸号、课程、短视频、海报的素材，放进 02_内容工厂。
 - 涉及 Seedance 图书、AI 流量项目、项目管理等长期项目，存入 03_项目资产。
 - 合同、发票、公司文件类，存放 04_经营资料。
 - 图片、视频、音频工程、压缩包、会议录音，放进 05_媒体素材。
@@ -583,7 +583,7 @@ AI内容工厂资料库/
 
 ![](img/728953b05acde328fec5cc057c9d7e2f.png)
 
-在 Obsidian 仓库中，我主要维护以下几块内容。“小石学长的仓库”是供人类阅读的主库，内部包含参考资料库、课程 SOP、公众号文章和自动化产物。“knowledge-base”是 LLM Wiki 项目目录，其中 raw/sources 保存证据索引，wiki/sources 保存 Source Collection，wiki/concepts 保存概念，wiki/entities 保存实体，wiki/synthesis 保存项目地图、课程 SOP 和综合判断。“_scripts”是自动化脚本目录，负责把电脑文件、Obsidian 和 LLM Wiki 打通。
+在 Obsidian 仓库中，我主要维护以下几块内容。“小石学长的仓库”是供人类阅读的主库，内部包含参考资料库、课程 SOP、👸号文章和自动化产物。“knowledge-base”是 LLM Wiki 项目目录，其中 raw/sources 保存证据索引，wiki/sources 保存 Source Collection，wiki/concepts 保存概念，wiki/entities 保存实体，wiki/synthesis 保存项目地图、课程 SOP 和综合判断。“_scripts”是自动化脚本目录，负责把电脑文件、Obsidian 和 LLM Wiki 打通。
 
 最关键的人工入口有三个。电脑资料总图.md 是总览图，适合从 Obsidian 内部浏览所有资料；内容工厂与Obsidian打通总控台.md 是操作面板，说明 AI 内容工厂、Obsidian 和 LLM Wiki 怎么分工；AI内容工厂资料库索引.md 是真实文件夹索引，方便从 Obsidian 直接跳到本机文件。
 
@@ -992,7 +992,7 @@ python _scripts/llm_wiki_graph_maintainer.py
 
 | 标题 | 原始热点或资料标题 |
 
-| 来源 | RSS、公众号、飞书、GitHub、搜索结果 |
+| 来源 | RSS、👸号、飞书、GitHub、搜索结果 |
 
 | 摘要 | 30 秒看懂 |
 
@@ -1041,7 +1041,7 @@ AI 承担最耗时的部分——读资料、归纳结构、拆页、补案例�
 
 ### 案例五：批量文章知识卡片化
 
-把过去积累的几十篇公众号文章批量整理成结构化知识卡片——这是一次性激活历史资产的高效方法：
+把过去积累的几十篇👸号文章批量整理成结构化知识卡片——这是一次性激活历史资产的高效方法：
 
 ```
 请读取 01_原始资料/公众号文章/ 目录下的所有 Markdown 文件。
@@ -1106,7 +1106,7 @@ requires:
 
 ### 二）什么时候用别人的 Skill，什么时候自己写
 
-适合直接使用现成 Skill 的场景是通用能力：读飞书文档、操作多维表格、做 PPT、写公众号、处理表格。在你还未形成稳定业务规则之前，可以用现成 Skill 先把流程跑通，积累经验。
+适合直接使用现成 Skill 的场景是通用能力：读飞书文档、操作多维表格、做 PPT、写👸号、处理表格。在你还未形成稳定业务规则之前，可以用现成 Skill 先把流程跑通，积累经验。
 
 **判断是否该自己写 Skill** 只需要一个标准：这件事以后是否还会做三次以上？更具体的信号：同一类任务做了三次以上、每次都要重复解释人设和格式、Agent 总是在同一个位置出错、你有固定模板和输出格式。
 
@@ -1192,7 +1192,7 @@ requires:
 
 ## 九、练习
 
-核心目标：构建个人 Obsidian AI 知识库大脑，搭建好后到社群或 AI 破局知识星球的帖子下晒出成果，参考下图
+核心目标：构建个人 Obsidian AI 知识库大脑，搭建好后到社群或 AI 赚钱知识星球的帖子下晒出成果，参考下图
 
 ![](img/d76f0d9e264b5f1429628304d7360c9e.png)
 
@@ -1206,7 +1206,7 @@ requires:
 
 + Anthropic Skills 官方仓库 — 包含 skill-creator、lark-doc、lark-base 等内容的 Skills 目录
 + larksuite/cli GitHub 仓库 — 飞书 CLI 开源工具
-+ cooderl/wewe-rss — 将公众号内容转换为 RSS 订阅
++ cooderl/wewe-rss — 将👸号内容转换为 RSS 订阅
 + Obsidian Web Clipper — 浏览器插件，一键将网页内容保存到 Obsidian
 + [Tavily](https://tavily.com) — 专为 AI Agent 设计的搜索 API
 + [Firecrawl](https://github.com/mendableai/firecrawl) — 抓取网页内容并转换为 Markdown

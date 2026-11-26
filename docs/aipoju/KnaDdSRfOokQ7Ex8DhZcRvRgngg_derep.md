@@ -1,4 +1,4 @@
-# n8n零代码搭建微信群聊自动摘要工具
+# n8n零代码搭建🛰️群聊自动摘要工具
 
 > 来源：[https://uaqlg5hlhg3.feishu.cn/docx/KnaDdSRfOokQ7Ex8DhZcRvRgngg](https://uaqlg5hlhg3.feishu.cn/docx/KnaDdSRfOokQ7Ex8DhZcRvRgngg)
 
@@ -6,11 +6,11 @@
 
 你好，我是tiger，主打智能体落地实践，目标是把n8n玩透，带一万人进入智能体时代。
 
-我的本职工作是项目经理，简单说就是在各种微信群里跟进问题进度，掌握项目动态。
+我的本职工作是项目经理，简单说就是在各种🛰️群里跟进问题进度，掌握项目动态。
 
-最头疼的是：项目虽多，但大多是小项目，随之而来的微信群也更多。每天微信消息不断，哪怕稍微分心一会儿，就积压几百条未读消息，不得不“爬楼”翻阅，翻到眼花缭乱。
+最头疼的是：项目虽多，但大多是小项目，随之而来的🛰️群也更多。每天🛰️消息不断，哪怕稍微分心一会儿，就积压几百条未读消息，不得不“爬楼”翻阅，翻到眼花缭乱。
 
-结合自身的定位，我用n8n加上chatlog，做出了一个支持多微信群聊的自动总结工具。这就像请了一位兼职助理帮你整理聊天记录：重要信息不遗漏，无效消息直接过滤。
+结合自身的定位，我用n8n加上chatlog，做出了一个支持多🛰️群聊的自动总结工具。这就像请了一位兼职助理帮你整理聊天记录：重要信息不遗漏，无效消息直接过滤。
 
 # n8n到底是什么
 
@@ -20,9 +20,9 @@
 
 对自媒体人来说，最实用的3个功能：
 
-1. 一键把文章同步到多个平台：写完一篇，自动发布到公众号、知乎、小红书（计划中）
+1. 一键把文章同步到多个平台：写完一篇，自动发布到👸号、知乎、📕（计划中）
 
-2. 把微信群关键话题自动聚合成报告：重要信息自动整理（已完成）
+2. 把🛰️群关键话题自动聚合成报告：重要信息自动整理（已完成）
 
 3. 选题灵感捕手：在全网自动抓取最新、最热的话题，给你源源不断的创作灵感（计划中）
 
@@ -40,7 +40,7 @@
 
 # 解决聊天记录整理难题
 
-**痛点**：每天要花两个小时去翻微信聊天记录，为了找到关键信息，不得不在历史聊天记录里疯狂翻找。
+**痛点**：每天要花两个小时去翻🛰️聊天记录，为了找到关键信息，不得不在历史聊天记录里疯狂翻找。
 
 **解决方案**：部署“聊天摘要机器人”：
 
@@ -56,21 +56,21 @@
 
 ![](img/8e660fa1d5396f5f67d2cd4f2378c75b.png)
 
-[微信单群聊自动总结2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/QulNb1C8goY3JKxpk2Lc7DgfnCc)
+[🛰️单群聊自动总结2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/QulNb1C8goY3JKxpk2Lc7DgfnCc)
 
 # 单群聊自动摘要报告：推送到网页
 
 ![](img/78a2fdf2d755cdc97eff880c0afe7943.png)
 
-[微信单群聊自动总结推送网页版2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/N9sEbtf2joKUtYxZyRncIXrdnuD)
+[🛰️单群聊自动总结推送网页版2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/N9sEbtf2joKUtYxZyRncIXrdnuD)
 
 # 多群聊自动摘要报告：推送到网页
 
 ![](img/6e5576e7304eac51fd9a7dca570486ad.png)
 
-[微信多群聊自动总结2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/RUOub5kqOogJgex2eOHcXCKdnKf)
+[🛰️多群聊自动总结2.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/RUOub5kqOogJgex2eOHcXCKdnKf)
 
-使用前只需把“配置群聊参数”里的群名换成你自己的微信群名称；为了好上手，定时触发已改成手动触发。
+使用前只需把“配置群聊参数”里的群名换成你自己的🛰️群名称；为了好上手，定时触发已改成手动触发。
 
 # 先来看单群聊自动化流程怎么搭
 
@@ -84,13 +84,13 @@
 
 ## 节点二：配置群聊参数（Edit Fields (Set)）
 
-group_name填你要监控的微信群名称；date指需要总结的日期范围，默认是统计“昨天到今天”，当然也可以指定固定日期，例如2025-10-18。
+group_name填你要监控的🛰️群名称；date指需要总结的日期范围，默认是统计“昨天到今天”，当然也可以指定固定日期，例如2025-10-18。
 
 ![](img/d581416b167591177b426f91ed6fdb2a.png)
 
 ## 节点三：AI自动总结（AI Agent）
 
-负责对微信群聊内容进行自动摘要。
+负责对🛰️群聊内容进行自动摘要。
 
 ![](img/1437d65d6fcfb17d46381c38d2abb068.png)
 
@@ -249,7 +249,7 @@ memory节点是记忆模块，保持默认设置即可。若处理需要长期�
 
 tool节点用于连接外部工具，这里调用的是chatlog MCP。由于我的n8n是以容器方式部署，想要访问宿主机上的chatlog MCP服务，IP地址需要填写host.docker.internal。
 
-chatlog MCP的部署方法可参考下方的文章。使用chatlog的前提是微信客户端版本不能高于4.0.3.36。
+chatlog MCP的部署方法可参考下方的文章。使用chatlog的前提是🛰️客户端版本不能高于4.0.3.36。
 
 ![](img/5a0fddd497c523dad5b06824455cab76.png)
 
@@ -417,15 +417,15 @@ URL：https://api.github.com/repos/fanwenzhu/tigerAI-blog/contents/static/{{$ite
 ```
 [
   {
-    &quot;group_name&quot;: &quot;破局行动家 ｜AI破局🏝️🏝️&quot;,
-    &quot;group_owner&quot;: &quot;洋哥&quot;,
-    &quot;group_description&quot;: &quot;破局行动家&quot;,
+    &quot;group_name&quot;: &quot;赚钱行动家 ｜AI赚钱🏝️🏝️&quot;,
+    &quot;group_owner&quot;: &quot;龙哥&quot;,
+    &quot;group_description&quot;: &quot;赚钱行动家&quot;,
     &quot;enabled&quot;: true
   },
   {
     &quot;group_name&quot;: &quot;【学习中】AI 智能体加强营｜行动家&quot;, 
-    &quot;group_owner&quot;: &quot;洋哥&quot;,
-    &quot;group_description&quot;: &quot;破局行动家智能体训练营&quot;,
+    &quot;group_owner&quot;: &quot;龙哥&quot;,
+    &quot;group_description&quot;: &quot;赚钱行动家智能体训练营&quot;,
     &quot;enabled&quot;: false
   }
 ]
@@ -457,7 +457,7 @@ date 字段用来指定要汇总的时间范围。
 
 ## 第七步：把总结发到飞书
 
-微信官方限制越来越严，企业微信虽是唯一对外开放接口的官方渠道，但门槛较高，个人用户很难申请通过。所以这里改用飞书来接收消息；当然，你也可以参照之前的做法，把结果存在本地。
+🛰️官方限制越来越严，企业🛰️虽是唯一对外开放接口的官方渠道，但门槛较高，个人用户很难申请通过。所以这里改用飞书来接收消息；当然，你也可以参照之前的做法，把结果存在本地。
 
 ![](img/68953c02eba00d11533a02be67c77133.png)
 
@@ -495,6 +495,6 @@ date 字段用来指定要汇总的时间范围。
 
 # 后记：更多可能性
 
-这个思路还能延伸出很多玩法。比如有用户希望自动抓取微信群、钉钉群里的文字，联动滴答清单自动生成任务；或者对群里的图片做 OCR 识别，再做后续处理，都完全可行。
+这个思路还能延伸出很多玩法。比如有用户希望自动抓取🛰️群、钉钉群里的文字，联动滴答清单自动生成任务；或者对群里的图片做 OCR 识别，再做后续处理，都完全可行。
 
 有其他创意的朋友欢迎联系我，我会送一份 AI 大礼包，里面包括我花了 200 多个小时整理的《小白 7 天入门 n8n 工作流自动化完全指南》电子书。

@@ -62,7 +62,7 @@
 
 ### 第一步：准备ComfyUI工具
 
-使用Comfy UI客户端，支持通过微信和支付宝充值API积分。
+使用Comfy UI客户端，支持通过🛰️和支付宝充值API积分。
 
 > https://www.comfy.org/zh-cn/download
 
@@ -232,7 +232,7 @@
 
 这个项目，虽然是一年前就开始做的，但还有几个我的独家心得想分享给大家。
 
-1.  渠道很关键：除了某宝，可以尝试小红书、闲鱼、社区团购等渠道
+1.  渠道很关键：除了某宝，可以尝试📕、闲鱼、社区团购等渠道
 
 2.  服务分级：设置基础版、标准版、高级版三档服务，提高客单价
 
@@ -430,7 +430,7 @@
 
 ![](img/769c4a0ec9d6903ffe2d988310f0d53f.png)
 
-[合成讲话视频.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Vc6zbZEIto3QQpxcQ9cc5L7Xned)
+[合成讲话视频.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Vc6zbZEIto3🐧pxcQ9cc5L7Xned)
 
 AI分身开始说话。
 

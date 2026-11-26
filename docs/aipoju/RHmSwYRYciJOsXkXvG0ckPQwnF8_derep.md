@@ -249,7 +249,7 @@ touch ~/.claude/CLAUDE.md
 
 ### 2.3 中国做单人公司的三个特殊考量
 
-#### 2.3.1 国产模型链路 + 微信生态 + 合规
+#### 2.3.1 国产模型链路 + 🛰️生态 + 合规
 
 如果你在中国大陆做独资公司，有三个海外读者不需要面对的考量：
 
@@ -261,11 +261,11 @@ DeepSeek V4 提供 Anthropic 兼容 + OpenAI 兼容双端点——这意味着�
 
 社区有个开源项目 deepclaw 专门做这个——用 Claude Code 的自主 agent loop 跑 DeepSeek V4，“同样的 UX，便宜 17 倍”。中文独资公司预算有限，这是个实在的省钱方案。
 
-国产模型还有个不对称优势：中文语感。让 GPT-5.4 把文章改成小红书风格，输出“AI 味重”；让 DeepSeek 或 Kimi 做同样的事，中文表达更接近真实创作者。
+国产模型还有个不对称优势：中文语感。让 GPT-5.4 把文章改成📕风格，输出“AI 味重”；让 DeepSeek 或 Kimi 做同样的事，中文表达更接近真实创作者。
 
 所以中文自媒体的最优解常是“主框架用 Claude Code/Codex 跑流程，去 AI 味环节切国产模型”——按环节选模型，不是一个模型用到底。
 
-第二，**微信生态**。微信是中国的“第二操作系统”。CC/Codex 对微信原生支持有限，要自己搭 MCP server。OpenClaw 中文社区在这块领先——WeChat Article Writer、xiaohu-wechat-format 等 skill 把“微信内容生产”当核心能力。
+第二，**🛰️生态**。🛰️是中国的“第二操作系统”。CC/Codex 对🛰️原生支持有限，要自己搭 MCP server。OpenClaw 中文社区在这块领先——WeChat Article Writer、xiaohu-wechat-format 等 skill 把“🛰️内容生产”当核心能力。
 
 第三，**合规**。数据出境、敏感词、个保法都是硬约束。一个真实的失败教训：有团队把私域客户数据写进了公开 GitHub 仓库的 .claude/ 目录，一次 commit 就泄漏了——这在个保法下是法律责任，不只是“难看”。
 
@@ -273,13 +273,13 @@ DeepSeek V4 提供 Anthropic 兼容 + OpenAI 兼容双端点——这意味着�
 
 举个真实的中文独资公司选型案例（基于公开案例归纳）。
 
-一个做知识付费的超级个体，主要工作是：公众号 + 小红书内容生产（70% 时间）、知识星球运营（20%）、偶尔接咨询单（10%）。
+一个做知识付费的超级个体，主要工作是：👸号 + 📕内容生产（70% 时间）、知识星球运营（20%）、偶尔接咨询单（10%）。
 
 他的选型逻辑：
 
 1. 主框架选 Claude Code —— 内容生产 skill 生态最丰富（omnithink-writer / xiaohongshu-forge / humanize-forge 等）
 
-2. 微信内容和格式处理 → OpenClaw（利用 WeChat Article Writer、xiaohu-wechat-format 等 skill）
+2. 🛰️内容和格式处理 → OpenClaw（利用 WeChat Article Writer、xiaohu-wechat-format 等 skill）
 
 3. 去 AI 味、中文润色环节 → 切换到 DeepSeek 或 Kimi，避免“AI 味重”
 
@@ -293,7 +293,7 @@ DeepSeek V4 提供 Anthropic 兼容 + OpenAI 兼容双端点——这意味着�
 
 可这样搭配：
 
-- 定时发文：HEARTBEAT.md 配合 OpenClaw，搞定小红书定时推送（Claude Code 本身不自带 cron）
+- 定时发文：HEARTBEAT.md 配合 OpenClaw，搞定📕定时推送（Claude Code 本身不自带 cron）
 - 模型接力：平时以 Claude 为主，润色中文、去 AI 味时切换 DeepSeek 或 Kimi，中文语感更自然
 - 知识管理：PARA 方法论搭配 .claude/ 目录，双轨运行（第 3 章会展开）
 
@@ -691,7 +691,7 @@ AI 助手的能力由这四件套组成。很多人分不清，容易混用。�
 | --- | --- | --- |
 | AI 写完代码后自动运行 prettier | hooks（PostToolUse + Edit） | 见 5.3 脚本改一行 |
 | 输入“/审稿”就启动完整审稿流程 | commands | 建 `.claude/commands/审稿.md` |
-| 写公众号文章时使用我的风格 | skills | 安装 omnithink-writer / doc-clone |
+| 写👸号文章时使用我的风格 | skills | 安装 omnithink-writer / doc-clone |
 | 派一个专家做竞品调研 | agents | 建 `.claude/agents/competitor-researcher.md` |
 | AI 修改 .env 文件前必须征求我同意 | hooks（PreToolUse + match .env） | matcher 设为 Edit 并配置路径过滤 |
 
@@ -847,9 +847,9 @@ auto_start = true
 
 #### 6.1.2 真实案例 + 反模式
 
-**真实案例**：开源项目 iniwap/AIWriteX（微信公众号全自动 AI 工具），把“过朱雀检测”做成了独立模块——这是 2026 年中文 AI 自媒体的硬指标。它的多平台分发覆盖公众号、小红书、百家号、抖音。
+**真实案例**：开源项目 iniwap/AIWriteX（🛰️👸号全自动 AI 工具），把“过朱雀检测”做成了独立模块——这是 2026 年中文 AI 自媒体的硬指标。它的多平台分发覆盖👸号、📕、百家号、抖音。
 
-**反模式（真实失败）**：很多创作者用 AI 生成内容后直接发布，结果在 2026 Q1 遭遇大规模平台限流——公众号朱雀检测、小红书原创度算法都能识别出“AI 直接生成”的内容并予以降权。修复办法：发布前必须经过“去 AI 味”环节（可以用 hook 自动运行 humanize-forge）。AI 写完不等于能发，中间必须有一步“拉回人味”的过程。
+**反模式（真实失败）**：很多创作者用 AI 生成内容后直接发布，结果在 2026 Q1 遭遇大规模平台限流——👸号朱雀检测、📕原创度算法都能识别出“AI 直接生成”的内容并予以降权。修复办法：发布前必须经过“去 AI 味”环节（可以用 hook 自动运行 humanize-forge）。AI 写完不等于能发，中间必须有一步“拉回人味”的过程。
 
 第二个反模式是“过度 batch”。有人为了“规模化”，一次性让 AI 生成几十篇批量发布。结果批量生成等于批量同质——AI 在同一上下文里连续生成 10 篇，必然惊人地相似，平台算法一眼就能识破。规模化不等于批量化。
 
@@ -1107,11 +1107,11 @@ Claude Code 在 2026-02-05 发布的 Agent Teams，引入了 peer-to-peer mailbo
 
 再看一个具体的演进案例。某知识付费个体工作室，按这个路线发展：
 
-**第一阶段（头三个月）：单一智能体。** 用一个 Claude Code，配好内容创作的 CLAUDE.md，装入 omnithink-writer、humanize-forge 等技能，再加一个发布前用来“去 AI 味”的钩子。每天靠它撰写公众号文章。
+**第一阶段（头三个月）：单一智能体。** 用一个 Claude Code，配好内容创作的 CLAUDE.md，装入 omnithink-writer、humanize-forge 等技能，再加一个发布前用来“去 AI 味”的钩子。每天靠它撰写👸号文章。
 
 **第二阶段（3 到 6 个月）：多智能体分工。** 他意识到写作、制图、排版是不同的活儿，于是拆成三个智能体：writer 负责稿件，designer 负责封面（调用 SVG 技能），publisher 负责排版和发布。三者通过 10-主稿/ 和 30-视觉资产/ 两个目录来传递文件。
 
-**第三阶段（半年后）：智能体团队。** 他开始运营矩阵账号（5 个公众号），每个账号配一套智能体团队，共享 ~/.claude/skills/ 里的能力层，但各自拥有独立的 projects/<号>/ 工作空间。他本人担任“总编”，靠 PROGRESS.md 查看各个账号进度，并通过共享文件进行调度。
+**第三阶段（半年后）：智能体团队。** 他开始运营矩阵账号（5 个👸号），每个账号配一套智能体团队，共享 ~/.claude/skills/ 里的能力层，但各自拥有独立的 projects/<号>/ 工作空间。他本人担任“总编”，靠 PROGRESS.md 查看各个账号进度，并通过共享文件进行调度。
 
 这里要抓住演进的核心：每一步都是在上一步的基础上自然生长，而非提前规划。他最初并没有定下“要打造矩阵号智能体团队”这个目标，而是先把一个账号做扎实，让需求自然推动他向前。个体工作室的演进逻辑始终是“先把一个做透，再复制扩张”，而不是“先搭大框架”。这也印证了第 1 章中 A/B 对比的结论——文件系统是生长出来的，不是设计出来的。
 

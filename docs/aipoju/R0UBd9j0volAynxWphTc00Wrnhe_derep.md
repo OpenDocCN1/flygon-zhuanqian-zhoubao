@@ -8,7 +8,7 @@
 
 1.[《学习使用Midjourney绘画合集（持续更新）》：https://vkg4ozcps1.feishu.cn/docx/IDCNdfTRMouFS7xxxlpcuO4QnZh]
 
-2.[拆解当下小红书最🔥的水下人物头像prompt](https://vkg4ozcps1.feishu.cn/docx/FFQfdQSCooZglcxXsLscVUM2nKc?from=from_copylink)
+2.[拆解当下📕最🔥的水下人物头像prompt](https://vkg4ozcps1.feishu.cn/docx/FFQfdQSCooZglcxXsLscVUM2nKc?from=from_copylink)
 
 3.[使用Midjourney绘画教程｜如何在对话框中输入中文一键转化成英文prompt？](https://vkg4ozcps1.feishu.cn/docx/Sh1ddF7O7o7JUpxnmCjcAZ8rnLc?from=from_copylink)
 
@@ -48,7 +48,7 @@
 
 21.[使用Midjourney绘制佛祖、菩萨法相](https://vkg4ozcps1.feishu.cn/docx/WS6OdN4NQojzgixi4SWcKgTOnMF)
 
-保存微信扫码加入《Midjourney魔法师养成记》专栏，内容持续更新，期待与你一起探索 AI 绘画
+保存🛰️扫码加入《Midjourney魔法师养成记》专栏，内容持续更新，期待与你一起探索 AI 绘画
 
 ![](img/a7fbf3f8b0e51193fa9ea67c7c32b6b2.png)
 
@@ -64,7 +64,7 @@
 
 2. 视频拍摄与剪辑：个人视频号已发布 70 条作品。
 
-3. 个人公众号运营，粉丝超过 1000➕
+3. 个人👸号运营，粉丝超过 1000➕
 
 ## 【自我评价】
 

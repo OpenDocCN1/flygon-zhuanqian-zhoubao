@@ -1,10 +1,10 @@
-# AI破局线下聚会组织全攻略
+# AI赚钱线下聚会组织全攻略
 
 > 来源：https://gzzcsagi.feishu.cn/docx/Ly5ddjJUUo68wsxV5frcAwu2nkb
 
 [新人组局流程SOP](https://d16rg8unadx.feishu.cn/wiki/Ei1swSZMMi8mDRk3CJbcgsScnkb?from=from_copylink)
 
-[AI破局星推官分销物料工具包](https://d16rg8unadx.feishu.cn/wiki/Bchmws0oiiQeYfk9wFocLiKMnhg?from=from_copylink)
+[AI赚钱星推官分销物料工具包](https://d16rg8unadx.feishu.cn/wiki/Bchmws0oiiQeYfk9wFocLiKMnhg?from=from_copylink)
 
 # 实战组局经验笔记
 
@@ -34,13 +34,13 @@
 
 ![](img/47e28ab9553cc6df61db3404d2bb9ecd.png)
 
-## 2、周二：立即联系官方清程老师（微信：poju2329）提交审核
+## 2、周二：立即联系官方清程老师（🛰️：poju2329）提交审核
 
 ![](img/09298e450b59ad9d9819a638096c97f9.png)
 
 ## 3、周三至周五：利用三天时间全渠道宣传
 
-覆盖城市社群、朋友圈、公众号、小红书等平台，每天上午和晚上各推送一次。
+覆盖城市社群、朋友圈、👸号、📕等平台，每天上午和晚上各推送一次。
 
 撰文与制作图片可交给豆包、DeepSeek等AI助手，围绕活动主题创作。
 
@@ -148,16 +148,16 @@
 
 喊出口号（示例）：
 
-AI破局俱乐部，满帆前往AGI时代。
+AI龙哥盟，满帆前往AGI时代。
 
 坚信AGI时代，真诚，利他，聚焦，广州 yeah。
 
 2. 提醒补签到
 为了按时退还押金，务必再次提醒大家补签到。
 
-若有非圈友参加，可了解其感受，并介绍AI破局俱乐部。
+若有非圈友参加，可了解其感受，并介绍AI龙哥盟。
 
-[AI破局星推官分销物料工具包](https://d16rg8unadx.feishu.cn/wiki/Bchmws0oiiQeYfk9wFocLiKMnhg)
+[AI赚钱星推官分销物料工具包](https://d16rg8unadx.feishu.cn/wiki/Bchmws0oiiQeYfk9wFocLiKMnhg)
 
 ### 活动照片与内容传播
 
@@ -173,9 +173,9 @@ AI破局俱乐部，满帆前往AGI时代。
 
 示例如下：
 
-> 哦对，如果觉得有收获，可以在破局平台写一篇活动复盘[呲牙]
+> 哦对，如果觉得有收获，可以在赚钱平台写一篇活动复盘[呲牙]
 
-> 在AI破局俱乐部知识星球发布星球贴，打上 #线下聚会 标签
+> 在AI龙哥盟知识星球发布星球贴，打上 #线下聚会 标签
 
 > @所有人 大家可以把优秀的复盘帖转发到城市群、朋友圈～
 
@@ -193,7 +193,7 @@ AI破局俱乐部，满帆前往AGI时代。
 | --- | --- |
 | 北京 10 场组局!近 300 人次，一文讲透组局全流程! | https://t.zsxq.com/5Hj0L |
 | 老板视角？从个体第 1到盘活全国组局 | https://t.zsxq.com/8XnvU |
-| AIP 线下破局!5 次场场爆满，从观众到上海组局官 | https://t.zsxq.com/AdRtL |
+| AIP 线下赚钱!5 次场场爆满，从观众到上海组局官 | https://t.zsxq.com/AdRtL |
 | 32 人场:小白首次组局 88.88%高到座率 | https://t.zsxq.com/oUE1s |
 | 一年 20 场线下组局复盘，你想知道的细节都在这里 | https://t.zsxq.com/rDXzU |
 

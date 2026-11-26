@@ -38,7 +38,7 @@ AI爱好者们注意，又一新玩法来袭！本次升级内容[手把手教�
 
 ![](img/a6e1505428298fcb45dbfa2094966b0f.png)
 
-注册时，即便开启了魔法上网，仍可能面临区域限制。别担心，Adspower 指纹浏览器可以帮你解决。
+注册时，即便开启了🪜，仍可能面临区域限制。别担心，Adspower 指纹浏览器可以帮你解决。
 
 下载地址：https://www.adspower.net/download，按需下载对应电脑版本即可。
 
@@ -219,7 +219,7 @@ AI爱好者们注意，又一新玩法来袭！本次升级内容[手把手教�
 
 https://colab.research.google.com/github/metafeng/Binder/blob/master/openvoice.ipynb
 
-> Colab 是 Google 提供的在线 Python 环境，需要科学上网🪜。
+> Colab 是 Google 提供的在线 Python 环境，需要🪜🪜。
 
 ![](img/04c24c830f64cd0abfd3fff7fb1515c7.png)
 

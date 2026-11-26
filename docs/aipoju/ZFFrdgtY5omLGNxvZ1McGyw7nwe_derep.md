@@ -331,7 +331,7 @@ FFmpeg可以自定义分辨率、字幕样式、叠加效果等，按需调整�
 ### 参考资料
 
 + Coze智能体手册 — 了解Coze工作流和智能体搭建方法 https://aipoju.com/docx/9f897a07-8e9b-4375-9654-1e93c3ab9ebc/I4DVdVUXQoXzCfxdqYTcKni8nTe?from=from_copylink
-+ 破局AI编程手册 — 掌握AI辅助编程基本能力 https://aipoju.com/docx/c11c87c0-ab9c-445a-b2d6-8c002d381b08/VKuxdxhF7oto6vxi0wgc4A4annf?from=from_copylink
++ 赚钱AI编程手册 — 掌握AI辅助编程基本能力 https://aipoju.com/docx/c11c87c0-ab9c-445a-b2d6-8c002d381b08/VKuxdxhF7oto6vxi0wgc4A4annf?from=from_copylink
 
 ### 需要注册的账号
 

@@ -65,7 +65,7 @@ N8N的几个关键特性，非常适合AI视频创作者或项目开发者作为
 
 2. 社交平台爆款内容流水线
 
-- 每日定时抓取选题 → AI撰写脚本 → 生成画面 → 制作视频 → 添加字幕 → 发布至抖音/小红书
+- 每日定时抓取选题 → AI撰写脚本 → 生成画面 → 制作视频 → 添加字幕 → 发布至抖音/📕
 
 3. 图文快闪视频生成器
 
@@ -151,7 +151,7 @@ N8N的几个关键特性，非常适合AI视频创作者或项目开发者作为
 
 [Workflow-video-draft-5681.zip](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/F0OGbkxuwoMXpIxXF87cqn7pnUd)
 
-这是上个月参考破局星球的帖子手动搭建的，特别感谢焦哥，相关文档链接：https://breakout.findyiai.com/topic-details/5125414282552144
+这是上个月参考赚钱星球的帖子手动搭建的，特别感谢焦哥，相关文档链接：https://breakout.findyiai.com/topic-details/5125414282552144
 
 # 五、零基础上手：N8N本地部署全流程
 
@@ -352,7 +352,7 @@ docker run -d \
 
 ![](img/6c4716a409031d17f130c7a2557fbd42.png)
 
-> **注意：安装失败时，记得开启魔法上网，或者配置好Docker Engine**
+> **注意：安装失败时，记得开启🪜，或者配置好Docker Engine**
 
 然后打开Docker后，即可看到对应容器，点击下方链接进入n8n本地端口。
 

@@ -1,4 +1,4 @@
-# 小红书爆款笔记批量采集，无需RPA也能轻松搭建
+# 📕爆款笔记批量采集，无需RPA也能轻松搭建
 
 来源：https://svox0dxsvym.feishu.cn/docx/ZkdpdBtxZocTRfxVuCucJbV5nGh
 
@@ -6,7 +6,7 @@
 
 ## 场景痛点
 
-你是小红书的资深用户吗？想要快速定位爆款笔记，你习惯怎么操作？
+你是📕的资深用户吗？想要快速定位爆款笔记，你习惯怎么操作？
 
 是否需要逐条查看点赞数、收藏数与评论数？
 
@@ -18,7 +18,7 @@
 
 ![](img/70a8866ec4175a7a9767ad13900db851.png)
 
-[小红书关键词爆款.mov](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/DLB6bjhdloD9qLxNS8KcgZKOn9g)
+[📕关键词爆款.mov](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/DLB6bjhdloD9qLxNS8KcgZKOn9g)
 
 ## 工作流架构图
 

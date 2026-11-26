@@ -17,7 +17,7 @@
 - 开源飞书文档
 - GitHub 仓库
 - 知识星球
-- 优质公众号
+- 优质👸号
 
 参考链接：
 
@@ -27,7 +27,7 @@
 - https://github.com/yzfly/LangGPT
 - [openai官方《提示词工程课》超详细中文笔记](https://ec26ubh65w.feishu.cn/docx/PuULdQP3wojyZYxn157cnsDXnqe)
 
-推荐公众号：南瓜博士、赛博禅心、AI 产品沉思录、Web3 天空之城
+推荐👸号：南瓜博士、赛博禅心、AI 产品沉思录、Web3 天空之城
 
 ### 面对陌生概念，新手该如何搜索？
 

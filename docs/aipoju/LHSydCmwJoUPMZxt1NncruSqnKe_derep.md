@@ -1,4 +1,4 @@
-# 用AI做蛇年微信红包封面实操指南
+# 用AI做蛇年🛰️红包封面实操指南
 
 > 参考来源：https://vkg4ozcps1.feishu.cn/docx/LHSydCmwJoUPMZxt1NncruSqnKe
 
@@ -10,9 +10,9 @@
 
 个人创作者想要注册，需满足以下任一条件：
 
-- 个人公众号：粉丝数不低于100人。
+- 个人👸号：粉丝数不低于100人。
 - 个人视频号：粉丝数不低于100个。
-- 视频号已绑定微信表情开放平台账号，且旗下专辑下载次数达到500或200。
+- 视频号已绑定🛰️表情开放平台账号，且旗下专辑下载次数达到500或200。
 
 ### 2.封面上传页面操作
 
@@ -143,7 +143,7 @@ red background, flat 2D, minimalist style, abstract, Quentin Blake, rich imagina
 
 ![](img/a263994d3c052f430796a938a749a644.png)
 
-**小贴士：**上传到微信红包封面后，平台会自动添加边框，点开红包时图片可能显示不全，该如何解决？
+**小贴士：**上传到🛰️红包封面后，平台会自动添加边框，点开红包时图片可能显示不全，该如何解决？
 
 ![](img/a73ff4ffbacfb8e3594cf014f9de30e2.png)
 
@@ -223,7 +223,7 @@ red background, flat 2D, minimalist style, abstract, Quentin Blake, rich imagina
 
 ### One more thing
 
-换个角度思考：过年发微信红包图个吉利，送上美好祝福，并不一定非要有“蛇”元素。打开思路，吉祥喜庆的图片多的是~
+换个角度思考：过年发🛰️红包图个吉利，送上美好祝福，并不一定非要有“蛇”元素。打开思路，吉祥喜庆的图片多的是~
 
 ![](img/4b7c1039271ed24ad4b88357595fb78a.png)
 
@@ -233,7 +233,7 @@ fireworks,colourful,rich imagination,Quentin Blake.flat 2D style, minimalist sty
 
 ![](img/e5fe53c7d2ba735a4a96a30734338fda.png)
 
-**同样可以制作圣诞节微信红包封面**
+**同样可以制作圣诞节🛰️红包封面**
 
 ![](img/05e612ad8ebd5d2ca1c125fd0139c08b.png)
 
@@ -253,7 +253,7 @@ fireworks,colourful,rich imagination,Quentin Blake.flat 2D style, minimalist sty
 
 ![](img/6f948bfc79dff2742f2867ab0d73f230.png)
 
-第四步：上传至微信红包封面制作平台
+第四步：上传至🛰️红包封面制作平台
 
 ![](img/5a7c9881c021c7a410cd5f643245b606.png)
 
@@ -265,9 +265,9 @@ fireworks,colourful,rich imagination,Quentin Blake.flat 2D style, minimalist sty
 
 第五步：提交审核
 
-## 微信红包封面变现思路
+## 🛰️红包封面变现思路
 
-### 1.私域成交微信红包封面
+### 1.私域成交🛰️红包封面
 
 ![](img/d4e6b9c4815effefaac2d7098e605498.png)
 
@@ -277,8 +277,8 @@ fireworks,colourful,rich imagination,Quentin Blake.flat 2D style, minimalist sty
 
 ![](img/e23b07e572aed1058cd0da396e16ad24.png)
 
-### 3.小红书成交
+### 3.📕成交
 
 ![](img/57f0c6762906e17cdb3dfefa576154ee.png)
 
-用人工智能绘图制作微信红包封面，是不是非常棒？学以致用！祝大家玩得开心，元旦快乐，新春快乐！2025年让我们继续同行，一起探索AI~
+用人工智能绘图制作🛰️红包封面，是不是非常棒？学以致用！祝大家玩得开心，元旦快乐，新春快乐！2025年让我们继续同行，一起探索AI~

@@ -576,7 +576,7 @@ Cursor 里你可能会遇到需要切到某文件夹下执行命令的情况。
 
 ### 三）Python 教程
 
-过去，我们在微信机器人教程 [0 基础如何打造你的微信机器人？ ](https://zzi7a49xoa.feishu.cn/wiki/MhYswEpUHimJDZkLLXlcWORVnje)里介绍过怎么在 linux 环境安装 Python，还有什么是 Python 虚拟环境。
+过去，我们在🛰️机器人教程 [0 基础如何打造你的🛰️机器人？ ](https://zzi7a49xoa.feishu.cn/wiki/MhYswEpUHimJDZkLLXlcWORVnje)里介绍过怎么在 linux 环境安装 Python，还有什么是 Python 虚拟环境。
 
 > Python 的虚拟环境是独立的 Python 运行空间，用于隔离不同项目的依赖库，避免和系统 Python 版本冲突。
 

@@ -1,12 +1,12 @@
-# N8N 与 Coze 联手：AI 公众号全自动写作流，7 天实战复盘
+# N8N 与 Coze 联手：AI 👸号全自动写作流，7 天实战复盘
 
 来源：https://ocnh25sxi8ai.feishu.cn/docx/IenPdkndho3yAhxUed9cHuCUnfg
 
 大家好，我是工作流实践者小鱼。
 
-最近社群里关于 N8N 自动化的讨论非常火爆，尤其是洋哥在 11 月 10 日发起的那场投票——“会不会拥有碾压式的超级优势？”，点燃了不少“AI 破局”朋友的热情。这让我想到一个更狠的内容生产思路：垂直账号 + 全自动化，打造内容永动机。
+最近社群里关于 N8N 自动化的讨论非常火爆，尤其是龙哥在 11 月 10 日发起的那场投票——“会不会拥有碾压式的超级优势？”，点燃了不少“AI 赚钱”朋友的热情。这让我想到一个更狠的内容生产思路：垂直账号 + 全自动化，打造内容永动机。
 
-我用了整整 7 天，把这个想法落地为一套能真正跑通的“六位一体”超级工作流。它和市面上那些“玩具”方案的本质区别在于：完整打通了从选题到公众号草稿箱的“最后一公里”。
+我用了整整 7 天，把这个想法落地为一套能真正跑通的“六位一体”超级工作流。它和市面上那些“玩具”方案的本质区别在于：完整打通了从选题到👸号草稿箱的“最后一公里”。
 
 这套“六位一体”流程包括：
 
@@ -14,14 +14,14 @@
 2. **AI 爆款分析**：辅助选题决策。
 3. **自动素材采集**：解决内容空洞问题。
 4. **AI 原创写作**：产出有“人味”的稿件。
-5. **AI 智能作图**：自动配图，并同步至微信图床。
-6. **AI 排版发布**：把脏活累活全部代劳，直接存入公众号草稿箱。
+5. **AI 智能作图**：自动配图，并同步至🛰️图床。
+6. **AI 排版发布**：把脏活累活全部代劳，直接存入👸号草稿箱。
 
-这才是公众号自动化的真正“完全体”。
+这才是👸号自动化的真正“完全体”。
 
 （这个“垂直账号 + 自动化”的顶层思路来自千寻有术老师，特别感谢千寻老师授权！）
 
-我花了 7 天时间，把各种报错和坑全部踩平。接下来，我会用 N8N 和 Coze 两款工具，手把手带你搭建这套“公众号专属工作流”。
+我花了 7 天时间，把各种报错和坑全部踩平。接下来，我会用 N8N 和 Coze 两款工具，手把手带你搭建这套“👸号专属工作流”。
 
 现在，进入实操。
 
@@ -122,21 +122,21 @@ N8N 原生不支持飞书操作，需要装社区插件。
 
 ![](img/598d584d691b6534834b9cd01e054010.png)
 
-### 3. 微信公众号（发布终端）
+### 3. 🛰️👸号（发布终端）
 
 > 💡 重要提示：
 
-> 这一步不需要你的公众号认证！只需要是个人订阅号，并且已实名就可以了。
+> 这一步不需要你的👸号认证！只需要是个人订阅号，并且已实名就可以了。
 
-1. 登录你的微信公众号后台（https://developers.weixin.qq.com/platform?tab1=basicInfo&tab2=dev）。
+1. 登录你的🛰️👸号后台（https://developers.weixin.qq.com/platform?tab1=basicInfo&tab2=dev）。
 
-1. 在往下滑，找到【公众号】
+1. 在往下滑，找到【👸号】
 
 ![](img/f52f96400161853ea5cdf8a8ac8995c7.png)
 
-1. **获取 AppID**：把【公众号开发信息】里的 AppID(应用 ID) 复制到小本本。
+1. **获取 AppID**：把【👸号开发信息】里的 AppID(应用 ID) 复制到小本本。
 
-1. **获取 AppSecret**：点击 AppSecret(应用密钥)** 旁边的**【重置】。管理员微信扫码确认后，会显示一串新的密钥，立刻复制到小本本（它只显示一次）。
+1. **获取 AppSecret**：点击 AppSecret(应用密钥)** 旁边的**【重置】。管理员🛰️扫码确认后，会显示一串新的密钥，立刻复制到小本本（它只显示一次）。
 
 ![](img/0facff0ac4141c36c492fa78da50c8df.png)
 
@@ -170,7 +170,7 @@ N8N 原生不支持飞书操作，需要装社区插件。
 
 + **注意**：在 N8N 里用的时候，格式是 Bearer 你的 key（Bearer 后面有个空格）。
 
-1. **公众号爬虫 (极致了数据)**
+1. **👸号爬虫 (极致了数据)**
 
 + **地址**: https://dajiala.com/main/interface?actnav=0
 
@@ -194,9 +194,9 @@ N8N 原生不支持飞书操作，需要装社区插件。
 
 1. 飞书 App Secret
 
-1. 微信 App ID
+1. 🛰️ App ID
 
-1. 微信 App Secret
+1. 🛰️ App Secret
 
 1. 阿里 AI Key
 
@@ -216,7 +216,7 @@ N8N 原生不支持飞书操作，需要装社区插件。
 
 ![](img/4545f30ecd7ebeaf32207b3d6a5893d3.png)
 
-**本章目标：** 搭建一个工作流，实现“输入关键词 -> 自动爬取 N 篇公众号文章 -> 自动存入飞书多维表格”。
+**本章目标：** 搭建一个工作流，实现“输入关键词 -> 自动爬取 N 篇👸号文章 -> 自动存入飞书多维表格”。
 
 ### 步骤 1：Set 节点 - 设定启动变量
 
@@ -1187,17 +1187,17 @@ return parsed;
 
 首先，从飞书里读取“图片提示词”（上一阶段 AI 生成的）。
 
-接着进入循环：对每条提示词，调用 AI 作图，下载图片，上传到微信临时素材库，获取图片 URL。
+接着进入循环：对每条提示词，调用 AI 作图，下载图片，上传到🛰️临时素材库，获取图片 URL。
 
 循环结束后，把所有正文图片 URL 汇总。
 
-循环结束后，单独取出第一张图，上传到微信永久素材库，获取 media_id（用作封面）。
+循环结束后，单独取出第一张图，上传到🛰️永久素材库，获取 media_id（用作封面）。
 
 最后，把“正文图片 URL 列表”和“封面 ID”写回飞书。
 
-### 步骤 1：HTTP 节点 —— 先拿到微信访问凭证
+### 步骤 1：HTTP 节点 —— 先拿到🛰️访问凭证
 
-因为后续所有上传操作都依赖它，所以需要先获取一次微信 access_token。
+因为后续所有上传操作都依赖它，所以需要先获取一次🛰️ access_token。
 
 ![](img/8c9693c857f969394fd491c621c353c6.png)
 
@@ -1239,7 +1239,7 @@ HTTP Request（获取 Token）节点之后，再放一个 Set 节点，并将其
 
 +   **Name**：选中文章ID，**Value**：[粘贴你一直使用的那个 rec... ID]
 
-+   **Name**：微信accessToken（表达式 fx 模式），**Value**：`{{ $json.access_token }}`（从上一步 HTTP Request 节点获取）
++   **Name**：🛰️accessToken（表达式 fx 模式），**Value**：`{{ $json.access_token }}`（从上一步 HTTP Request 节点获取）
 
 运行一次。
 
@@ -1298,7 +1298,7 @@ return result.map(r =&gt; ({ json: r }));
 
 Code 节点后面，放一个 **Loop Over Items** 节点。
 
-# n8n 实战：AI 绘图自动同步至微信素材全流程
+# n8n 实战：AI 绘图自动同步至🛰️素材全流程
 
 前置设置：无需任何额外配置，直接关闭设置窗口即可。
 
@@ -1371,9 +1371,9 @@ Code 节点后面，放一个 **Loop Over Items** 节点。
 
 运行节点。OUTPUT 应显示 [Data]。
 
-### 步骤 8：上传至微信临时素材（循环环节）
+### 步骤 8：上传至🛰️临时素材（循环环节）
 
-环节定位：把图片传到微信 uploadimg 接口，拿到正文可用的 http://mmbiz... 链接。
+环节定位：把图片传到🛰️ uploadimg 接口，拿到正文可用的 http://mmbiz... 链接。
 
 ![](img/4dd39c8265a92e3cc54d83dc7c59127f.png)
 
@@ -1553,7 +1553,7 @@ return [{ firstUrl: arr[0] }];
 
 ### 步骤 13：修正图片文件名（避坑指南）
 
-环节定位：微信永久素材接口要求文件名带后缀，而下载的 data 可能缺少后缀。
+环节定位：🛰️永久素材接口要求文件名带后缀，而下载的 data 可能缺少后缀。
 
 ![](img/ac9fdb816dbad3704e5b3279fbccffd3.png)
 
@@ -1576,9 +1576,9 @@ return items;
 
 运行节点。
 
-### 步骤 14：上传至微信永久素材（获取封面 ID）
+### 步骤 14：上传至🛰️永久素材（获取封面 ID）
 
-环节定位：将封面图上传到微信 add_material 接口，获取封面 media_id。
+环节定位：将封面图上传到🛰️ add_material 接口，获取封面 media_id。
 
 ![](img/e1b7e8cf89f80a401c17950f12f4e2fb.png)
 
@@ -1682,9 +1682,9 @@ JavaScript
 
 ---
 
-## 工作流（六）：AI 辅助排版，内容入驻公众号草稿
+## 工作流（六）：AI 辅助排版，内容入驻👸号草稿
 
-**本章目标：** 这是收尾环节。系统会读取 AI 产出的网页代码、图片清单以及封面 ID，交由 AI 完成最终版面美化（将图片嵌入正文），随后自动将草稿写入微信公众号后台。
+**本章目标：** 这是收尾环节。系统会读取 AI 产出的网页代码、图片清单以及封面 ID，交由 AI 完成最终版面美化（将图片嵌入正文），随后自动将草稿写入🛰️👸号后台。
 
 ![](img/e27c40e9eba50be6d4aee4601e6d02ae.png)
 
@@ -1702,8 +1702,8 @@ JavaScript
 - 名称：飞书表格Token，内容：[粘贴你的飞书表格 Token]
 - 名称：飞书表格ID，内容：[粘贴你的飞书表格 ID]
 - 名称：选中文章ID，内容：[粘贴你一直用的那个 rec... ID]
-- 名称：微信AppID，内容：[粘贴你的微信 AppID]
-- 名称：微信AppSecret，内容：[粘贴你的微信 AppSecret]
+- 名称：🛰️AppID，内容：[粘贴你的🛰️ AppID]
+- 名称：🛰️AppSecret，内容：[粘贴你的🛰️ AppSecret]
 
 运行一次该节点。
 
@@ -1905,13 +1905,13 @@ JavaScript
 
 > ⚠️ 踩坑提示：
 
-# 公众号 AI 全自动发布：N8N 报错急救与 Coze 实操指南
+# 👸号 AI 全自动发布：N8N 报错急救与 Coze 实操指南
 
 若出现 `Unexpected token '<', "<!DOCTYPE "... is not valid JSON` 报错，大概率是第 3 步的 Code 节点里把 Prompt 拼得太长，触碰了 AI 模型的输入上限。处理方式：打开步骤 3 的 Code 节点，把 `content` 和 `materials` 这两个字符串截短，只保留前 3000 个字符左右。
 
-### 步骤 5：HTTP 请求节点 - 获取微信 Access Token
+### 步骤 5：HTTP 请求节点 - 获取🛰️ Access Token
 
-这里要完成什么：微信的 access_token 只有两小时时效，所以在把草稿发出去之前，必须重新请求一个最新的 token。
+这里要完成什么：🛰️的 access_token 只有两小时时效，所以在把草稿发出去之前，必须重新请求一个最新的 token。
 
 ![](img/09f7c2f3b43409ffb394d33c4e41a110.png)
 
@@ -1930,9 +1930,9 @@ https://api.weixin.qq.com/cgi-bin/token?grant_type=client_credential&amp;appid={
 
 点击运行，输出里应该只有一条记录，JSON 内部包含新获取的 access_token。
 
-### 步骤 6：HTTP 请求节点 - 把文章推送到公众号草稿箱
+### 步骤 6：HTTP 请求节点 - 把文章推送到👸号草稿箱
 
-最后一步！把所有素材组装好，推送到公众号草稿。
+最后一步！把所有素材组装好，推送到👸号草稿。
 
 ![](img/47370f6325e7f269a2c638ab7936a252.png)
 
@@ -1987,7 +1987,7 @@ https://api.weixin.qq.com/cgi-bin/draft/add?access_token={{ $json.access_token }
 
 ---
 
-跑通以后，马上登录微信公众平台，打开【草稿箱】，看看是不是已经有一篇 AI 完成写作、配图、排版、封面的文章在等你了！
+跑通以后，马上登录🛰️公众平台，打开【草稿箱】，看看是不是已经有一篇 AI 完成写作、配图、排版、封面的文章在等你了！
 
 ![](img/76052c1168db454717004611fee0b917.png)
 
@@ -2001,7 +2001,7 @@ https://api.weixin.qq.com/cgi-bin/draft/add?access_token={{ $json.access_token }
 
 ## 自动化流程 1：选题灵感库（抓取同行爆款文章）
 
-**本节目标：** 搭建一个流程，做到“输入关键词 -> 自动抓取 N 篇公众号文章 -> 自动写入飞书多维表”。
+**本节目标：** 搭建一个流程，做到“输入关键词 -> 自动抓取 N 篇👸号文章 -> 自动写入飞书多维表”。
 
 ![](img/8c2b4437651b4a00bf109323e9377bf1.png)
 
@@ -3380,7 +3380,7 @@ async def main(args: Args) -&gt; Output:
 
 ## 工作流五：AI智能作图与图床自动化（获取图片链接与封面ID）
 
-**本章目标：** 本环节会自动读取“图片提示词”，针对每条提示词触发 AI 绘画，再通过自研[插件]把图片推入微信素材库（涵盖临时与永久存储），并把“图片URL清单”与“封面ID”回写到飞书。
+**本章目标：** 本环节会自动读取“图片提示词”，针对每条提示词触发 AI 绘画，再通过自研[插件]把图片推入🛰️素材库（涵盖临时与永久存储），并把“图片URL清单”与“封面ID”回写到飞书。
 
 ![](img/a7ac2520bdff2d77ccec45a1f6d692c7.png)
 
@@ -3388,7 +3388,7 @@ async def main(args: Args) -&gt; Output:
 
 > 这个环节让我浪费了最多时间。
 
-> 我注意到 Coze 存在一个核心短板：不像 N8N 那样能直接把“二进制文件”（例如图片）原生上传至微信。
+> 我注意到 Coze 存在一个核心短板：不像 N8N 那样能直接把“二进制文件”（例如图片）原生上传至🛰️。
 
 > **我的破解办法：** 亲手用 Python 开发了一个 Coze 插件，取名 WechatUploader，专门解决图片上传难题。
 
@@ -3407,12 +3407,12 @@ async def main(args: Args) -&gt; Output:
 +    records_id(String) 被选中的文章ID  
 +    APP_ID(String) 飞书应用ID  
 +    APP_SECRET(String) 飞书应用密钥  
-+    vx_AppID(String) 微信应用ID  
-+   vx_AppSecret(String) 微信应用密钥  
++    vx_AppID(String) 🛰️应用ID  
++   vx_AppSecret(String) 🛰️应用密钥  
 
-### 第二步：文本处理节点 - 拼接微信 Access Token 请求地址
+### 第二步：文本处理节点 - 拼接🛰️ Access Token 请求地址
 
-**功能：** 手动组装出获取微信 Access Token 的完整链接。
+**功能：** 手动组装出获取🛰️ Access Token 的完整链接。
 
 1.  在【开始】节点（第一步）之后，插入【文本处理】节点。
 2.  **String1：** 关联 start.vx_AppID。
@@ -3423,9 +3423,9 @@ async def main(args: Args) -&gt; Output:
  https://api.weixin.qq.com/cgi-bin/token?grant_type=client_credential&amp;appid={{String1}}&amp;secret={{String2}}
 ```
 
-### 第三步：HTTP 节点 - 拿取微信 Access Token
+### 第三步：HTTP 节点 - 拿取🛰️ Access Token
 
-**功能：** 获取微信公众号的 access_token 凭据。
+**功能：** 获取🛰️👸号的 access_token 凭据。
 
 ![](img/4afbe7f3344b3c5a0d74d1a5ed16606b.png)
 
@@ -3433,7 +3433,7 @@ async def main(args: Args) -&gt; Output:
 2.  **Method：** GET
 3.  **URL：** {{文本处理.output}}
 
-### 第四步：代码 节点 - 解析微信 Access Token
+### 第四步：代码 节点 - 解析🛰️ Access Token
 
 **功能：** 提取 token，供下一步插件调用。
 
@@ -3489,7 +3489,7 @@ async def main(args: Args) -&gt; Output:
 +   **第 8 步：HTTP 节点** - 手动查询飞书记录。（输入：text_processing_1.output, Header: code_2.access_token）
 +   **第 9 步：文本处理 节点** - 整理飞书返回内容。（输入：http_3.body）
 
-### 第 10 步：代码 节点 - 提取微信访问凭证
+### 第 10 步：代码 节点 - 提取🛰️访问凭证
 
 **功能：** 提取 token，供后续插件使用。
 
@@ -3649,7 +3649,7 @@ async def main(args: Args) -&gt; Output:
 
 5.  **输出变量：** image_url
 
-### 第 15 步：[插件] 节点 - 上传至微信【临时】素材库（循环内部）
+### 第 15 步：[插件] 节点 - 上传至🛰️【临时】素材库（循环内部）
 
 **功能：** 调用自研 WechatUploader 插件，把图片链接转换为 mmbiz.qpic.cn 形式。
 
@@ -3659,7 +3659,7 @@ async def main(args: Args) -&gt; Output:
 2.  **插件输入（Inputs）：**
    - access_token：关联 代码.access_token（第 3 步的输出）
 
-# 图片自动处理与公众号草稿发布全流程
+# 图片自动处理与👸号草稿发布全流程
 
 +   图片地址：引用 代码_3.image_url（上一环节产出）
 
@@ -3782,9 +3782,9 @@ async def main(args: Args) -&gt; Output:
 
 1. **返回字段：** extracted_link
 
-### 步骤 20：[插件] 模块——把封面图上传到微信永久素材库（循环后）
+### 步骤 20：[插件] 模块——把封面图上传到🛰️永久素材库（循环后）
 
-**本环节目的：** 调用自定义插件，把封面图链接传到微信永久素材库，换取 media_id。
+**本环节目的：** 调用自定义插件，把封面图链接传到🛰️永久素材库，换取 media_id。
 
 ![](img/38a69d2126f2b2827ac0bba627977489.png)
 
@@ -3875,15 +3875,15 @@ async def main(args: Args) -&gt; Output:
 
 ---
 
-## 工作流（六）：AI图文混排并写入公众号草稿
+## 工作流（六）：AI图文混排并写入👸号草稿
 
-**本章目标：** 这是关键收官步骤。读取飞书表格里所有最终成果（HTML正文、图片路径、封面ID、文章标题），让AI完成最后一次图文混排，并自动发布到微信公众号草稿箱。
+**本章目标：** 这是关键收官步骤。读取飞书表格里所有最终成果（HTML正文、图片路径、封面ID、文章标题），让AI完成最后一次图文混排，并自动发布到🛰️👸号草稿箱。
 
 ![](img/890db0634e4f0d8e00080b827b40b8e7.png)
 
 > **没错**，必须重复。这个流程里，工作流（三）和（五）的两个核心模块需要完整复刻一遍！
 
-1. 复刻“获取微信访问凭证”（共3步）：access_token 的有效期仅2小时，发布草稿前必须重新拉取一个新的。
+1. 复刻“获取🛰️访问凭证”（共3步）：access_token 的有效期仅2小时，发布草稿前必须重新拉取一个新的。
 
 1. 复刻“手动查询飞书”（共6步）：Coze 工作流之间相互隔离，必须重新获取飞书 access_token，重新拼接请求地址，再次发起 GET 请求获取数据。
 
@@ -3903,9 +3903,9 @@ async def main(args: Args) -&gt; Output:
 
 +   records_id (String) 目标文章的 ID
 
-+   vx_AppID (String) 微信公众号的 AppID
++   vx_AppID (String) 🛰️👸号的 AppID
 
-+   vx_AppSecret (String) 微信公众号的 AppSecret
++   vx_AppSecret (String) 🛰️👸号的 AppSecret
 
 +   app_id (String) 飞书应用的 id
 
@@ -3913,13 +3913,13 @@ async def main(args: Args) -&gt; Output:
 
 +   feishu_url (String) 飞书多维表格的完整链接
 
-### 模块一：重新获取微信访问凭证（第 2 至 4 步）
+### 模块一：重新获取🛰️访问凭证（第 2 至 4 步）
 
 **本模块目的：** 在文章发往草稿箱之前，先拿到一个时效最新的 access_token。
 
 ![](img/3ce15018f4f1794c61076227933f5eda.png)
 
-+   **第 2 步：文本处理节点**——组装微信 Token 请求地址
++   **第 2 步：文本处理节点**——组装🛰️ Token 请求地址
 
 ![](img/4705ac69fc0a511592a923eefa0ff63c.png)
 
@@ -3935,7 +3935,7 @@ async def main(args: Args) -&gt; Output:
  https://api.weixin.qq.com/cgi-bin/token?grant_type=client_credential&amp;appid={{String1}}&amp;secret={{String2}}
 ```
 
-+   **第 3 步：HTTP 节点**——请求微信 access_token。
++   **第 3 步：HTTP 节点**——请求🛰️ access_token。
 
 ![](img/0c8aafbd89bc4124e15615b2cbddefe6.png)
 
@@ -4170,9 +4170,9 @@ async def main(args: Args) -&gt; Output:
 
 ![](img/23ba8488bc7498cbe4b139cf1cea688b.png)
 
-### 步骤 13：HTTP 节点把文章发到微信公众号草稿
+### 步骤 13：HTTP 节点把文章发到🛰️👸号草稿
 
-**作用：** 最终发布！把所有素材整合好，调用微信 add_draft 接口，直接写入公众号草稿箱。
+**作用：** 最终发布！把所有素材整合好，调用🛰️ add_draft 接口，直接写入👸号草稿箱。
 
 ```
 {

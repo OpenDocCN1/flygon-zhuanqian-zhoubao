@@ -1118,4 +1118,4 @@ https://help.aliyun.com/zh/lingma/user-guide/download-the-installation-guide?spm
 
 **窗口期将关闭：** 时间一到，那些陈旧的工业软件架构，将被彻底淘汰进历史。
 
-结尾：仰望星空，脚踏实地，一起破局！！！
+结尾：仰望星空，脚踏实地，一起赚钱！！！

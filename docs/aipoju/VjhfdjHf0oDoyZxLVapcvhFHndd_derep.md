@@ -1725,7 +1725,7 @@ Kimi K2 是最新一代专家混合架构模型，激活参数达到 320 亿，�
 
 打开 Kimi 开放平台页面：https://platform.moonshot.cn/console/api-keys
 
-登录支持手机号，也可扫码使用微信完成验证。
+登录支持手机号，也可扫码使用🛰️完成验证。
 
 ![](img/3f8bdbbaf40d7263188d5481ee93a3a5.png)
 

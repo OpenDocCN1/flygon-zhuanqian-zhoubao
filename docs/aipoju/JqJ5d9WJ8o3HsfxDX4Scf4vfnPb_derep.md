@@ -384,7 +384,7 @@
 # MindShow 工具指南
 
 ## 官网链接
-> 国内可直连，无需科学上网。
+> 国内可直连，无需🪜。
 
 网址: https://www.mindshow.fun/#/home
 

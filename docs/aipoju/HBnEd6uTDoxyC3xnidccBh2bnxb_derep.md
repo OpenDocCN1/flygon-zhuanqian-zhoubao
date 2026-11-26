@@ -1,4 +1,4 @@
-# 破局千人大会现场记：一个普通人的AI转型复盘
+# 赚钱千人大会现场记：一个普通人的AI转型复盘
 
 > 来源：[https://ai.feishu.cn/docx/HBnEd6uTDoxyC3xnidccBh2bnxb](https://ai.feishu.cn/docx/HBnEd6uTDoxyC3xnidccBh2bnxb)
 
@@ -54,15 +54,15 @@
 
 线上，你见过他们的头像、昵称，读过他们在群里的消息、发过的文章；但直到真人站在你眼前，一切才变得真切。
 
-我曾在微信里写下一句话：**与君相识，一见如故。**
+我曾在🛰️里写下一句话：**与君相识，一见如故。**
 
 许多人我在线上交流了大半年甚至一年，直到真人见面，才猛然意识到：原来你是这样的人。
 
 那种感觉，不是"见到网友"的新鲜，而是一种更深层的确认：这个人是真实的，他所做的事是真实的，我们在同一个方向上奔跑，这也是真的。
 
-我见到了军哥、祥哥、胜哥、江工、福哥、冠哥、峰哥……这些在破局圈子里结识的老朋友。
+我见到了军哥、祥哥、胜哥、江工、福哥、冠哥、峰哥……这些在赚钱圈子里结识的老朋友。
 
-交流时间并不长，有时只是握握手、拍拍肩、拥抱一下。但每一次接触，都让我感受到那种"破局的情谊"——它不是商务社交里的客套，而是"我们都在做同一件难事"的默契。
+交流时间并不长，有时只是握握手、拍拍肩、拥抱一下。但每一次接触，都让我感受到那种"赚钱的情谊"——它不是商务社交里的客套，而是"我们都在做同一件难事"的默契。
 
 **有你们同行，真好。**
 
@@ -92,13 +92,13 @@
 
 临近散场，祥哥说了一句话，我至今记着：
 
-**"破局搭建了一个平台，在技术之外，不同背景、不同经历的人聚在一起碰撞，这本身也是一种破局——或者说，破圈。"**
+**"赚钱搭建了一个平台，在技术之外，不同背景、不同经历的人聚在一起碰撞，这本身也是一种赚钱——或者说，破圈。"**
 
 这句话让我思考了很久。
 
-我们总把"破局"理解为技能跃迁、收入突破或身份升级。但那晚的对话让我意识到：
+我们总把"赚钱"理解为技能跃迁、收入突破或身份升级。但那晚的对话让我意识到：
 
-破局最底层的东西，不是技巧，不是方法论，而是人与人之间的真实链接。
+赚钱最底层的东西，不是技巧，不是方法论，而是人与人之间的真实链接。
 
 当一群来自五湖四海、背景迥异的人，愿意在凌晨两三点依然围坐在一起，聊自己的困惑、焦虑、野心与恐惧——这种"真心时刻"，是任何线上交流都无法替代的。
 
@@ -142,7 +142,7 @@
 
 那种感觉很珍贵。
 
-它让我再次确认：**破局生态最有价值的，不是课程，不是工具，而是这些愿意在深夜和你掏心窝子的人。**
+它让我再次确认：**赚钱生态最有价值的，不是课程，不是工具，而是这些愿意在深夜和你掏心窝子的人。**
 
 ## 身体疲惫，精神亢奋
 
@@ -184,7 +184,7 @@
 
 虽带点"追星"意味，但对我来说意义远不止于此。
 
-平时工作常做PPT，我是秋叶大叔的老粉丝。他的课程、书籍和方法论帮过我很多忙。此次他是大会嘉宾之一，我鼓起勇气加了他的微信，冒昧地说了一句：希望能合影留念。
+平时工作常做PPT，我是秋叶大叔的老粉丝。他的课程、书籍和方法论帮过我很多忙。此次他是大会嘉宾之一，我鼓起勇气加了他的🛰️，冒昧地说了一句：希望能合影留念。
 
 发出那条消息时，我不抱太大希望。
 
@@ -226,7 +226,7 @@
 
 因为这恰恰是我这两年最大的问题。
 
-我做过自媒体——公众号、小红书、视频号、抖音，每个平台都开了账号，每个平台都发过内容，但没有一个真正做透。
+我做过自媒体——👸号、📕、视频号、抖音，每个平台都开了账号，每个平台都发过内容，但没有一个真正做透。
 
 我做过智能体——和工作相关的智能体近100个，解决各种点状问题，但没有一个商业化。
 
@@ -264,7 +264,7 @@
 
 AI出现之前，他的生活很艰难——能做的工作有限，收入有限，选择也有限。
 
-加入破局学习AI之后，他在AI代写赛道做到了月入过万。
+加入赚钱学习AI之后，他在AI代写赛道做到了月入过万。
 
 当他站在台上讲述自己的故事时，我在台下几乎是屏住呼吸在听。
 
@@ -302,11 +302,11 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 健康是基础，但健康从来不是"停止行动"的理由——它是"调整行动方式"的信号。
 
-## 洋哥：红利周期已缩短，别再等"准备好了"
+## 龙哥：红利周期已缩短，别再等"准备好了"
 
 ![](img/7dc2da244b2b384ae68737b9e858432b.png)
 
-洋哥在分享里有一个判断，让我印象极深：
+龙哥在分享里有一个判断，让我印象极深：
 
 **AI时代红利周期从过去的3-5年缩短到3-5个月。**他建议接受"现在做还能拿多少"的思维，而不是纠结"是否来得及"。
 
@@ -318,7 +318,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 等着等着，就错过了。
 
-洋哥的话几乎是在逼我做选择：
+龙哥的话几乎是在逼我做选择：
 
 如果红利窗口真的这么短，那么"准备得更完美"并不会让我更安全，反而会让我更慢、更错过。
 
@@ -334,7 +334,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 完美是奢侈品，行动才是必需品。
 
-## 深夜对话：破局也是破圈
+## 深夜对话：赚钱也是破圈
 
 两天的大会，最让我触动的，其实不是台上的分享，而是台下的对话。
 
@@ -354,17 +354,17 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 但区别是：有些人愿意在摸索中行动，有些人在等待中犹豫。
 
-破局把前一种人聚在了一起。
+赚钱把前一种人聚在了一起。
 
 当你身处一个"行动者密度极高"的场域，你很难继续用"再等等"来安慰自己。因为你每天都能看到有人开始、有人试错、有人跑通——这种"裹挟感"，会把你推向行动。
 
 祥哥那句话说得真好：
 
-**"破局搭了一个台，在技术之外，不同背景、不同经历的人在一起碰撞**，这本身也是一种破局——或者说，破圈。"
+**"赚钱搭了一个台，在技术之外，不同背景、不同经历的人在一起碰撞**，这本身也是一种赚钱——或者说，破圈。"
 
-破局，不只是"打破困局"。
+赚钱，不只是"打破困局"。
 
-破局，也是"打破圈层"——让那些原本不可能相遇的人相遇，让那些原本不可能发生的对话发生。
+赚钱，也是"打破圈层"——让那些原本不可能相遇的人相遇，让那些原本不可能发生的对话发生。
 
 而这些相遇和对话，往往比任何课程都更有价值。
 
@@ -386,19 +386,19 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 不需要太多寒暄，不需要太多铺垫，一两句话就能聊在一起。
 
-这种感觉，在"正常"的社交场合很少遇到。但在破局，它是常态。
+这种感觉，在"正常"的社交场合很少遇到。但在赚钱，它是常态。
 
-# 第二部分 如何看待破局：超越社群，更像一个"行动操作系统"
+# 第二部分 如何看待赚钱：超越社群，更像一个"行动操作系统"
 
 ## 从数据看组织实力
 
-此次大会让我第一次把"破局"当成一个完整的系统来理解。
+此次大会让我第一次把"赚钱"当成一个完整的系统来理解。
 
 一些数据让我印象深刻：
 
-+   破局在2025年3月会员总数突破5万
++   赚钱在2025年3月会员总数突破5万
 
-+   05期破局行动人数首次破万
++   05期赚钱行动人数首次破万
 
 +   第八期行动营参与人次9000
 
@@ -410,9 +410,9 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 当一个生态能让行动成为常态、把链接变成基础设施、把结果变成可以被讨论和复盘的对象，它就不再是普通社群，而更像一个"行动操作系统"。
 
-## 以身作则：破局在"吃自己的狗粮"
+## 以身作则：赚钱在"吃自己的狗粮"
 
-洋哥在分享里提到：破局从2025年1月开始推进AInative化，覆盖用户数据、拉新、转化等6大业务模块，目标是提升管理效率与业务自动化水平。
+龙哥在分享里提到：赚钱从2025年1月开始推进AInative化，覆盖用户数据、拉新、转化等6大业务模块，目标是提升管理效率与业务自动化水平。
 
 具体节奏如下：
 
@@ -422,7 +422,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 +   11-12月：营销转化效率提升与系统级自动化整合
 
-这些举动让我意识到：**破局不是在"教别人AInative"，而是在"先把自己AInative"。**
+这些举动让我意识到：**赚钱不是在"教别人AInative"，而是在"先把自己AInative"。**
 
 这是一种很重要的姿态：你要教别人用AI，得先证明自己在用AI，并且用出了结果。
 
@@ -432,9 +432,9 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 ## 线下聚会：534场背后的信任根基
 
-全年534场线下组局、覆盖41座城市、累计7005人次参与——这个数据让我意识到：破局在做一件很"重"的事。
+全年534场线下组局、覆盖41座城市、累计7005人次参与——这个数据让我意识到：赚钱在做一件很"重"的事。
 
-在所有人都追求"轻资产""线上化""自动化"的时代，破局却持续加码线下。
+在所有人都追求"轻资产""线上化""自动化"的时代，赚钱却持续加码线下。
 
 为什么？
 
@@ -587,7 +587,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 ### 未完成的事项
 
 **（1）自媒体持续输出没有做到**
-- 公众号、小红书、视频号、抖音都有账号，但都没有做到持续稳定输出
+- 👸号、📕、视频号、抖音都有账号，但都没有做到持续稳定输出
 - 个人IP打造没有突破
 
 **（2）智能体没有商业化**
@@ -618,16 +618,16 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 ## 我这一年建立了哪些链接
 
-### 破局生态圈内的链接
+### 赚钱生态圈内的链接
 
-2025年，我在破局生态圈内建立了很多有价值的链接：
+2025年，我在赚钱生态圈内建立了很多有价值的链接：
 
 - **线下组局：** 参加了多场广佛区域的线下活动，认识了一批本地圈友
 - **行动营：** 参加了智能体、AI编程、朋友圈等行动营，在过程中和同频者深度互动
 - **千人大会：** 与军哥、祥哥、胜哥、江工、福哥、冠哥、峰哥等老朋友再次相见，也认识了很多新朋友
 - **项目协作：** 与爽姐、林岚老师、全老师等推进广州政府培训项目
 
-### 破局生态圈外的链接
+### 赚钱生态圈外的链接
 
 - **潜在客户：** 通过企培业务，链接了一批对AI感兴趣的企业
 
@@ -677,7 +677,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 转折发生在这次千人大会。
 
-当晓宁老师讲述自己的故事时——初一车祸截肢、AI出现前生活艰难、加入破局后月入过万——我突然意识到：
+当晓宁老师讲述自己的故事时——初一车祸截肢、AI出现前生活艰难、加入赚钱后月入过万——我突然意识到：
 
 我遇到的困难，和他比起来，根本不算什么。
 
@@ -720,28 +720,28 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 **行动：** 调整生活方式，建立可持续的工作节奏，在身体有限的情况下依然保持行动。
 
-# 第四部分：2026行动蓝图，从实践者向破局者迈进
+# 第四部分：2026行动蓝图，从实践者向赚钱者迈进
 
 ## 2026年愿景：我想成为什么样的人
 
 参加完千人大会后，我对2026年的愿景越来越清晰：
 
-**找到专属赛道持续聚焦深耕，践行破局“真诚、利他、聚焦”的价值观，从AI实践者转型为真正的破局者。**
+**找到专属赛道持续聚焦深耕，践行赚钱“真诚、利他、聚焦”的价值观，从AI实践者转型为真正的赚钱者。**
 
 这个愿景包含三层含义：
 
 **第一，专属赛道：** 不再什么都做，锁定“制造业AI数字化营销”这一个方向。
 
-**第二，价值观：** 真诚待人、利他为先、聚焦深耕——这不仅是破局的价值观，也是我认同的人生信条。
+**第二，价值观：** 真诚待人、利他为先、聚焦深耕——这不仅是赚钱的价值观，也是我认同的人生信条。
 
-**第三，身份转变：** 从“学了很多、做了很多但没有结果”的实践者，变成“有产品、有客户、有收入、有影响力”的破局者。
+**第三，身份转变：** 从“学了很多、做了很多但没有结果”的实践者，变成“有产品、有客户、有收入、有影响力”的赚钱者。
 
 ## 2026年两大核心目标
 
 ### 目标一：深耕广佛AI线下生态
 
 **具体内容：**
-- 以利他之心推动佛山AI破局线下活动的深度开展
+- 以利他之心推动佛山AI赚钱线下活动的深度开展
 - 聚集本地同频者探索AI应用
 - 在裹挟成长中彼此赋能
 
@@ -795,7 +795,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 我带回来了一群人：那些愿意在深夜和我说真话的朋友。他们是我继续走下去的同行者。
 
-我带回来了一份心气：**从实践者到破局者的决心。** 2026年，我不想再当那个“什么都学、什么都做但什么都没做透”的人。
+我带回来了一份心气：**从实践者到赚钱者的决心。** 2026年，我不想再当那个“什么都学、什么都做但什么都没做透”的人。
 
 当高铁驶过珠三角的夜色，我看着窗外星星点点的灯光，心里忽然涌起一种很久没有过的感觉——
 
@@ -821,9 +821,9 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 ![](img/b47c976e32c898c05894825a13123361.png)
 
-感谢洋哥，搭建了这个台。
+感谢龙哥，搭建了这个台。
 
-感谢破局，让一千多个普通人有机会聚在一起。
+感谢赚钱，让一千多个普通人有机会聚在一起。
 
 感谢夏律师，用“一米宽一公里深”点醒了我。
 
@@ -855,7 +855,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 ![](img/42e1726104c4a384121127796bd9a173.png)
 
-[26日晚宴洋哥分享.pdf](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/P9YnbSEjWovaWqx6CWxc0NoRnsq)
+[26日晚宴龙哥分享.pdf](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/P9YnbSEjWovaWqx6CWxc0NoRnsq)
 
 ![](img/b221f0c544d10625a857269501173e8e.png)
 
@@ -867,7 +867,7 @@ AI出现之前，他的生活很艰难——能做的工作有限，收入有限
 
 人工智能已经不再是遥远的科幻话题，它正在成为普通人改变命运的实际杠杆。无论你希望独立创业、经营自媒体、开拓海外市场，还是在职场中寻找新突破，掌握可落地的AI实战方法都至关重要。
 
-这篇合集整理了44份围绕AI商业、创业、营销、内容生产与个人成长的实战资料。涵盖AI出海、智能体创业、内容工厂搭建、个人IP打造、RPA自动化、微信、小红书、抖音等平台增长，以及真实变现案例拆解。每一份资料都聚焦可直接执行的策略，适合希望在AI浪潮中寻找确定性机会的创作者、创业者和职场人。
+这篇合集整理了44份围绕AI商业、创业、营销、内容生产与个人成长的实战资料。涵盖AI出海、智能体创业、内容工厂搭建、个人IP打造、RPA自动化、🛰️、📕、抖音等平台增长，以及真实变现案例拆解。每一份资料都聚焦可直接执行的策略，适合希望在AI浪潮中寻找确定性机会的创作者、创业者和职场人。
 
 ---
 
@@ -884,7 +884,7 @@ AI创业前沿：市场格局与竞争壁垒策略剧本
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Hbe5byYLzopLHcxMDWAcAUd0nQd
 
 ![](img/5a7927ae945a0a00b09f7e8eb0e515dd.png)
-欧童巴：AI公众号如何从0积累到10万粉丝的爆款逻辑  
+欧童巴：AI👸号如何从0积累到10万粉丝的爆款逻辑  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/RnZdbxxjWoB5lkxWogIcYcC7nNb
 
 ![](img/5e7a70bfb356b6c0995a0709b32f99fe.png)
@@ -892,7 +892,7 @@ AI商业革命：可落地的实战方法论
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/LfX7bnHr6oDcWAxjBcGctqTlnPf
 
 ![](img/be9fdccdd48a38cc0c9729fd17730b8b.png)
-孟建：AI时代超级个体的全球化破局路径  
+孟建：AI时代超级个体的全球化赚钱路径  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/N7vdbNiRxo6vjtx2e1BcTJCRnjh
 
 ![](img/f122c958bdb503b6175dda117dc9a8dd.png)
@@ -904,7 +904,7 @@ https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/VB
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/UVMdbKNOToozKBxrxRFcIoCFnNb
 
 ![](img/bd1813a355dab9939eddc3308950f3d4.png)
-洋哥：AI新纪元中的机遇与人生选择  
+龙哥：AI新纪元中的机遇与人生选择  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/YEtBbnf87oAZlnxe0gHcq5g4nvh
 
 ![](img/84d34be620e07ffd4a3f6edfcf5895e1.png)
@@ -932,7 +932,7 @@ seede晚宴AI洞察长图（原始版）
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/KDgebizF6o5bX5xeM8Hc91kfnvh
 
 ![](img/1ef27ae8141bb04ee0950e5ad628e043.png)
-洋哥晚宴知识分享长图  
+龙哥晚宴知识分享长图  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/IlUSbm107oTjdSxla9qchdIjn9E
 
 ![](img/6a28ebb187b476f57accc37c000dd5e1.png)
@@ -960,11 +960,11 @@ https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/V2
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/I7dgbAtJqofxhqx9NWwc6K4snlf
 
 ![](img/5a2515d4ab11e3e43c3b65fa01886b7c.png)
-金坐：小红书流量获取与AI效率提升  
+金坐：📕流量获取与AI效率提升  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/F5IHbd7vRo2jU3xumNSca7zLnUf
 
 ![](img/70d2b506fa0209969c410fbc1ea3a196.png)
-2025微信增长战略：决胜之道  
+2025🛰️增长战略：决胜之道  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/ZMPjbAuyOoFHyzxXcMEcGpEpn3e
 
 ![](img/df081c25f92515736eac3736c867dc36.png)
@@ -1008,7 +1008,7 @@ https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Zp
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Wq03bgmuKoC6HqxUOTScRPhvnMZ
 
 ![](img/75d0d50dc9e82a9acda21af0c4ba72da.png)
-小Q：视频号与公众号运营及变现实操  
+小Q：视频号与👸号运营及变现实操  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Rfv8bFGMpoLfgexAWBxcbuj4nTd
 
 ![](img/c7e63826e23999ff18386095d4cbda27.png)
@@ -1024,19 +1024,19 @@ https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/PE
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/UXpsblwwGon5NXxOWtAcaneUnw4
 
 ![](img/cfa4f57951d15f74b2ecb43001291487.png)
-洋哥创业心法（图片版）  
+龙哥创业心法（图片版）  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/LpaCbBUlzoPY8pxv8lEceGl8n8f
 
 ![](img/8fa0ae19e9724fd00ca4c3e9750065f1.png)
-洋哥：AI赛道深度洞察  
+龙哥：AI赛道深度洞察  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/F4i4bk62jo2Ia1x6O4xcVvOwnhe
 
 ![](img/62507890dce3e27d698125dc2fcc15b6.png)
-洋哥晚宴现场分享  
+龙哥晚宴现场分享  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/YT5XbbOZoo2zV6x5pXVcDs2cnRh
 
 ![](img/cab8b0eb901089b6bc8bb557c801ddb8.png)
-洋哥中欧商学院课后分享笔记  
+龙哥中欧商学院课后分享笔记  
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/MQGNbtscmoBec6xaWUlc72aTnXf
 
 ![](img/646c9fd4c7c16a4d35acaaa6a44970ff.png)
@@ -1084,7 +1084,7 @@ https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Hq
 ![](img/3d46327a31444bab027bd5681b9325aa.png) 辉辉菜的另一份笔记分享（2025年12月27日·Get笔记）
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/GbsubRLIIo9PDDxTbyRcfcR0nSb
 
-![](img/2b21736407f22f077ed984304979efa9.png) 金坐老师：关于小红书流量获取与AI效率提升的分享（2025年12月28日·Get笔记）
+![](img/2b21736407f22f077ed984304979efa9.png) 金坐老师：关于📕流量获取与AI效率提升的分享（2025年12月28日·Get笔记）
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/IgGHbcpF5oCELvx2PyacFTrcnPY
 
 ![](img/a659388eae8808920d7466ca642208ea.png) 靠谱：两年3000万+销售额的社群模型拆解，AI应用分享（2025年12月28日·Get笔记）
@@ -1117,7 +1117,7 @@ https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/RX
 ![](img/c19e2ca9baa5a295f209d7b125c504a4.png) 攀登者：AI助力创业者个人品牌塑造心得（2025年12月28日·Get笔记）
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Bko0b3hFYo0SqCxe2trcgOwbnWc
 
-![](img/63a69e487dc4cefa84f0b058c6946a52.png) 智能时代创业：破局之路与成长历程（2025年12月27日·Get笔记）
+![](img/63a69e487dc4cefa84f0b058c6946a52.png) 智能时代创业：赚钱之路与成长历程（2025年12月27日·Get笔记）
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/LV1Vb9Z6jomA0ExpPAGcSEE8n0w
 
 ![](img/94712a9e308d5d30bfeb15856b70cfde.png) 奇迹小甄老师：内容生产体系带动可观流量（2025年12月28日·Get笔记）
@@ -1138,7 +1138,7 @@ https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Mw
 ![](img/4c2b38aa8fd7a844435420f47f88a6e7.png) 夏律师：AI在法律领域的应用与商业服务探讨（2025年12月28日·Get笔记）
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Qhmjbn2nZoobpoxVGg4caAeBndf
 
-![](img/9afc8b119262a939252671d3c7f1230b.png) 小Q老师：短视频平台与微信公众平台运营及商业化分享（2025年12月28日·Get笔记）
+![](img/9afc8b119262a939252671d3c7f1230b.png) 小Q老师：短视频平台与🛰️公众平台运营及商业化分享（2025年12月28日·Get笔记）
 https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/PRANbatabo9aKixshcvc4eMDntd
 
 ![](img/79d9c8792bbc41ac4682a9fa7c80e5c4.png) 小林：AI Agent商业合作探索与心得（2025年12月28日·Get笔记）

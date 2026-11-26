@@ -8,7 +8,7 @@
 
 为什么要特意提起？因为最近平台调整了规则，“AI 之心”不仅可以参与分红，还能直接兑换成现金，图片已经说明一切。没错，AI 之心就是真金白银！
 
-在这里，得感谢洋哥搭建了这么好的破局体系，也制定了这套激励机制；同时也要谢谢所有陪伴一年的社群朋友，每天默默为我们保驾护航。5 号那天，星球推送提醒，我入驻破局已经整整一年。最大的感触是，在这里认识了一群志同道合的伙伴——能进来的人都怀有共同愿景，对 AI 充满热情，都觉得自己能在这条赛道分到一杯羹。事实证明，这条路是完全可行的，所以大家一起加油，把 AI 之心卷起来！
+在这里，得感谢龙哥搭建了这么好的赚钱体系，也制定了这套激励机制；同时也要谢谢所有陪伴一年的社群朋友，每天默默为我们保驾护航。5 号那天，星球推送提醒，我入驻赚钱已经整整一年。最大的感触是，在这里认识了一群志同道合的伙伴——能进来的人都怀有共同愿景，对 AI 充满热情，都觉得自己能在这条赛道分到一杯羹。事实证明，这条路是完全可行的，所以大家一起加油，把 AI 之心卷起来！
 
 ![](img/a70bfe9c759713dea36d29d1cb1531b2.png)
 
@@ -386,7 +386,7 @@ SSML 支持多种语言混合使用。这段代码里虽未明确使用 lang 标
 
 ![](img/f6c914c36032ead700062023ceaf2ace.png)
 
-[ElevenLabs__AvaMultilingual.mp3](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/R2GzbnC9roCwXKxQQBAcXBQSnZ2)
+[ElevenLabs__AvaMultilingual.mp3](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/R2GzbnC9roCwXKx🐧BAcXBQSnZ2)
 
 随后，我用 ElevenLabs 克隆了 Ava 的声音，发音才呈现出那种老外说中文的熟悉感觉。
 

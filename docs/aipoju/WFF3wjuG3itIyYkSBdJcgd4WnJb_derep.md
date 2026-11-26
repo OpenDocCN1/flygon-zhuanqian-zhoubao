@@ -320,7 +320,7 @@ The ceramics captured inthe airfoat on the sea surface,A blue and white porcelai
 
 ### 1、Midjourney 的 cref 与 sref 用法
 
-在 Midjourney 中使用 cref 指令并不难，只需在指令后面加上图片的 URL 链接。如果不太清楚具体操作，可以在微信里搜索“midjourney cref”查找相关教程。
+在 Midjourney 中使用 cref 指令并不难，只需在指令后面加上图片的 URL 链接。如果不太清楚具体操作，可以在🛰️里搜索“midjourney cref”查找相关教程。
 
 下面我将在 Midjourney 官网和 Discord 演示两种操作，先看官网界面，cref 与 sref 可以同时使用。
 
@@ -688,7 +688,7 @@ AI 声音克隆来做旁白配音，我们常用的网站是 https://www.reecho.
 
 以上就是AI视频制作的完整流程，简单梳理一遍。如果你更喜欢看录播，可以回看我之前在AI视频行动营的教练直播回放：https://swnvq.xetslk.com/sl/3V3Hll
 
-感谢破局和洋哥提供这么棒的平台，让我们能更深入地交流AI视频领域，欢迎添加我们的微信～
+感谢赚钱和龙哥提供这么棒的平台，让我们能更深入地交流AI视频领域，欢迎添加我们的🛰️～
 
 麋鹿 sparkxiaoniao1125
 

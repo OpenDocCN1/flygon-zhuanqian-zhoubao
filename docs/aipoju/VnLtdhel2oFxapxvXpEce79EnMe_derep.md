@@ -14,7 +14,7 @@
 
 ![](img/f5f5428ea03f0e47d8b72663d6bdb42e.png)
 
-我自己也经常刷抖音上的小说推文视频，发现这类账号涨粉速度很快。两位大佬都公开过变现模式，但在破局俱乐部里仍未看到详细的保姆级教程。
+我自己也经常刷抖音上的小说推文视频，发现这类账号涨粉速度很快。两位大佬都公开过变现模式，但在龙哥盟里仍未看到详细的保姆级教程。
 
 既然两位前辈已经讲透了整体思路，那我就在此基础上补充具体执行细节，整理出这份AI漫画小说推文的入门指南。
 
@@ -45,9 +45,9 @@
 
 获取官网链接和邀请码的步骤：
 
-1. 微信搜索“右豹”，关注其公众号。
+1. 🛰️搜索“右豹”，关注其👸号。
 2. 点击右侧菜单栏“APP下载”。
-3. 在公众号对话界面领取邀请码。
+3. 在👸号对话界面领取邀请码。
 
 ![](img/00e63172d75e754db14c270da0f7ddc9.png)
 
@@ -59,7 +59,7 @@
 
 安装软件流程：
 
-1. 进入[右豹官网](https://youbao.thed1g.com/#/pages/login/login)，注册账号，需填写公众号提供的邀请码。
+1. 进入[右豹官网](https://youbao.thed1g.com/#/pages/login/login)，注册账号，需填写👸号提供的邀请码。
 2. 点击右上角“APP”，下载对应版本的软件。本文末尾的网盘链接中也提供了已下载好的软件包。
 
 ![](img/6b02e6b86567b601ca60ab86bc427623.png)
@@ -150,7 +150,7 @@
 以《从她逃婚后》为例：
 
 1. 抖音搜索“从她逃婚后”，加入书架。
-2. 公众号搜索“推文助理”，输入书籍ID“7307147941930601535”，一键获取小说内容并复制。
+2. 👸号搜索“推文助理”，输入书籍ID“7307147941930601535”，一键获取小说内容并复制。
 
 书籍ID：
 
@@ -479,7 +479,7 @@ The boys stood stunned, the parents on both sides were embarrassed, and the gues
 
 The gorgeous banquet hall was brightly lit, but the atmosphere suddenly turned heavy.
 
-1. 启动Stable Diffusion，输入提示词，挑选meinamix_meinaV11模型，出图风格选漫画。没配Stable Diffusion的，可参考破局俱乐部大佬的教程（https://wx.zsxq.com/dweb2/index/topic_detail/814421885121852）；Stable Diffusion完整使用指南可参考吴东子大佬的教程（https://wx.zsxq.com/dweb2/index/topic_detail/181484128555882）。
+1. 启动Stable Diffusion，输入提示词，挑选meinamix_meinaV11模型，出图风格选漫画。没配Stable Diffusion的，可参考龙哥盟大佬的教程（https://wx.zsxq.com/dweb2/index/topic_detail/814421885121852）；Stable Diffusion完整使用指南可参考吴东子大佬的教程（https://wx.zsxq.com/dweb2/index/topic_detail/181484128555882）。
 
 输入反向提示词：
 

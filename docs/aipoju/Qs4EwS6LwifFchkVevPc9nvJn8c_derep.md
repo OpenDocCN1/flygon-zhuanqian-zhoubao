@@ -39,7 +39,7 @@
 
 ![](img/32d375b13124d8271b4ad607afc76eca.png)
 
-我用的是谷歌账号（需要科学上网），登录过程顺利完成。
+我用的是谷歌账号（需要🪜），登录过程顺利完成。
 
 提示：默认界面是英文，看不懂也没关系。安装“沉浸式翻译：双语对照网页翻译&pdf文档翻译”扩展即可实现英译中：https://immersivetranslate.com/
 
@@ -65,7 +65,7 @@
 
 ![](img/f758d5a26e72b6995140cff7ae097088.png)
 
-官方文档（需要科学上网）：https://docs.cursor.com/get-started/migrate-from-vscode
+官方文档（需要🪜）：https://docs.cursor.com/get-started/migrate-from-vscode
 
 根据官方文档，初步熟悉基本操作。
 

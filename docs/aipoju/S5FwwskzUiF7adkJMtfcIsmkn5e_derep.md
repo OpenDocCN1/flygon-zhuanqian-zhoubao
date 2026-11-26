@@ -18,7 +18,7 @@
 
 >
 
-> 精华帖：[纯草根素人，加入破局 410 天，变现 6 位数](https://cxc7eefnae6.feishu.cn/docx/RHovdXZZgogT0Cx5EcocPp8AnXT?from=from_copylink)
+> 精华帖：[纯草根素人，加入赚钱 410 天，变现 6 位数](https://cxc7eefnae6.feishu.cn/docx/RHovdXZZgogT0Cx5EcocPp8AnXT?from=from_copylink)
 
 >
 

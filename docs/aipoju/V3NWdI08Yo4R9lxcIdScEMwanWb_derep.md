@@ -135,7 +135,7 @@ LeiaPix在图像处理领域的成功，展示了人工智能与深度学习的�
 
 ![](img/2597447c082533c48cd69b0ea729ec9a.png)
 
-> 上图中的这个工具，是一个我编写的用于输出 Midjourney 描述词的 ChatGPT Prompt，已经封装成 AI 小程序（微信打开）：https://zelinai.com/s/kavvHSjs2nZSiufjajw2vT
+> 上图中的这个工具，是一个我编写的用于输出 Midjourney 描述词的 ChatGPT Prompt，已经封装成 AI 小程序（🛰️打开）：https://zelinai.com/s/kavvHSjs2nZSiufjajw2vT
 
 ![](img/bed54b1676bf1a5ca83d548d39538b7f.png)
 

@@ -96,7 +96,7 @@ Set 节点充当短期记忆，统一“标题/内容/日期/链接/媒体”字
 
 ### 4、抓取与解析节点
 
-RSS Feed Read 是最稳定渠道，可直接获取结构化数据；在信任源前提下，可忽略自签证书。HTTP Request 是通用抓取工具，可添加 User-Agent、超时设置与重试机制，对接各类 API。HTML 节点通过 CSS 选择器提取正文（例如公众号 #page-content），随后交由 Code 节点清洗。Firecrawl 作为兜底方案，当 RSS 缺失或正文过短时，调用 /search 或 /scrape 补全；设置 scrapeOptions.formats:["markdown"] 可直接提取正文。
+RSS Feed Read 是最稳定渠道，可直接获取结构化数据；在信任源前提下，可忽略自签证书。HTTP Request 是通用抓取工具，可添加 User-Agent、超时设置与重试机制，对接各类 API。HTML 节点通过 CSS 选择器提取正文（例如👸号 #page-content），随后交由 Code 节点清洗。Firecrawl 作为兜底方案，当 RSS 缺失或正文过短时，调用 /search 或 /scrape 补全；设置 scrapeOptions.formats:["markdown"] 可直接提取正文。
 
 ### 5、落地存储节点
 
@@ -136,7 +136,7 @@ HTML 节点配合 CSS 选择器抽取内容；结构变动时易失效，需监�
 
 + https://rsshub.app/aibase/news  
 + https://www.qbitai.com/feed  
-+ https://plink.anyfeeder.com/weixin/AI_era（或你常看公众号的 RSS 转链）  
++ https://plink.anyfeeder.com/weixin/AI_era（或你常看👸号的 RSS 转链）  
 + 自选一些国内科技源  
 
 更多 RSS 可通过以下谷歌插件获取：RSSHUB 插件：https://chromewebstore.google.com/detail/rsshub-radar/kefjpfngnndepjbopdmoebkipbgkggaa

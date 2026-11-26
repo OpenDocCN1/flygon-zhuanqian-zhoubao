@@ -2,7 +2,7 @@
 
 > 来源：[https://xtninrlicw.feishu.cn/docx/ELc2dR3OToJnWJxFsBkck2eVn6d](https://xtninrlicw.feishu.cn/docx/ELc2dR3OToJnWJxFsBkck2eVn6d)
 
-嗨，我是汤师爷，南京大学硕士，大厂资深架构师，公众号3W粉博主，专注AI智能体分享。
+嗨，我是汤师爷，南京大学硕士，大厂资深架构师，👸号3W粉博主，专注AI智能体分享。
 
 做短视频运营的新手，肯定遇到过这些困惑：
 

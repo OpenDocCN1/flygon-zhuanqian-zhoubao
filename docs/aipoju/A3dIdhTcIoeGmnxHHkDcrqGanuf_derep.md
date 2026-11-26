@@ -61,7 +61,7 @@
 
 ![](img/1f0519aafe2dba8b9580e89d085ef03e.png)
 
-[微信视频2025-05-09_182417_176.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/UNq6bpD1ao5RVixbvLAczx9Xn0e)
+[🛰️视频2025-05-09_182417_176.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/UNq6bpD1ao5RVixbvLAczx9Xn0e)
 
 素材准备完毕。
 

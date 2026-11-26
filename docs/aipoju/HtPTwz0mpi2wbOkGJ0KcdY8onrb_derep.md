@@ -1,16 +1,16 @@
-# 破局行动营通行卡设计全纪录
+# 赚钱行动营通行卡设计全纪录
 
 ## 开场白
 
-所有破局行动营的朋友——无论你是学员、志愿者、领队还是教练，手里应该都握着那张通行卡了吧？朋友圈里，不少圈友已经晒出这张炫酷卡片，反响相当不错。
+所有赚钱行动营的朋友——无论你是学员、志愿者、领队还是教练，手里应该都握着那张通行卡了吧？朋友圈里，不少圈友已经晒出这张炫酷卡片，反响相当不错。
 
-它到底是怎么诞生的？今天，我们把设计全过程拆解给你看，带每一位破局圈友走进创作幕后。
+它到底是怎么诞生的？今天，我们把设计全过程拆解给你看，带每一位赚钱圈友走进创作幕后。
 
 这张卡片是 AI 绘画行动营五位教练联手打造，@赵玉润、@阿杰、@嘟嘟、@邱晶、@蕃茄 共同参与，反复打磨，最终定稿。
 
 # 一、大航海往事
 
-时光倒回 2023 年 3 月，AI 破局俱乐部刚成立，短短三个月就聚集了 2.7 万名 AI 极客；一年后，社群规模已突破 3 万。
+时光倒回 2023 年 3 月，AI 龙哥盟刚成立，短短三个月就聚集了 2.7 万名 AI 极客；一年后，社群规模已突破 3 万。
 
 2023 年 6 月，第一场 AI 航海实战启动，只开了两条航线，参与人次超 1200，但上岸率依然超过 90%。
 
@@ -32,15 +32,15 @@
 
 # 二、行动营新起点
 
-到了 2024 年 3 月，整整一年过去，AI 破局俱乐部逐步壮大，在国内 AI 付费社群中已小有名气。航海即将开始前，付费用户人次已达 4.9 万。
+到了 2024 年 3 月，整整一年过去，AI 龙哥盟逐步壮大，在国内 AI 付费社群中已小有名气。航海即将开始前，付费用户人次已达 4.9 万。
 
-洋哥和团队反复讨论，始终觉得“航海”称不上破局的独特标识。AI 时代已经到来，我们面对的不该仅仅是大海，而是更宽广的星辰大海。面对浩瀚宇宙，我们应当更快行动。
+龙哥和团队反复讨论，始终觉得“航海”称不上赚钱的独特标识。AI 时代已经到来，我们面对的不该仅仅是大海，而是更宽广的星辰大海。面对浩瀚宇宙，我们应当更快行动。
 
-洋哥说过：何以破局，唯有行动。
+龙哥说过：何以赚钱，唯有行动。
 
-于是，大航海改名为破局行动。今年第一期行动营也即将开启。
+于是，大航海改名为赚钱行动。今年第一期行动营也即将开启。
 
-本次破局行动设了 20 条航线，参与人次依然过万。看到大家如此踊跃，我们决定对这张“船票”进行全新升级。
+本次赚钱行动设了 20 条航线，参与人次依然过万。看到大家如此踊跃，我们决定对这张“船票”进行全新升级。
 
 # 三、通行卡命名
 
@@ -56,7 +56,7 @@
 
 考虑到行动营里不同角色的身份差异，通行卡要拆成四组：教练、领队、志愿者、学员，每组各有一张专属卡片。
 
-因为活动改名为行动营，我们希望 AI 破局俱乐部能鼓励更多圈友行动起来，走进 AI 新纪元。
+因为活动改名为行动营，我们希望 AI 龙哥盟能鼓励更多圈友行动起来，走进 AI 新纪元。
 
 本次行动营的核心主题是：**智能新纪，未来可及。**
 
@@ -176,15 +176,15 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 结合 Kimi Chat 的灵感，提示词如下：
 
-> 你是一位海报设计大师，现在要为“AI破局俱乐部”的实战营活动设计一张海报，主题是“破局行动”，要求视觉主题突出，强调“破局”，具有强烈的视觉冲击力，可以融入科幻和超现实主义元素。画面比例 9:16。请提供 5 个设计方案。
+> 你是一位海报设计大师，现在要为“AI龙哥盟”的实战营活动设计一张海报，主题是“赚钱行动”，要求视觉主题突出，强调“赚钱”，具有强烈的视觉冲击力，可以融入科幻和超现实主义元素。画面比例 9:16。请提供 5 个设计方案。
 
 **设计思路：**
 
 - **视觉元素**：以未来感十足的城市天际线为背景，高层建筑中融入机器人手臂、数字窗口等 AI 元素。
 - **色彩运用**：使用银灰、蓝色、白色等冷色调，突出科技感和未来感。
-- **破局象征**：在城市中心设置巨大光环或能量场，象征 AI 力量破局而出，改变世界。
+- **赚钱象征**：在城市中心设置巨大光环或能量场，象征 AI 力量赚钱而出，改变世界。
 
-**整体画面效果**：AI 的力量正在破局而出，改变世界。
+**整体画面效果**：AI 的力量正在赚钱而出，改变世界。
 
 > Set against a futuristic city skyline, AI elements like robot arms and digital windows are integrated into skyscrapers. Cool tones such as silver gray, blue, and white highlight a tech and futuristic feel. A huge halo or energy field at the city center symbolizes AI power breaking through and changing the world. --ar 9:16 --niji 6
 
@@ -204,13 +204,13 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 - **视觉元素**：设计由数字与代码构成的迷宫，路径和墙壁会动态变化，充满未知与探索感。
 - **色彩运用**：灰色和亮蓝色，凸显数字与科技感。
-- **破局象征**：迷宫出口是一道发光的门户，代表 AI 的力量帮我们找到破局之路，走向新世界。
+- **赚钱象征**：迷宫出口是一道发光的门户，代表 AI 的力量帮我们找到赚钱之路，走向新世界。
 
 **画面整体效果**：前往新的未知领域。
 
 > Design a maze made of digits and code, where paths and walls shift dynamically, brimming with mystery and exploration. Use gray and bright blue to emphasize digital and tech vibes. The maze exit is a shining portal, showing how AI helps us find a breakthrough and enter a new world. --ar 9:16 --stylize 450 --niji 6
 
-> 设计一个由数字与代码构成的迷宫，路径和墙壁会动态变化，充满未知与探索感。用灰色和亮蓝色凸显数字与科技感。迷宫出口是一道发光的门户，代表 AI 的力量帮我们找到破局之路，走向新世界。
+> 设计一个由数字与代码构成的迷宫，路径和墙壁会动态变化，充满未知与探索感。用灰色和亮蓝色凸显数字与科技感。迷宫出口是一道发光的门户，代表 AI 的力量帮我们找到赚钱之路，走向新世界。
 
 ![](img/b7aaad0d681cd80b91d8f25f03eb2748.png)
 
@@ -226,7 +226,7 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 - **视觉元素**：利用时间扭曲概念，展示钟表或沙漏，沙子化为数字化代码，流动于不同维度与空间。
 - **色彩运用**：黑色与金色，营造奢华神秘感。
-- **破局象征**：钟表指针指向不同方向，象征打破常规，突破时空限制。
+- **赚钱象征**：钟表指针指向不同方向，象征打破常规，突破时空限制。
 
 **画面整体效果**：打破常规，突破时间和空间的限制，未来已来。
 
@@ -243,7 +243,7 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 **创作思路：**
 
-围绕“破局”二字展开，强调动态的视觉冲击力。结合人工智能主题，构思一个未来AI挥舞棒球棒击碎屏幕的画面，以蓝色为主色调，增强冲击感。
+围绕“赚钱”二字展开，强调动态的视觉冲击力。结合人工智能主题，构思一个未来AI挥舞棒球棒击碎屏幕的画面，以蓝色为主色调，增强冲击感。
 
 **画面整体效果**：打碎现实，象征冲破过去
 
@@ -297,11 +297,11 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 ![](img/21aebef13ac8b05584bbd3bf99d262a8.png)
 
-## 破局者@嘟嘟MD
+## 赚钱者@嘟嘟MD
 
 **创作思路和设计想法：**
 
-因活动从“航海”更名为“行动营”，并结合“破局”理念，确定了科技感与未来感的基调，以人物为核心，并设计一个粒子构成的光门，象征大家步入新时代、开启破局之旅。画面融入科技粒子元素，最终用Midjourney生成效果图。
+因活动从“航海”更名为“行动营”，并结合“赚钱”理念，确定了科技感与未来感的基调，以人物为核心，并设计一个粒子构成的光门，象征大家步入新时代、开启赚钱之旅。画面融入科技粒子元素，最终用Midjourney生成效果图。
 
 > Sci-fi tones, a robot commander standing at the threshold of a particle-based light portal, back to the viewer, surrounded by fragmented images --ar 9:16 --style raw --s 250 --v 6.0
 
@@ -309,7 +309,7 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 > 科幻色调，一名机器人指挥官站在粒子构成的光之门入口，背对观者，四周环绕着破碎的影像。
 
-> 破局之门，步入光门。
+> 赚钱之门，步入光门。
 
 ![](img/336d6dcdab097d11b0c4296283e6ccdc.png)
 
@@ -323,7 +323,7 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 **创作思路和设计想法：**
 
-这次采用迷宫作为隐喻，寓意大家在其中寻找出路，通过不断探索突破困境，开启未来的可能性，凸显“破局”主题。
+这次采用迷宫作为隐喻，寓意大家在其中寻找出路，通过不断探索突破困境，开启未来的可能性，凸显“赚钱”主题。
 
 > A group of technology pioneers stands at the entrance of a high-tech labyrinth filled with challenges and opportunities, ready to step in and overcome obstacles through action and innovation, unlocking future possibilities. --ar 9:16 --style raw --s 250 --v 6.0
 
@@ -339,11 +339,11 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 ![](img/6012d796cd4a74733b5888c2a57631c1.png)
 
-## 钥匙破局@嘟嘟MD
+## 钥匙赚钱@嘟嘟MD
 
 **创作思路和设计想法：**
 
-围绕“钥匙”的象征意义展开：谁获得钥匙，谁就能实现破局。于是设计了一把带有科技风格的钥匙。
+围绕“钥匙”的象征意义展开：谁获得钥匙，谁就能实现赚钱。于是设计了一把带有科技风格的钥匙。
 
 > A glowing, translucent, fluorescent minimal outline of a key dissolving into particles, key, cyan and sky blue, dynamic forces, constraints, physics simulations refine positions, front view, glow particles, optical flares, post effects, sublime light effect style --ar 9:16 --s 750 --v 6.0 --style raw
 
@@ -389,7 +389,7 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 团队采用了一套既科学又传统的方式——投票。
 
-关于学员的通行卡，团队基本无异议，直接全票通过了嘟嘟教练的“破局者”作品。
+关于学员的通行卡，团队基本无异议，直接全票通过了嘟嘟教练的“赚钱者”作品。
 
 也希望每位学员都能像画面中描绘的那样，走进通往新时代的大门。
 
@@ -451,7 +451,7 @@ A minimalist lunar colony with dome-shaped buildings, solar panels and wind turb
 
 底图与边框完成后，还剩一个小瑕疵——色彩。
 
-AI破局俱乐部的品牌色始终是橙色与蓝色，而本次底图以蓝色为主，因此教练通行卡的图像和边框都需要进行色彩调整。
+AI龙哥盟的品牌色始终是橙色与蓝色，而本次底图以蓝色为主，因此教练通行卡的图像和边框都需要进行色彩调整。
 
 一天之后，邱晶老师完成了四组图片的色彩校正、边框制作及高清处理。
 
@@ -483,4 +483,4 @@ AI破局俱乐部的品牌色始终是橙色与蓝色，而本次底图以蓝色
 
 首先，让大家清晰了解手中通行卡的诞生过程；其次，让大家更深入地认识AI绘画能为我们做什么；最后，希望能给大家更多力量，在AI探索的道路上越走越远。
 
-最后，深切希望在AI时代，由我们破局，陪伴大家一起前行，探索未知，洞察边界。
+最后，深切希望在AI时代，由我们赚钱，陪伴大家一起前行，探索未知，洞察边界。

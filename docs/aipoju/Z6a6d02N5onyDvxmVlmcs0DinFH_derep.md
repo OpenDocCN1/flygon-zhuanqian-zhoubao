@@ -32,11 +32,11 @@ Skill 生态爆发
 
 大多数人编写技能时奉行“从零到完美”的思路——花三天写好SKILL.md，试图覆盖所有场景、处理好全部边界条件，再发布。这个方法有一个致命缺陷：你不可能预见全部场景。
 
-我的research skill就是典型案例。v1版本耗时两天完成，覆盖Reddit、X、YouTube等十几个平台，看起来很完整。但上线一个月后才发现，小红书采集功能残缺——轮播图只能抓第一页，评论数据丢失一半。
+我的research skill就是典型案例。v1版本耗时两天完成，覆盖Reddit、X、YouTube等十几个平台，看起来很完整。但上线一个月后才发现，📕采集功能残缺——轮播图只能抓第一页，评论数据丢失一半。
 
 这并非v1写得糟糕，而是某些需求只有在真实使用中才会显现。
 
-后来我在skills.sh上发现一个小红书专用的summarizer skill，它的图文轮播穿透做得非常漂亮。我想把这个能力合并到自己的research skill里。
+后来我在skills.sh上发现一个📕专用的summarizer skill，它的图文轮播穿透做得非常漂亮。我想把这个能力合并到自己的research skill里。
 
 手动合并的过程极其痛苦。对方用playwright，我的底层是Chrome CDP，技术栈完全不同。我得先读懂对方为何调用playwright的某个API，再想如何用CDP实现同等效果，找到SKILL.md中应该插入的位置，检查指令是否冲突，最后测试。
 
@@ -106,13 +106,13 @@ Voyager早期曾犯过错误——把所有学到的技能无差别塞进库里�
 
 ![](img/9e9597f7552328f89c236dcd4044883b.png)
 
-# **06** 实战演练：research skill 吃掉小红书 summarizer 后
+# **06** 实战演练：research skill 吃掉📕 summarizer 后
 
-光说不练是假把式。看看我的bggg-creator-research skill吃掉小红书summarizer skill后，具体发生了哪些变化。
+光说不练是假把式。看看我的bggg-creator-research skill吃掉📕summarizer skill后，具体发生了哪些变化。
 
-吃之前：还抓不到小红书。
+吃之前：还抓不到📕。
 
-吃之后：实现了完整的小红书深度抓取章节——包含轮播图穿透指令、CDP提取代码模板、评论过滤规则、多模态分析流程。原有的Reddit、X、YouTube等模块完全不受影响。
+吃之后：实现了完整的📕深度抓取章节——包含轮播图穿透指令、CDP提取代码模板、评论过滤规则、多模态分析流程。原有的Reddit、X、YouTube等模块完全不受影响。
 
 中间发生了什么？
 

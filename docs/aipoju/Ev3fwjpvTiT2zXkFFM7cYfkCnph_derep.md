@@ -2,9 +2,9 @@
 
 > 来源：[https://metafengai.feishu.cn/docx/Fm47dhmD5oclZExCXdCc8JQPnXf](https://metafengai.feishu.cn/docx/Fm47dhmD5oclZExCXdCc8JQPnXf)
 
-嗨，大家好，我是元峰。欢迎来到 AI 破局社群。
+嗨，大家好，我是元峰。欢迎来到 AI 赚钱社群。
 
-最近应“AI 破局”官方邀请，我给社群朋友们做了一场《Sora 2 深度实战与案例拆解》的线上分享。这是我头一回把 Sora 的实战经验整理成一套完整的课件——说实话，这个点子酝酿好久了，一直拖着没动，趁着这次机会终于把 PPT “逼”出来了。
+最近应“AI 赚钱”官方邀请，我给社群朋友们做了一场《Sora 2 深度实战与案例拆解》的线上分享。这是我头一回把 Sora 的实战经验整理成一套完整的课件——说实话，这个点子酝酿好久了，一直拖着没动，趁着这次机会终于把 PPT “逼”出来了。
 
 **没赶上直播的朋友别着急**，戳下面海报链接就能听完整回放。从账号注册到高级技巧，从提示词优化到案例拆解，我都做了详细演示。
 
@@ -24,7 +24,7 @@ https://t.zsxq.com/zEHsr
 
 ![](img/fa84b46b3a9568b7857615c367650680.png)
 
-我是 AI 破局行动家，可灵 AI 超级创作者，必火 AI 联合创始人，曾在 AI 破局数字人行动营担任教练，手头攥着 30 多颗“AI 之心”。
+我是 AI 赚钱行动家，可灵 AI 超级创作者，必火 AI 联合创始人，曾在 AI 赚钱数字人行动营担任教练，手头攥着 30 多颗“AI 之心”。
 
 ![](img/97d561d15e69551ce0accf42310736f1.png)
 
@@ -246,7 +246,7 @@ Sora 2 目前免费使用，免费额度：Pro 用户每天 100 次，其他人�
 
 ![](img/b6eb23c413b0496fbfeba04a17641a87.png)
 
-[微信视频2025-11-02_142801_735.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/AzMxbQ0uGoHAxfxlbxscBMI0nSg)
+[🛰️视频2025-11-02_142801_735.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/AzMxbQ0uGoHAxfxlbxscBMI0nSg)
 
 **玩法三：图生视频（分镜图）**。这是一个进阶技巧。你甚至可以不用写文字，直接给它一张“分镜图”。看这个案例，用户上传了一张包含 9 个格子的漫画分镜图，然后告诉 Sora 2：“帮我生成一支薯片广告，镜头按图中分镜所示”。Sora 2 就能读懂这张分镜图的“起承转合”，把它变成一支完整的视频广告。
 
@@ -488,7 +488,7 @@ Sora 2提示词不仅能控制"内容"，还能精准掌控"风格"、"镜头语
 
 > **Apple ID：** 需要美区 Apple ID，中国区 ID 搜索不到 Sora。
 
-> **网络条件：🪜美区梯子。**
+> **网络条件：🪜美区🪜。**
 
 > **App：** 搜索"Sora by OpenAI"下载。
 
@@ -850,7 +850,7 @@ https://youtu.be/XS1S1N08IgU?si=hi-kF4cU9hhwuSsQ
 下面是剪辑完成的成品短视频，以及中间由该模型生成的插入画素材片段。
 
 ![](img/b77fcbe2a0a8d1797f39df07c2d52088.png)
-[微信视频2025-10-31_164253_334.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Zk2RbMa4poox0WxPICEca3sxnQe)
+[🛰️视频2025-10-31_164253_334.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Zk2RbMa4poox0WxPICEca3sxnQe)
 ![](img/2757def8671655fbcab44a52e30cb822.png)
 [video_1392a7f1-de69-45d6-83ba-c6f0e8b9737d.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/WT99bfucsovcURxG5CfcWbBinwg)
 ![](img/82afe214febb78a4ff4c876faa4d4447.png)
@@ -950,7 +950,7 @@ https://youtu.be/XS1S1N08IgU?si=hi-kF4cU9hhwuSsQ
 
 ## AI洞察16：该模型为各行业释放的红利
 
-最后，是洋哥在该模型刚发布时的破局分享洞察。该模型的出现，将为各行各业带来巨大红利，建议大家重新阅读，文中也分享了不少该模型应用方向。
+最后，是龙哥在该模型刚发布时的赚钱分享洞察。该模型的出现，将为各行各业带来巨大红利，建议大家重新阅读，文中也分享了不少该模型应用方向。
 
 ![](img/abbb4f419e66534352fcf064296699cf.png)
 https://wx.zsxq.com/group/15552545485212/topic/4842428512451128

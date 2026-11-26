@@ -166,7 +166,7 @@ AI指令：中国传统的财神，卡通3D，手里拿着金元宝，喜庆的�
 
 ![](img/30c0ffac967544efd4d666a461142833.png)
 
-[蛇年微信红包项目实战](https://vkg4ozcps1.feishu.cn/docx/LHSydCmwJoUPMZxt1NncruSqnKe?from=from_copylink) 可用于制作微信红包封面，效果杠杆的！具体教程如下：
+[蛇年🛰️红包项目实战](https://vkg4ozcps1.feishu.cn/docx/LHSydCmwJoUPMZxt1NncruSqnKe?from=from_copylink) 可用于制作🛰️红包封面，效果杠杆的！具体教程如下：
 
 ![](img/a6579390010240efcefa84e47d532aba.png)
 
@@ -318,9 +318,9 @@ AI指令：中国醒狮，色彩丰富，毛毡风格，喜庆，干净的背景
 
 ![](img/acdd878a447928f78d16790179a25b8f.png)
 
-这些图片也能用于微信红包封面制作，把做图过程截图下来，就能作为原创证明材料。
+这些图片也能用于🛰️红包封面制作，把做图过程截图下来，就能作为原创证明材料。
 
-传送门：[蛇年微信红包项目实战](https://vkg4ozcps1.feishu.cn/docx/LHSydCmwJoUPMZxt1NncruSqnKe?from=from_copylink)
+传送门：[蛇年🛰️红包项目实战](https://vkg4ozcps1.feishu.cn/docx/LHSydCmwJoUPMZxt1NncruSqnKe?from=from_copylink)
 
 祝玩得开心，觉得这份指南有用，就点个赞，鼓励创作者多出好内容。
 

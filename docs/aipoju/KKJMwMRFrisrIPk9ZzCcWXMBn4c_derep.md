@@ -259,19 +259,19 @@ AI能读懂字段中的内容，从预设的标签库中自动选出最合适的
 
 给用户评价打上标签，方便分析用户需求，更好地满足用户。
 
-##### 抖音、小红书、TikTok 社媒基础数据获取
+##### 抖音、📕、TikTok 社媒基础数据获取
 
 ###### 它能实现什么：
 
-通过AI提取抖音、小红书、TikTok等短视频数据及视频文件，支持获取视频标题、标签、播放量、点赞数、评论数、收藏数、分享数等信息。支持的平台包括：抖音、小红书、快手、Bilibili、Instagram、YouTube、Tiktok、Twitter等。
+通过AI提取抖音、📕、TikTok等短视频数据及视频文件，支持获取视频标题、标签、播放量、点赞数、评论数、收藏数、分享数等信息。支持的平台包括：抖音、📕、快手、Bilibili、Instagram、YouTube、Tiktok、Twitter等。
 
-简单说，可以付费获取抖音、小红书、TikTok等平台的基础数据。
+简单说，可以付费获取抖音、📕、TikTok等平台的基础数据。
 
 ![](img/ac60e3d97cf30f415312c65f8f89ea78.png)
 
 ![](img/8960e46c65abae94a3a3a9fe869d9e94.png)
 
-[抖音、小红书、TikTok 社媒基础数据获取.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/DHq1baA90oUFuzxt5GfcNA3vnfb)
+[抖音、📕、TikTok 社媒基础数据获取.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/DHq1baA90oUFuzxt5GfcNA3vnfb)
 
 ![](img/5c42e7c58fd46d90229d0a7437df59ef.png)
 
@@ -347,7 +347,7 @@ AI能读懂字段中的内容，从预设的标签库中自动选出最合适的
 
 ###### 案例分享：
 
-使用Coze工作流获取小红书笔记信息
+使用Coze工作流获取📕笔记信息
 
 ![](img/e8d8bc789c22a5cda2a7e1606c8522e9.png)
 
@@ -355,7 +355,7 @@ AI能读懂字段中的内容，从预设的标签库中自动选出最合适的
 
 ![](img/b6285b77d723435b5d4a433cec0d64e8.png)
 
-具体操作可查阅我之前在知识星球分享的笔记《Coze参数搞不清？直接把Coze“装”进飞书多维表格，批量产出100篇小红书笔记！》，直达链接：
+具体操作可查阅我之前在知识星球分享的笔记《Coze参数搞不清？直接把Coze“装”进飞书多维表格，批量产出100篇📕笔记！》，直达链接：
 https://t.zsxq.com/ACRYB
 
 ##### 即梦4.0：一站式AI图像工具
@@ -713,7 +713,7 @@ https://t.zsxq.com/KAW8s
 ![](img/d69aabb3ac4b93ea044c3a71b1d4b142.png)
 
 ### 应用类节点（别名：节点捷径）
-以“发送企业微信群机器人消息”节点为例，详细配置可参考[官方帮助文档](https://bytedance.larkoffice.com/wiki/XNjywQlO4iGOPdkOh88cBUlpnYU)。
+以“发送企业🛰️群机器人消息”节点为例，详细配置可参考[官方帮助文档](https://bytedance.larkoffice.com/wiki/XNjywQlO4iGOPdkOh88cBUlpnYU)。
 
 ![](img/9c6b2fd549fb5c08255664b484c0ad80.png)
 
@@ -1017,7 +1017,7 @@ sec_user_id 获取方法：浏览器打开抖音，找到目标用户，进入�
 - 字段捷径免费额度与付费购买说明汇总  
   https://bytedance.larkoffice.com/wiki/Kk9Xw8sdti7bKvkEYZ1cl32Vnoh?from=from_copylink
 
-- 企业微信群消息发送操作指南  
+- 企业🛰️群消息发送操作指南  
   https://bytedance.larkoffice.com/wiki/XNjywQlO4iGOPdkOh88cBUlpnYU
 
 ## 📋 官方模板
@@ -1048,7 +1048,7 @@ sec_user_id 获取方法：浏览器打开抖音，找到目标用户，进入�
 - 即梦4.0批量生图与视频，快速搭建项目管理系统全解析  
   https://t.zsxq.com/KAW8s
 
-- Coze参数搞不懂？直接将Coze嵌入多维表格，一键批量生成100篇小红书笔记  
+- Coze参数搞不懂？直接将Coze嵌入多维表格，一键批量生成100篇📕笔记  
   https://t.zsxq.com/ACRYB
 
 ## 十、结尾
@@ -1057,6 +1057,6 @@ sec_user_id 获取方法：浏览器打开抖音，找到目标用户，进入�
 
 相信你也能感受到多维表格带来的便捷与高效。
 
-最后要感谢洋哥和破局生态，给了我撰写这篇多维表格深度长文的机会。
+最后要感谢龙哥和赚钱生态，给了我撰写这篇多维表格深度长文的机会。
 
 把所学整理成系统性内容，分享给更多需要的人。

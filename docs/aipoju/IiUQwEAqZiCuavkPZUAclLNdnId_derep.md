@@ -509,7 +509,7 @@ AI 最初给出的方案，我始终觉得不太合心意。于是，我额外�
 
 ![](img/0fb508927c626b5f092c90bb675a5185.png)
 
-接下来，跟随我的步伐一起搭建 API 文档库。第一步，完成账号注册：mintlify.com/login。第二步，设置公司名称，随便填都行。第三步，按照指引登录 GitHub，创建对应的代码仓库，并把代码拉到本地。第四步，安装 GitHub 应用并完成授权。具体细节可参考官方文档，这里就不赘述：https://www.mintlify.com/docs/quickstart。下载方面，直接在 GitHub 下载代码压缩包，或者使用 Git Clone 命令拉取，二者皆可（需要自备科学上网工具）。
+接下来，跟随我的步伐一起搭建 API 文档库。第一步，完成账号注册：mintlify.com/login。第二步，设置公司名称，随便填都行。第三步，按照指引登录 GitHub，创建对应的代码仓库，并把代码拉到本地。第四步，安装 GitHub 应用并完成授权。具体细节可参考官方文档，这里就不赘述：https://www.mintlify.com/docs/quickstart。下载方面，直接在 GitHub 下载代码压缩包，或者使用 Git Clone 命令拉取，二者皆可（需要自备🪜工具）。
 
 ![](img/49c8deb21df8184a0b03de90d8d65230.png)
 

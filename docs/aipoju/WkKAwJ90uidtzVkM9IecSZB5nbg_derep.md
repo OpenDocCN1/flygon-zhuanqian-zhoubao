@@ -60,7 +60,7 @@
 
 ---
 
-> QQ：1711323390 | 邮箱：haipromail@163.com | 微信号：HaiPro_2025
+> 🐧：1711323390 | 邮箱：haipromail@163.com | 🛰️号：HaiPro_2025
 
 ![](img/7eda1d42f688246b5d8b13c73565d59c.png)
 
@@ -104,7 +104,7 @@
 
 ![](img/3ed9b726df917e7fe39987d7853a1616.png)
 
-+   推荐知识星球：[「AI 破局俱乐部」](https://wx.zsxq.com/dweb2/index/group/15552545485212)，内容共建者、AI 之心持有者，贡献两篇精华文章。
++   推荐知识星球：[「AI 龙哥盟」](https://wx.zsxq.com/dweb2/index/group/15552545485212)，内容共建者、AI 之心持有者，贡献两篇精华文章。
 
 ![](img/e0a052873788784f01295a6c2a8d1e27.png)
 

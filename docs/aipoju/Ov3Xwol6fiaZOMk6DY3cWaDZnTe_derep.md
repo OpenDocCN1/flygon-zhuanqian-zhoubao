@@ -58,7 +58,7 @@ RPA场景全景图
 
 ![](img/0d3255c22d074af00f5d9abfd8e80cab.png)
 
-[微信公众平台.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/LIr7b9quhoNXcgx65YxczHcunuK)
+[🛰️公众平台.mp4](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/LIr7b9quhoNXcgx65YxczHcunuK)
 
 八爪鱼RPA是一款易上手的机器人流程自动化桌面软件，支持拖拽操作或自然语言对话，即可构建7×24小时运行的专属数字员工，协助企业和个人处理电脑端逻辑复杂、重复度高的工作，提升工作效率，适用于各行各业。
 
