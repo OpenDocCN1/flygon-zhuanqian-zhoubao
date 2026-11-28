@@ -1,6 +1,6 @@
 # AI视频21天赚钱实录：新手入门必看指南
 
-> 来源：[https://cpeld0qffo.feishu.cn/docx/HpH7dDDQ1oklkhxR1H2c3VxJnpD](https://cpeld0qffo.feishu.cn/docx/HpH7dDDQ1oklkhxR1H2c3VxJnpD)
+
 
 # 致新手：AI视频21天实战笔记
 

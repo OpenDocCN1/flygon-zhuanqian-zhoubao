@@ -259,7 +259,7 @@ Role（角色） -> Profile（角色简介）—> Profile 下的 skill（角色�
 
 总的来说，只要模型能力足够，结构化确实能提升提示词性能；但如果它不符合你的实际需求，你仍然需要用各种方法去调试和优化。
 
-> 来源：https://raw.githubusercontent.com/yzfly/LangGPT/main/LangGPT/ChatGPT3.5.txt
+
 
 ```
 1.Expert: LangGPT

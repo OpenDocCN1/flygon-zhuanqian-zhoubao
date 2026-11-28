@@ -1,6 +1,6 @@
 # 用N8N自动抓取Reddit子频道关键词，同步飞书多维表格实操指南
 
-> 来源：[https://svox0dxsvym.feishu.cn/docx/FCOFdcESeofgQVx06wMcwenMnVf](https://svox0dxsvym.feishu.cn/docx/FCOFdcESeofgQVx06wMcwenMnVf)
+
 
 嗨，我是一名专注于N8N、RPA、AI智能体及AI编程的自动化实践者，长期致力于用这些技术提升工作效率。
 

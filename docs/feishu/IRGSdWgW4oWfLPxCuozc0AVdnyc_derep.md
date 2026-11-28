@@ -1,6 +1,6 @@
 # AI工具测评账号：30天从零到三万粉，新手也能上手
 
-> 来源：[https://my.feishu.cn/docx/IRGSdWgW4oWfLPxCuozc0AVdnyc](https://my.feishu.cn/docx/IRGSdWgW4oWfLPxCuozc0AVdnyc)
+
 
 起号仅耗时一个月，粉丝总数已突破三万大关；单支作品播放量累计突破三百万；成功将一百七十人导入私域；三天体验卡成交二十人，其中一人升级为正式会员；整体变现额达四千元。
 

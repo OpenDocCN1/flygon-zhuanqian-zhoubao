@@ -1,6 +1,6 @@
 # 知识星球新书发售全复盘：双榜夺冠、百万GMV、出版社加印两次
 
-> 来源：[https://fcjmogm9bc.feishu.cn/docx/VLAmdyWBboAeRMxb3SzcrbhKnNg](https://fcjmogm9bc.feishu.cn/docx/VLAmdyWBboAeRMxb3SzcrbhKnNg)
+
 
 # 前言
 

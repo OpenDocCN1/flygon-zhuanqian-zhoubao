@@ -1,6 +1,6 @@
 # AI 产品设计实战：零起点快速出方案
 
-> 来源：https://b1rdddvxrd.feishu.cn/docx/GPMYd19pboulnKxPCy8c2FFgnyd
+
 
 > **核心观点**
 

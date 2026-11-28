@@ -1,6 +1,6 @@
 # OpenClaw 云端零成本搭建全攻略（赚钱星球版）
 
-> 来源：https://my.feishu.cn/docx/VSXkdEMozoRIkxxfrYhcZ2YBnYg
+
 
 朋友们好，我是XXX，祝大家新年开工大吉。
 

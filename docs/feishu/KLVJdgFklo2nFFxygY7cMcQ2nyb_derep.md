@@ -1,6 +1,6 @@
 # DeepSeek教程，视频号2天涨粉破万
 
-> 来源：[https://yf4niapxuw.feishu.cn/docx/KLVJdgFklo2nFFxygY7cMcQ2nyb](https://yf4niapxuw.feishu.cn/docx/KLVJdgFklo2nFFxygY7cMcQ2nyb)
+
 
 大家好，我是XXX。今年春节我留在了城市里，主业连续加班三次，业余时间则持续录制DeepSeek教程短视频。
 

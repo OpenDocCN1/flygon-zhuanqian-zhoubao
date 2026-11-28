@@ -1,6 +1,6 @@
 # 科学复盘笔记：龙哥开小灶内训分享
 
-> 来源：[https://fcnwo4e1r07h.feishu.cn/docx/FE86dfCRnoDOJQxDR6gcjgetnhb](https://fcnwo4e1r07h.feishu.cn/docx/FE86dfCRnoDOJQxDR6gcjgetnhb)
+
 
 ## 一、 先把“主观感觉”剔除，让数据开口说话
 

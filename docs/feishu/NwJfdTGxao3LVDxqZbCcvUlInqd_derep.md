@@ -1,6 +1,6 @@
 # 3000粉AI账号，我如何接2万文旅单并受邀企业授课
 
-> 来源：[https://my.feishu.cn/docx/NwJfdTGxao3LVDxqZbCcvUlInqd](https://my.feishu.cn/docx/NwJfdTGxao3LVDxqZbCcvUlInqd)
+
 
 ## 一、起笔复盘
 

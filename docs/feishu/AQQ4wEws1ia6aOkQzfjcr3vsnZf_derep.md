@@ -1,6 +1,6 @@
 # 零基础起步，蛰伏半年，带货成交额破八万
 
-> 来源：[https://xcn3y8gxfv7e.feishu.cn/docx/GP04dGyrtotGvSxZhzvcwcf2n8b](https://xcn3y8gxfv7e.feishu.cn/docx/GP04dGyrtotGvSxZhzvcwcf2n8b)
+
 
 # 一、自我介绍
 

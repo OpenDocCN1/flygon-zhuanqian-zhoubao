@@ -1,6 +1,6 @@
 # 摒弃铁饭碗，AI代写BP让我在拼多多月入过万
 
-> 来源：[https://ai.feishu.cn/docx/WaXxd540ooPfLGxxDdGci4DenOf](https://ai.feishu.cn/docx/WaXxd540ooPfLGxxDdGci4DenOf)
+
 
 【🛰️昵称】三木  
 【所在地区】贵州  

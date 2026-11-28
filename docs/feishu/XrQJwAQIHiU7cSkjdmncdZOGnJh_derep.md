@@ -1,6 +1,6 @@
 # 49岁体制内妈妈，5天AI带货破万GMV，跨界翻身实录
 
-> 来源：[https://my.feishu.cn/docx/Rd8KdtCImoB6JrxQ5WZcws6Xn6F](https://my.feishu.cn/docx/Rd8KdtCImoB6JrxQ5WZcws6Xn6F)
+
 
 ## 一、写在开篇
 

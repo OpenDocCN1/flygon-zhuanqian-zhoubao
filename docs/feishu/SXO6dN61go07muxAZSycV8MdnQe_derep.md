@@ -1,6 +1,6 @@
 # AI自媒体写作：从零到一的万字实操手册
 
-> 来源：[https://n385jfibvu.feishu.cn/docx/SXO6dN61go07muxAZSycV8MdnQe](https://n385jfibvu.feishu.cn/docx/SXO6dN61go07muxAZSycV8MdnQe)
+
 
 我是XXX，网名皮特，自媒体从业八年。曾打造过月入过万的👸号，联手建立了五万人规模的AI知识社群“AI龙哥盟”，在“赚钱AI之心”榜单中排名第一；用AI撰写多篇10万+爆款，变现超六位数，辅导过两千多位付费学员。
 

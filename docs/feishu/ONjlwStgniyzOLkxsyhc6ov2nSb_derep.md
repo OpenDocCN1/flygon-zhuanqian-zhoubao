@@ -1,6 +1,6 @@
 # 零出镜、零拍摄：AI全能数字人如何斩获千万播放？
 
-> 来源：[https://esouqpttmy.feishu.cn/docx/JgNEdjc98oLnG0xzgUfcxZNnnPd](https://esouqpttmy.feishu.cn/docx/JgNEdjc98oLnG0xzgUfcxZNnnPd)
+
 
 ![](img/9bef6ebf4afd615addf6652f38b79a20.png)
 

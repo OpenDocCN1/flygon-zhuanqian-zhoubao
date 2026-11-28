@@ -1,6 +1,6 @@
 # 📕虚拟产品单号起量，0到1.5万+全流程拆解
 
-> 来源：https://my.feishu.cn/docx/GIFTdWWLCoUbj0x2i1Cc3nyjngg
+
 
 ## 一、前言：从打工人到副业变现，我的翻身之路
 

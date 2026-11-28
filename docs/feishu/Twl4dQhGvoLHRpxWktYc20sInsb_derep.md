@@ -1,6 +1,6 @@
 # 放弃百万收入，我为何 All in AI 企培？
 
-> 来源：[https://g0hy0i4kst3.feishu.cn/docx/Twl4dQhGvoLHRpxWktYc20sInsb](https://g0hy0i4kst3.feishu.cn/docx/Twl4dQhGvoLHRpxWktYc20sInsb)
+
 
 用辩证思维当工具，聊聊 AI 浪潮下普通人如何突围、提升价值。——用辩证思维穿越 AI 时代的普通人赋能指南
 

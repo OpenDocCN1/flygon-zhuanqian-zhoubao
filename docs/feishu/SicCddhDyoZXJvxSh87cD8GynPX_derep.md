@@ -1,6 +1,6 @@
 # 八次落单后，我中了十几单：把踩过的坑都变成了可复用的工具
 
-> 来源：[https://ncncy076kpdq.feishu.cn/docx/SicCddhDyoZXJvxSh87cD8GynPX](https://ncncy076kpdq/feishu.cn/docx/SicCddhDyoZXJvxSh87cD8GynPX)
+
 
 ![](img/f57992322cb3612fa7b95f244d27c690.png)
 

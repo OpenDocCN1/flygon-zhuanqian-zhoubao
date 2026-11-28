@@ -1,6 +1,6 @@
 # 卧床六年，AI助我重启人生：一位58岁学员的技能逆袭
 
-> 来源：[https://fcnjbfxi9a4k.feishu.cn/docx/HjIgdPIW0oTZBCxInYTclalInxd](https://fcnjbfxi9a4k.feishu.cn/docx/HjIgdPIW0oTZBCxInYTclalInxd)
+
 
 # 一、前言
 

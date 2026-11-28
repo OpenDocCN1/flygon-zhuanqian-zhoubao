@@ -1,8 +1,8 @@
 # XXX AI 提示词小册裂变复盘
 
-> 来源：[https://vxc3hj17dym.feishu.cn/docx/NyN7dHRp5oU5UcxYgeWcXUrdnvc](https://vxc3hj17dym.feishu.cn/docx/NyN7dHRp5oU5UcxYgeWcXUrdnvc)
 
-> 作者：XXX
+
+
 
 > 可以在以下地址关注她：[**XXX的prompt学习社群**](https://t.zsxq.com/15KhQ0RE7)
 

@@ -1,6 +1,6 @@
 # 📕虚拟产品+咨询：5个月变现7000+，如何做到“一鱼两吃”
 
-> 来源：[https://ecnl0wxbvvlk.feishu.cn/docx/NE6ndrIYQoAbSkx0jDccAu5JnYe](https://ecnl0wxbvvlk.feishu.cn/docx/NE6ndrIYQoAbSkx0jDccAu5JnYe)
+
 
 # 5个月变现7000+，📕虚拟产品+咨询一鱼两吃
 

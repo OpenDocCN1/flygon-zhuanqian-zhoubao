@@ -1,6 +1,6 @@
 # GPT 提问框架拆解与实战案例
 
-> 来源：https://fkaygdsx06.feishu.cn/docx/EoHodTstsoDULaxIeGpcmywunyf
+
 >
 > 大家好，我是XXX！
 >

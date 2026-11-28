@@ -1,6 +1,6 @@
 # 拆解招财大牛猫：年入8位数财经IP的运营密码
 
-> 来源：https://qpztiqweer.feishu.cn/docx/ZFt9dUuZzoHfbKxsgkEcilMdn3d
+
 
 各位好，我是XXX。程序员出身，目前在创业。
 

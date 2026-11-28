@@ -1,6 +1,6 @@
 # 私塾复盘：父母之外，谁愿反复拉你一把
 
-> 来源：[https://vgn5lmhcay.feishu.cn/docx/L6XpdKryUojY8BxaQgtcefh4nqh](https://vgn5lmhcay.feishu.cn/docx/L6XpdKryUojY8BxaQgtcefh4nqh)
+
 
 各位好，我是XXX，赚钱私塾第003期学员，联合创办一家主攻GEO赛道的AI营销公司。从事互联网产品工作已逾十二载，2017年切入人工智能产品研发，2024年底决定全押GEO，手握24项知识图谱与人工智能国家发明专利，累计服务超过五十家企业客户，其中不乏新东方、金蝶这类头部机构，已孵化出160多名GEO实操高手。
 

@@ -1,6 +1,6 @@
 # 两周AI绘画航海：头像号从零起号到变现的完整复盘【实操干货】
 
-> 来源：https://s1ib308pqig.feishu.cn/docx/MltXdjsx9oy4Elxa294c1CmRn7f
+
 
 > 大家好，我是XXX，持有三枚心片。
 

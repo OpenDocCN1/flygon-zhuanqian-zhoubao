@@ -1,6 +1,6 @@
 # 提示词怎么提升？这三点最关键
 
-> 来源：https://d830ayi6qs.feishu.cn/docx/Xu0Rdiyw1o2SshxzxlncWa14n5r
+
 
 # 前言
 

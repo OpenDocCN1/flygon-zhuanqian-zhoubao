@@ -1,6 +1,6 @@
 # 5000元撬动50万单：AI讲师📕投流拆解
 
-> 来源：[https://o5e1g6kr16.feishu.cn/docx/B9mHd7F6gor7DTxJe05cuuManBf](https://o5e1g6kr16.feishu.cn/docx/B9mHd7F6gor7DTxJe05cuuManBf)
+
 
 作者：桑梓
 

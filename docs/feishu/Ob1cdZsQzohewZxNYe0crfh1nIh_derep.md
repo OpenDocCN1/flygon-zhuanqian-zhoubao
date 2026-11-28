@@ -1,6 +1,6 @@
 # AI拆解账号实操：单月涨粉过万、引流千位、收益三万
 
-> 来源：[https://scnw67hloscr.feishu.cn/docx/Ob1cdZsQzohewZxNYe0crfh1nIh](https://scnw67hloscr.feishu.cn/docx/Ob1cdZsQzohewZxNYe0crfh1nIh)
+
 
 # 一、前言
 

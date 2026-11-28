@@ -1,6 +1,6 @@
 # 4小时深度复盘：从超级个体到超级组织，核心精华全梳理
 
-> 来源：https://ccnx8k9v2rxx.feishu.cn/docx/HtdXdYyGXohHYAx45t5c0q3RnHL
+
 
 > 授课时间：2026年8月8日 19:07-22:38（时长约3.5小时）
 

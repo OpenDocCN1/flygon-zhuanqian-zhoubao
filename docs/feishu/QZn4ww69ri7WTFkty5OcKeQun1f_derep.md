@@ -1,6 +1,6 @@
 # OpenClaw 避坑半月谈
 
-> 来源：[https://my.feishu.cn/docx/KQ7Ddc3EIomnMBxsu7ScaixNnnf](https://my.feishu.cn/docx/KQ7Ddc3EIomnMBxsu7ScaixNnnf)
+
 
 ## 开篇
 

@@ -1,6 +1,6 @@
 # 6000 元 AI 题库小程序商单复盘：从需求对齐到团队交付的全过程
 
-> 来源：[https://drwnsc5veu.feishu.cn/docx/M3bfd7AtRoGhsqx1Ak5cLueMnbe](https://drwnsc5veu.feishu.cn/docx/M3bfd7AtRoGhsqx1Ak5cLueMnbe)
+
 
 大家好，我是XXX。上周，我与搭档联手，交付了一笔 6000 元的小程序订单。这标志着我从单兵作战转向团队协同开发。本文将聚焦前端功能实现与开发中的挑战，分享给正在接单的开发者。
 

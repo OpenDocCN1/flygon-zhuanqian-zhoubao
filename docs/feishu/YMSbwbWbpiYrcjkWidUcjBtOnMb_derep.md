@@ -1,6 +1,6 @@
 # AI 绘画快闪复盘：零基础避坑实操记录
 
-> 来源：[https://t14iv53d3yc.feishu.cn/docx/EciydlO28ojeiXxUQzYc3h1nnBe](https://t14iv53d3yc.feishu.cn/docx/EciydlO28ojeiXxUQzYc3h1nnBe)
+
 
 # 一、作者自我介绍
 

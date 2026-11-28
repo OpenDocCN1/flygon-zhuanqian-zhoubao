@@ -1,6 +1,6 @@
 # 春节3天，👸号近20万阅读，短视频总播放破百万，完整复盘
 
-> 来源：[https://zo8jrw69j7.feishu.cn/docx/ARF1dQaEIoHhI3xrkJAcG0Mqn2b](https://zo8jrw69j7.feishu.cn/docx/ARF1dQaEIoHhI3xrkJAcG0Mqn2b)
+
 
 你好，我是二师兄，赚钱行动家，同时也是AIP短视频教练。
 

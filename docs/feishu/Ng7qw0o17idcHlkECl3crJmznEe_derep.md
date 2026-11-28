@@ -1,6 +1,6 @@
 # 30天涨粉6000，一名文员靠带货拿到首单416元
 
-> 来源：[https://ecnb0fhzsidw.feishu.cn/docx/FcG1dEoHqo2WOHxNOJ6crtSRnUf](https://ecnb0fhzsidw.feishu.cn/docx/FcG1dEoHqo2WOHxNOJ6crtSRnUf)
+
 
 # 开篇白话
 

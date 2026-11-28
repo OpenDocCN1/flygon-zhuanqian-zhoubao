@@ -1,6 +1,6 @@
 # 零代码做📕？用赚钱 CLI 串起技能包，保姆级流水线直接套用
 
-> 来源：[https://my.feishu.cn/docx/Rk8AdVDL3o1AkKxJokrclAx3nEe](https://my.feishu.cn/docx/Rk8AdVDL3o1AkKxJokrclAx3nEe)
+
 
 > **本文定位：**面向零技术背景人群的落地指南——借助赚钱 CLI 提取📕 Skills，串联工作流，让第一条笔记顺利跑通。
 

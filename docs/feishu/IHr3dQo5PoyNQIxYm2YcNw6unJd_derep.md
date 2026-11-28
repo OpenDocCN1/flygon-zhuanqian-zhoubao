@@ -1,6 +1,6 @@
 # 问问算力平台重磅升级
 
-> 来源：[https://l0lupq5bcjq.feishu.cn/docx/IHr3dQo5PoyNQIxYm2YcNw6unJd](https://l0lupq5bcjq.feishu.cn/docx/IHr3dQo5PoyNQIxYm2YcNw6unJd)
+
 
 ## 一、平台诞生背景
 

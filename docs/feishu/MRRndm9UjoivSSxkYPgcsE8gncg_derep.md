@@ -1,6 +1,6 @@
 # 即梦2.0来袭，AI视频不再是抽卡
 
-> 来源：[https://xiyangshiai.feishu.cn/docx/MRRndm9UjoivSSxkYPgcsE8gncg](https://xiyangshiai.feishu.cn/docx/MRRndm9UjoivSSxkYPgcsE8gncg)
+
 
 凌晨5点20分，这个时刻值得留下。明明已经困倦不堪，却在即梦2.0更新的消息和社群里满屏的测试片段中，猛然被惊醒，睡意全无。
 

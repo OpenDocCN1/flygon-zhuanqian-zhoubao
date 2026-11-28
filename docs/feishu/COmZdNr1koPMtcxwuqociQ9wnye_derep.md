@@ -1,6 +1,6 @@
 # 腾讯ima知识号：普通人靠专业内容月入过万？5个实战案例+落地SOP
 
-> 来源：https://ccnx8k9v2rxx.feishu.cn/docx/COmZdNr1koPMtcxwuqociQwnye
+
 
 ---
 

@@ -1,6 +1,6 @@
 # Obsidian + Claude：私教工作室的 AI 重构实践
 
-> 来源：[https://my.feishu.cn/docx/AkSKd8UwsoQietx7LrEcI4vwnWd](https://my.feishu.cn/docx/AkSKd8UwsoQietx7LrEcI4vwnWd)
+
 
 先分享一件颇具反差的真实案例。
 

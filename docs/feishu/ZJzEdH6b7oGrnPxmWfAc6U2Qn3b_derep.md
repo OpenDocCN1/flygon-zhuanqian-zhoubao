@@ -1,6 +1,6 @@
 # 想进精华？这篇干货收好
 
-> 来源：[https://drwnsc5veu.feishu.cn/docx/ZJzEdH6b7oGrnPxmWfAc6U2Qn3b](https://drwnsc5veu.feishu.cn/docx/ZJzEdH6b7oGrnPxmWfAc6U2Qn3b)
+
 
 大家好，我是XXX。最近看完写作营学员的投稿，真的是有些失望——全文散乱，毫无结构可言，简直难以阅读。
 

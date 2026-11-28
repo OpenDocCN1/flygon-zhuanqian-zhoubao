@@ -1,6 +1,6 @@
 # 入局新项目前，务必搞懂的4件事
 
-> 来源：[https://a1s0pkr2og.feishu.cn/docx/QJDOd6dGUoxTnuxenBAcNQXfnGb](https://a1s0pkr2og.feishu.cn/docx/QJDOd6dGUoxTnuxenBAcNQXfnGb)
+
 
 > 我是XXX，2023年12月踏入AI写作领域，2024年整年靠自营模式运营，流量获取、订单成交、售后交付全部由自有团队负责。AI写作业务单月流水接近50万元，三个月累计突破百万。目前专注写作板块，已在广州大学城组建全职写作团队，并持续布局产业链上下游。
 

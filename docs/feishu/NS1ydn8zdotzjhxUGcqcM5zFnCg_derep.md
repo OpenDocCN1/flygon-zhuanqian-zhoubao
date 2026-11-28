@@ -1,6 +1,6 @@
 # AI 时代，普通开发者如何突围？
 
-> 来源：[https://drwnsc5veu.feishu.cn/docx/NS1ydn8zdotzjhxUGcqcM5zFnCg](https://drwnsc5veu.feishu.cn/docx/NS1ydn8zdotzjhxUGcqcM5zFnCg)
+
 
 最近我有幸参与了 Cursor 和阿里魔搭举办的线下交流会，听到了不少前沿的 AI 观点。下面，我就把现场的所思所感，用大白话跟大家聊聊。
 

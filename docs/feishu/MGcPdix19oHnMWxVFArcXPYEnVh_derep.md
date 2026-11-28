@@ -1,6 +1,6 @@
 # 用 ChatGPT 把书变成付费课程
 
-> 来源：https://x13bmlq4ey.feishu.cn/docx/MGcPdix19oHnMWxVFArcXPYEnVh
+
 
 📚 AI＋知识付费＝内容变现无限可能
 

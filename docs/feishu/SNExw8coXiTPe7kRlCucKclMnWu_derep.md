@@ -1,6 +1,6 @@
 # 6月AI绘画变现实战指南
 
-> 来源：https://d16rg8unadx.feishu.cn/docx/QOMadSC11oEXqdxS8Xlcv3Monsd
+
 
 ![](img/49b613ba99b2ff6135b7d2e431594bf4.png)
 

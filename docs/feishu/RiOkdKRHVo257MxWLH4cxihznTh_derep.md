@@ -1,6 +1,6 @@
 # ZelinAI 零代码上手指南：打造个人专属 AI 应用
 
-> 来源：https://kaokaofs.feishu.cn/docx/RiOkdKRHVo257MxWLH4cxihznTh
+
 
 版本号：6.0.1  
 更新时间：2025.2.18  

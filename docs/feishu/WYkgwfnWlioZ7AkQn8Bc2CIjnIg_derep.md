@@ -1,6 +1,6 @@
 # n8n 入门：手把手搭建你的第一个 AI 工作流
 
-> 来源：[https://rvfdqgohv5q.feishu.cn/docx/A4f8dnq3noQV0QxXF39cltxVnDb](https://rvfdqgohv5q.feishu.cn/docx/A4f8dnq3noQV0QxXF39cltxVnDb)
+
 
 ## 引言：聊天型 AI 与智能 Agent 的核心差异
 

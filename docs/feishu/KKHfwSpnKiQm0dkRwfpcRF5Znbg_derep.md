@@ -1,6 +1,6 @@
 # 从大厂高管到陪诊宝妈：AI视频号半月GMV破2.5万
 
-> 来源：[https://ecnkxe77lre3.feishu.cn/docx/DZKDdu84Zo0bc3xMEr0cTLl2ncf](https://ecnkxe77lre3.feishu.cn/docx/DZKDdu84Zo0bc3xMEr0cTLl2ncf)
+
 
 # 一、身份剧变与阶段性战绩
 

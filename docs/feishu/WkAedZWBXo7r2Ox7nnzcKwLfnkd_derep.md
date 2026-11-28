@@ -1,6 +1,6 @@
 # 快手口播带货：十天GMV破五万八复盘
 
-> 来源：[https://cj18uvms9z.feishu.cn/docx/WkAedZWBXo7r2Ox7nnzcKwLfnkd](https://cj18uvms9z.feishu.cn/docx/WkAedZWBXo7r2Ox7nnzcKwLfnkd)
+
 
 # 数据展示
 

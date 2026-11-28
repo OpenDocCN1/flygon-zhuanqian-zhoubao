@@ -1,6 +1,6 @@
 # Nano Banana 一句话改图实操教程（50+ 案例，15+ 场景）
 
-> 来源：https://vcndbrj190h0.feishu.cn/docx/ODZNdnThRoNT3gxhFLWc4utgnle
+
 
 ## Nano Banana 是什么？
 

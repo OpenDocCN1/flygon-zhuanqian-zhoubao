@@ -1,6 +1,6 @@
 # 零代码基础也能快速上手！Claude Code + Skills 新手入门全攻略
 
-> 来源：[https://my.feishu.cn/docx/UtLTdBKmkofO0xxgN4iczJutnId](https://my.feishu.cn/docx/UtLTdBKmkofO0xxgN4iczJutnId)
+
 
 本文专门为零编程经验的读者准备，重点拆解 Claude Code 与 Skills 的使用方法。如果你听闻此工具很强大，却不清楚它是什么、该怎么操作，这篇内容正合你意。全文约 1.2 万字，涵盖从入门到实战的全部流程，手把手教你上手。
 

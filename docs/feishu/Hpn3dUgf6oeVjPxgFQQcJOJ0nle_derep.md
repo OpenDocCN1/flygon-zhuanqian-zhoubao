@@ -1,6 +1,6 @@
 # 零基础三天，AI 编程助力卖饺子小程序上线
 
-> 来源：[https://dx4xjzxjun.feishu.cn/docx/Hpn3dUgf6oeVjPxgF🐧cJOJ0nle](https://dx4xjzxjun.feishu.cn/docx/Hpn3dUgf6oeVjPxgF🐧cJOJ0nle)
+
 
 读完星球里小林老师关于 AI 编程开发小程序及 iOS 应用上架的精华笔记后，我深感 AI 写代码已不再是玩具，而是真正的生产力工具。
 

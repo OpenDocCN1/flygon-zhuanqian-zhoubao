@@ -1,6 +1,6 @@
 # AI赚钱01期·提示词训练营入营指南
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/Hox3dNChXo04wDxCkNdcS9iDnFh](https://d16rg8unadx.feishu.cn/docx/Hox3dNChXo04wDxCkNdcS9iDnFh)
+
 
 ![](img/a4e91494712b909da8bab5cb609f8d04.png)
 

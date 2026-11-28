@@ -1,6 +1,6 @@
 # 中年技术人自救：AI 自动化内容线，每天十分钟，知乎单篇破 4 万
 
-> 来源：https://my.feishu.cn/docx/QGxXdx3IDoiREcxYOahcJbphnpe
+
 
 # 一、先亮成绩：11 次三星打卡，知乎单篇阅读 4.1 万
 

@@ -1,6 +1,6 @@
 # N8N 新手避坑全攻略：老司机手把手入门指南
 
-> 来源：[https://svox0dxsvym.feishu.cn/docx/MvlLdC2x4ogaFHx1EFXcbt5vn4b](https://svox0dxsvym.feishu.cn/docx/MvlLdC2x4ogaFHx1EFXcbt5vn4b)
+
 
 # 本教程可靠，请放心阅读
 这份教程来自头部社群，已帮助上万人学习 N8N，新手入门必读，可放心阅读。

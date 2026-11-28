@@ -1,6 +1,6 @@
 # AI 员工搭线：📕名著资料怎么批量出货
 
-> 来源：[https://my.feishu.cn/docx/I6dfde8wsoMdSrxKrBzcYxO9nxc](https://my.feishu.cn/docx/I6dfde8wsoMdSrxKrBzcYxO9nxc)
+
 
 > 笔名咖啡，曾任产业互联网平台产品经理，从业十余年。近期把精力转向📕虚拟产品，主打初中名著导读资料，面向家长、供孩子使用。
 

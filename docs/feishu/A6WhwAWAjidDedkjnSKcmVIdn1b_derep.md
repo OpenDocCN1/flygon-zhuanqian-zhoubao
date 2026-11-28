@@ -1,6 +1,6 @@
 # AI 创始人 IP：月入百万全链路拆解
 
-> 来源：[https://r1t27dy36n4.feishu.cn/docx/Do3bdf972os19Gx2K9gcgqMznub](https://r1t27dy36n4.feishu.cn/docx/Do3bdf972os19Gx2K9gcgqMznub)
+
 
 你好，我是XXX，AI 短视频赛道十万级粉博主，隶属于赚钱，担任龙哥个人 IP 的流量操盘手。
 

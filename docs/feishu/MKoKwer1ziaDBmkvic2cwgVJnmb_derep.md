@@ -1,6 +1,6 @@
 # 搭建私人AI中转，日耗上亿Token低成本畅用GPT-5.4
 
-> 来源：[https://jinhuaclub.feishu.cn/docx/IHYld8DAeo2KtOxZS1XcX2q2nB0](https://jinhuaclub.feishu.cn/docx/IHYld8DAeo2KtOxZS1XcX2q2nB0)
+
 
 日常我深度依赖 Claude Code 与 Codex 进行编程及内容产出，长期开通 GPT Pro（月付 200 美元）和 Claude 5x，仅订阅一项每月就得花上两千多元。
 

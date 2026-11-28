@@ -1,6 +1,6 @@
 # AI短视频号：零基础入局变现指南
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/MhLHdCt1Ao597mx7FY3cyBdhnmd](https://d16rg8unadx.feishu.cn/docx/MhLHdCt1Ao597mx7FY3cyBdhnmd)
+
 
 本期AI洞察准时更新。关于AI自媒体这个超级机遇，去年我已经多次提及，并落地过两轮赚钱行动。本文将系统拆解并预判AIP框架下AI短视频赛道的发展方向与商业前景。
 

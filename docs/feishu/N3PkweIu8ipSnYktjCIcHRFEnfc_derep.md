@@ -1,6 +1,6 @@
 # 智能时代，阅读依然是核心竞争力
 
-> 来源：[https://my.feishu.cn/docx/Q4eydBK4LoIW0dxDBD7c93PRn7c](https://my.feishu.cn/docx/Q4eydBK4LoIW0dxDBD7c93PRn7c)
+
 
 ![](img/2f2806500b7885863c536d6c67650165.png)
 

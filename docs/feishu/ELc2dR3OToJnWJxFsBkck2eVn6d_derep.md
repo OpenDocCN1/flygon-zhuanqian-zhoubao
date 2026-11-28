@@ -1,6 +1,6 @@
 # Coze+DeepSeek 零代码实战：自动监控短视频竞品账号
 
-> 来源：[https://xtninrlicw.feishu.cn/docx/ELc2dR3OToJnWJxFsBkck2eVn6d](https://xtninrlicw.feishu.cn/docx/ELc2dR3OToJnWJxFsBkck2eVn6d)
+
 
 嗨，我是汤师爷，南京大学硕士，大厂资深架构师，👸号3W粉博主，专注AI智能体分享。
 

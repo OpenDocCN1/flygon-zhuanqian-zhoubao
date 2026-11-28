@@ -1,6 +1,6 @@
 # 一小时搞定AI微短剧？这款协作工具实测报告
 
-> 来源：[https://xiyangshiai.feishu.cn/docx/KHmddGn4VoJ6iYxxxmPcQLDxnd2](https://xiyangshiai.feishu.cn/docx/KHmddGn4VoJ6iYxxxmPcQLDxnd2)
+
 
 你有没有遇到过这种情况：明明是同一个场景，不同角色的动作怎么也对不上；正反打光调了半天，细节还是不对；团队成员想一起做一个AI短剧，却不知道怎么高效协作；速度快了，质量上不去，质量保了，效率又跟不上。
 

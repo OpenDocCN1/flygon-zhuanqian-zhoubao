@@ -1,6 +1,6 @@
 # OpenClaw 接飞书保姆级教程：手把手打造聊天 AI 助手
 
-> 来源：[https://i3k3w6il9z.feishu.cn/docx/U9KxdkRPvomnehxATOHcHzs7nly](https://i3k3w6il9z.feishu.cn/docx/U9KxdkRPvomnehxATOHcHzs7nly)
+
 
 先科普一下这个工具的命名来史，避免大家混淆。
 

@@ -1,6 +1,6 @@
 # 两年创业自救：从赔钱到营收六位数，我是怎么爬出来的？
 
-> 来源：[https://my.feishu.cn/docx/BJfKdCO1RoMJ2QxGZl1cRIpxnBj](https://my.feishu.cn/docx/BJfKdCO1RoMJ2QxGZl1cRIpxnBj)
+
 
 > 大家常说，创业最难的是没钱、没资源、没人脉。后来才明白，真正让人喘不过气的，是：明明快撑不住了，却还得强撑着装作一切都在掌控中。
 

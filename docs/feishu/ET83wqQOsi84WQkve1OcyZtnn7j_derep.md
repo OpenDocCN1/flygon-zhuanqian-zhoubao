@@ -1,6 +1,6 @@
 # 开源AI简报技能：零门槛打造国际化日报
 
-> 来源：[https://my.feishu.cn/docx/TSojdxESSoJj2gxoWNocyybKnqf](https://my.feishu.cn/docx/TSojdxESSoJj2gxoWNocyybKnqf)
+
 
 # 🗞️ 开篇
 

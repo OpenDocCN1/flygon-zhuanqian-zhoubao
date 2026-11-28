@@ -1,6 +1,6 @@
 # 📕个人IP变现：底层逻辑全拆解
 
-> 来源：[https://hx9mmnhichy.feishu.cn/docx/GPXYdoafQoS9FLxodAncmbkBnCc](https://hx9mmnhichy.feishu.cn/docx/GPXYdoafQoS9FLxodAncmbkBnCc)
+
 
 # 引言：别被“轻松赚钱”的表象迷惑
 

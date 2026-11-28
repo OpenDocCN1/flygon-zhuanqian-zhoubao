@@ -1,6 +1,6 @@
 # 半月 GMV 破 1.2 万，数字人引流获客实操拆解
 
-> 来源：[https://yb449hin5g.feishu.cn/docx/ErXedhzx2o8BNFxUGCXcEysYn5c](https://yb449hin5g.feishu.cn/docx/ErXedhzx2o8BNFxUGCXcEysYn5c)
+
 
 去年八月底，我踏进“赚钱”社群，刷到几条关于数字人的帖子，在龙哥的推动下才鼓起勇气实操，没想到半个月就跑出了1.2万 GMV，也开启了我的数字人IP之路。没有赚钱这个平台，没有龙哥的指点，就没有今天的成绩。特此向赚钱与龙哥致谢，感谢他们给了我翻身的机会，赚钱真给力！龙哥非常靠谱。
 

@@ -1,6 +1,6 @@
 # 🚀 零基础做AI数字人带货，一个月跑通4000+ GMV 实战复盘
 
-> 来源：https://wqfqm21xjjf.feishu.cn/docx/LixGdFbl0oNCAAxOuDCcL7ISnBf
+
 
 # 一、起步背景与缘由
 

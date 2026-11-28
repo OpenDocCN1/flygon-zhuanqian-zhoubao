@@ -1,6 +1,6 @@
 # 留学盘七天两单3.5万：获客成本如何打到零
 
-> 来源：[https://my.feishu.cn/docx/RKQTdxAdpoQAyZxsDG3c6AVannh](https://my.feishu.cn/docx/RKQTdxAdpoQAyZxsDG3c6AVannh)
+
 
 # 一周两单3.5万：留学盘可复制工作流拆解
 

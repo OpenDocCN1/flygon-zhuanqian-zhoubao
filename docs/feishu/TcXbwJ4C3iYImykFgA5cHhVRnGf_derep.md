@@ -1,6 +1,6 @@
 # 零订阅、本地跑：我用AI把会议纪要变成自动流水线
 
-> 来源：https://dcnhdgcfgvbe.feishu.cn/docx/OyYcd3gpsoJa90x9r1uc1JF6nrb
+
 
 # 前言 会议地狱逼出的自动化之路
 

@@ -1,6 +1,6 @@
 # 赚钱拉新夺冠复盘：130万GMV实战全拆解
 
-> 来源：[https://p8tchgpz2u.feishu.cn/docx/XC70dyXFUocLC7xkefbcymIwnoc](https://p8tchgpz2u.feishu.cn/docx/XC70dyXFUocLC7xkefbcymIwnoc)
+
 
 新增圈友超2500位，成交额突破130万，遥遥领先第一——这份战报出自谱白灰战队。最让我感到欣慰的是，能与一群志同道合的战友并肩作战。
 

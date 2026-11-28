@@ -1,6 +1,6 @@
 # AIP👸号5个月破万粉：面向流量写作的得与失总结
 
-> 来源：[https://wao1ppzkaru.feishu.cn/docx/ShhvdYT3joJIYRxri1zcV6BlnGm](https://wao1ppzkaru.feishu.cn/docx/ShhvdYT3joJIYRxri1zcV6BlnGm)
+
 
 # 一、起步阶段回顾
 

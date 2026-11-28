@@ -1,6 +1,6 @@
 # 零基础上班族靠AI接PPT单，副业首月入账7000（真实经历复盘）
 
-> 来源：[https://yini5q0q0yl.feishu.cn/docx/Gx5JdQLRvoBOPFxjC5bcblrVnPe](https://yini5q0q0yl.feishu.cn/docx/Gx5JdQLRvoBOPFxjC5bcblrVnPe)
+
 
 # 一、起步：从催收到AI PPT接单
 

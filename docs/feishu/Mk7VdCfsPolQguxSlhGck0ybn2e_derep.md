@@ -1,6 +1,6 @@
 # 赚钱AI带货747万GMV复盘：一名宝妈教练如何带队突围？
 
-> 来源：https://fcnvoiaskk06.feishu.cn/docx/Mk7VdCfsPolQguxSlhGck0ybn2e
+
 
 # 一、教练自我介绍
 

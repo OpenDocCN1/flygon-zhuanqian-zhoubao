@@ -1,6 +1,6 @@
 # 用AI做内容，单月变现十万的底层逻辑
 
-> 来源：[https://aiawaken.feishu.cn/docx/SImPdOHyToMgoWx43PWcji3pnld](https://aiawaken.feishu.cn/docx/SImPdOHyToMgoWx43PWcji3pnld)
+
 
 ## 你靠AI内容真赚过钱吗？
 

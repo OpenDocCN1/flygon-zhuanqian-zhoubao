@@ -1,6 +1,6 @@
 # 从 AI 门外汉到变现能手：我的赚钱 10 个月复盘
 
-> 来源：https://x0hmkwfwpg.feishu.cn/docx/FWnpdn3ghoftqWxj1OHcXFfenvc
+
 
 十个月前，我还对 AI 一窍不通；十个月后，我已经能独立设计智能体、做出 AIP 小爆款、完成私域变现，拉新成绩也不俗，最近刚加入赚钱行动家。
 

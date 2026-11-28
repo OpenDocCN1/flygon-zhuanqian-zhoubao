@@ -1,6 +1,6 @@
 # 没背景想翻身？先破圈，再学AI
 
-> 来源：[https://my.feishu.cn/docx/Z2QDdmBhxoIdj6xLG79cYkHXn1f](https://my.feishu.cn/docx/Z2QDdmBhxoIdj6xLG79cYkHXn1f)
+
 
 # 光懂不等于会做，实战才是关键
 

@@ -1,6 +1,6 @@
 # AI赛博机车训练营实操手册
 
-> 来源：https://ry5hwpuf7b.feishu.cn/docx/DaS4dGu5novJxNxmQvdcwli6nrh
+
 
 想从零起步做AI赛博机车账号？这份手册把学习资源和实操问题全部梳理清楚，助你快速避坑、高效出图、顺利变现。
 

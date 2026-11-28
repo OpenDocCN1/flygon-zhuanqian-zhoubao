@@ -1,6 +1,6 @@
 # 直播斩获双AI之心，单场11万场观，我的实战复盘
 
-> 来源：[https://dcnwztmlbz0d.feishu.cn/docx/UwnZdZg7foLq5pxlbrWc8VFSnVg](https://dcnwztmlbz0d.feishu.cn/docx/UwnZdZg7foLq5pxlbrWc8VFSnVg)
+
 
 **【**温馨提示：有星球用户反映，在APP内直接点击链接，内容似乎显示不全？】在星球点击链接后，点击右上角，使用内置浏览器打开即可。
 

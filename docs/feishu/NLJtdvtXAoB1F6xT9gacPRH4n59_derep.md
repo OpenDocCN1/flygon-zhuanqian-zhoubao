@@ -1,6 +1,6 @@
 # Lovart 设计智能体深度实测：八大场景全拆解（附 Prompt）
 
-> 来源：[https://drwnsc5veu.feishu.cn/docx/NLJtdvtXAoB1F6xT9gacPRH4n59](https://drwnsc5veu.feishu.cn/docx/NLJtdvtXAoB1F6xT9gacPRH4n59)
+
 
 各位朋友，我是XXX。
 

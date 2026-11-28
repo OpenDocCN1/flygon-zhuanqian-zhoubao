@@ -1,6 +1,6 @@
 # 四个月，从零到教练：我的📕复盘
 
-> 来源：[https://do28tt9v88.feishu.cn/docx/GF69dwQE0oDigRxsrctcCiO2nEX](https://do28tt9v88.feishu.cn/docx/GF69dwQE0oDigRxsrctcCiO2nEX)
+
 
 # 一、写在前面
 

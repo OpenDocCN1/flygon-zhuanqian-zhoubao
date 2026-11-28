@@ -1,6 +1,6 @@
 # 五、进阶篇｜n8n 热点资讯自动采集全流程实战
 
-> 来源：https://arhw4sutfj.feishu.cn/docx/KWrHdTMuGo4JW7xY6dRcgK1UnZg
+
 
 本期核心技术：网络爬取、Firecrawl、RSS 订阅、飞书多维表等。
 

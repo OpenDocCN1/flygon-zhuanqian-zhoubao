@@ -1,6 +1,6 @@
 # 白名单比赛：青少年AI教育的赚钱关键
 
-> 来源：[https://vcn6xxxe60r1.feishu.cn/docx/AFZCdJGDpoI5vDxYAoMc61h3nMg](https://vcn6xxxe60r1.feishu.cn/docx/AFZCdJGDpoI5vDxYAoMc61h3nMg)
+
 
 投身青少年人工智能启蒙这件事，我已经坚持了一年多时间。朋友圈里经常有人私信问我：是不是只为了蹭这个热度？
 

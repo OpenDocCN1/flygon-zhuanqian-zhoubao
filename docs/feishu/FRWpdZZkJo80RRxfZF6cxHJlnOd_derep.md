@@ -1,6 +1,6 @@
 # 一篇文章变现20万：Obsidian + 开源CC 打造的 LLM Wiki 内容系统 3.0
 
-> 来源：[https://hcnhqzggrpmv.feishu.cn/docx/FRWpdZZkJo80RRxfZF6cxHJlnOd](https://hcnhqzggrpmv.feishu.cn/docx/FRWpdZZkJo80RRxfZF6cxHJlnOd)
+
 
 几周前，我在副账号「第二曲线增长」发布一篇拆解帖，阅读量仅约两万，算不上爆款，却直接产生了二十万的成交额。
 

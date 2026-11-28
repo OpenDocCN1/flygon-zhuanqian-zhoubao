@@ -1,6 +1,6 @@
 # 零编程基础也能用：Claude Code + 飞书 CLI 老师实操手册
 
-> 来源：[https://mqhunwolc43.feishu.cn/docx/EGhHdtKGuoQKhyxC0wmc4igYnHe](https://mqhunwolc43.feishu.cn/docx/EGhHdtKGuoQKhyxC0wmc4igYnHe)
+
 
 最近半年多，智能体类工具几乎完全取代了网页版 AI，成为主流选择。但从未接触过编程概念的教师，要想上手这类工具，通常会被两重门槛挡住。
 

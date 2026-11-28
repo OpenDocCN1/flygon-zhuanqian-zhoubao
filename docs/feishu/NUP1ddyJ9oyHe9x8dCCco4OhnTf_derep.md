@@ -1,6 +1,6 @@
 # 视频号AIP 30天冷启动：涨粉1.6万，变现破五位数的全过程复盘
 
-> 来源：[https://vd343dmtxd.feishu.cn/docx/NUP1ddyJ9oyHe9x8dCCco4OhnTf](https://vd343dmtxd.feishu.cn/docx/NUP1ddyJ9oyHe9x8dCCco4OhnTf)
+
 
 # 一、阶段性成绩与核心认知
 

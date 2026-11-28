@@ -1,6 +1,6 @@
 # 为什么现在是写AI短篇小说的黄金窗口期（短篇版）
 
-> 来源：https://c9udwbvfqq.feishu.cn/docx/YkdsduJTQoonpfxkzn1cLpUnnOe
+
 
 # 00-开篇白话
 

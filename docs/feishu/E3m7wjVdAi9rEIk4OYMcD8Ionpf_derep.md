@@ -1,6 +1,6 @@
 # 一年七赛道全凉，开营首日我签下"军令状"
 
-> 来源：https://my.feishu.cn/docx/LjYSdBdXyoqqjExGIQPcoP4Knmg
+
 
 > 问题不在于环境，而在于我自己给自己设下了障碍。
 

@@ -1,6 +1,6 @@
 # AI创业第一年：普通人如何打造超级个体
 
-> 来源：[https://lvwyt33d1vu.feishu.cn/docx/HwHhdUpU1o8yNUxsLNEcYrOdncb](https://lvwyt33d1vu.feishu.cn/docx/HwHhdUpU1o8yNUxsLNEcYrOdncb)
+
 
 各位好，我叫XXX，做AI自媒体创业，全网粉丝突破35万，曾获得“AI之心”荣誉，目前正在跟随皮特老师参加第六期写作营，在此特别感谢他的指导。
 

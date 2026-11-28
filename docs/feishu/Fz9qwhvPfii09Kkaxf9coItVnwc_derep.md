@@ -1,6 +1,6 @@
 # 选题焦虑终结者：Coze 与 n8n 自动化流程实操（附完整源码）
 
-> 来源：[https://ocnh25sxi8ai.feishu.cn/docx/HivZdh7IqoW7G3xlCmncPIhunSf](https://ocnh25sxi8ai.feishu.cn/docx/HivZdh7IqoW7G3xlCmncPIhunSf)
+
 
 嗨，我是XXX，专注分享工作流实操干货！
 

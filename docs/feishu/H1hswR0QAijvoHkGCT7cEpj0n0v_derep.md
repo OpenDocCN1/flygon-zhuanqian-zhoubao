@@ -1,6 +1,6 @@
 # 别交199元智商税！Codex免费换肤全攻略，手把手教你DIY专属背景
 
-> 来源：[https://my.feishu.cn/docx/Zw3qdcbSUosIgrxlHBWcr27ennc](https://my.feishu.cn/docx/Zw3qdcbSUosIgrxlHBWcr27ennc)
+
 
 ## 一、给Codex换个“新皮肤”
 

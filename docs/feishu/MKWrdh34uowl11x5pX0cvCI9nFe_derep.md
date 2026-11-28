@@ -1,6 +1,6 @@
 # 零基础也能学会的AI绘图实操法
 
-> 来源：[https://my.feishu.cn/docx/MKWrdh34uowl11x5pX0cvCI9nFe](https://my.feishu.cn/docx/MKWrdh34uowl11x5pX0cvCI9nFe)
+
 
 接触AI绘画的新手，往往首先想到的就是寻找“提示词公式”。但真正动手几次之后，你会发现那些模板只是表象。
 

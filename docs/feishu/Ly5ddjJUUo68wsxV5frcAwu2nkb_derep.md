@@ -1,6 +1,6 @@
 # AI赚钱线下聚会组织全攻略
 
-> 来源：https://gzzcsagi.feishu.cn/docx/Ly5ddjJUUo68wsxV5frcAwu2nkb
+
 
 [新人组局流程SOP](https://d16rg8unadx.feishu.cn/wiki/Ei1swSZMMi8mDRk3CJbcgsScnkb?from=from_copylink)
 

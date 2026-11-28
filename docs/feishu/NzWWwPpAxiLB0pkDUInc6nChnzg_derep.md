@@ -1,6 +1,6 @@
 # 单人虚拟电商全链路作战：Obsidian+Claude Code 闭环实操指南
 
-> 来源：[https://e0tolnpfkgm.feishu.cn/docx/Sz7wdEBcboHEIoxRfRJc7XuwnYc](https://e0tolnpfkgm.feishu.cn/docx/Sz7wdEBcboHEIoxRfRJc7XuwnYc)
+
 
 到了2026年，“个体创业主”已经成为热门话题，身边不少朋友（连同我本人）都在实践这条路径。浏览完市面上的多个案例后，我不禁感叹：做赚钱的朋友们真幸运。单人团队要想打通商业闭环，关键不在于掌握几款AI软件，也不在于注册企业，而在于找到一门能够变现的生意。赚钱社群十分珍贵，始终在帮大家发掘AI商业机会，龙哥也在持续探索一人公司的未来走向，例如“系统化+产品化”。
 

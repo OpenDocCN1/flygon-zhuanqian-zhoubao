@@ -1,6 +1,6 @@
 # 给 OpenClaw 装道防火墙，省钱安全两手抓
 
-> 来源：https://rvfdqgohv5q.feishu.cn/docx/JYEdduKKioo0VDxNdAHc3rcjnQd
+
 
 ![](img/ab5d0523d8a9c14e7d1c5670d1bf6c84.png)
 

@@ -1,6 +1,6 @@
 # 零露脸AIP视频：1小时快速出片全流程实操手册
 
-> 来源：[https://r1t27dy36n4.feishu.cn/docx/URv3dcphioook9x1zgickqVmnSb](https://r1t27dy36n4.feishu.cn/docx/URv3dcphioook9x1zgickqVmnSb)
+
 
 各位好，我是XXX。简单聊聊我的经历：
 

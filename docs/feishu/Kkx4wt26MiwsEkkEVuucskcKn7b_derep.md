@@ -1,6 +1,6 @@
 # 宝妈负债逆袭：靠AI代写商业方案，月入七千零起步（新手必看）
 
-> 来源：[https://my.feishu.cn/docx/UCqidT6fNoiujBxnTm2cwXZ5nye](https://my.feishu.cn/docx/UCqidT6fNoiujBxnTm2cwXZ5nye)
+
 
 # 开场白：我是谁
 

@@ -1,6 +1,6 @@
 # 0512 AI动画广告片实战拆解
 
-> 来源：https://arhw4sutfj.feishu.cn/docx/E9KCdFzyFoZQS3x9ZkRcSCEPnHb
+
 
 # 参考图片
 

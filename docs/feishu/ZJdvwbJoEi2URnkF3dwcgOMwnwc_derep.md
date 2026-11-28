@@ -1,6 +1,6 @@
 # 用 AI 把老板个人 IP 做成“流水线产品”
 
-> 来源：[https://yb449hin5g.feishu.cn/docx/PdhSd1UYLoDU2ExLN3ZcfLGZnMd](https://yb449hin5g.feishu.cn/docx/PdhSd1UYLoDU2ExLN3ZcfLGZnMd)
+
 
 各位赚钱社群的朋友们，大家好。我是攀登者，赚钱行动家、杭州优秀组局官。
 

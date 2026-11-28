@@ -1,6 +1,6 @@
 # 📕虚拟产品两天日入2000+：从0到1的实操拆解
 
-> 来源：[https://my.feishu.cn/docx/GC9MdaYLForsVnxvPbEcARYRnif](https://my.feishu.cn/docx/GC9MdaYLForsVnxvPbEcARYRnif)
+
 
 各位好，我是XXX，赚钱星火师。最近我在📕上操作两个虚拟产品，其中一个单周日销破百，另一个新品上架仅两天就达到日入2000+。本文将完整拆解从零到日入两千的底层方法论。
 

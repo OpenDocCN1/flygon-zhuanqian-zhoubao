@@ -1,6 +1,6 @@
 # Hermes Desktop 新手避坑：餐饮老板一天从“能开”到“能干”
 
-> 来源：https://q61jsosjgx.feishu.cn/docx/QlRBd34R8o9pvMxmi3YcrBtPnGd
+
 
 本文不是安装指南。
 

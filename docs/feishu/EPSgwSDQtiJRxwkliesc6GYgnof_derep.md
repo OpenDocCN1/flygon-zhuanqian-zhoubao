@@ -1,6 +1,6 @@
 # GPTs全攻略：从零开始的搭建、变现与防护
 
-> 来源：https://zzi7a49xoa.feishu.cn/docx/KhcVdfPb1ogJ8fxxieKcWh2CnOS
+
 
 ## 一、前言
 

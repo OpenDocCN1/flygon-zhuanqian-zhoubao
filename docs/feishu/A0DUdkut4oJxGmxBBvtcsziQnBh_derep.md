@@ -1,6 +1,6 @@
 # 视频号口播实拍带货：单条视频变现14万+，全流程实操拆解
 
-> 来源：https://rxc7lnelf7.feishu.cn/docx/A0DUdkut4oJxGmxBBvtcsziQnBh
+
 
 大家好，我是XXX。在多多视频深耕二十年，现为头部商家，年交易额过千万。从2023年9月开始进军视频号，目前月销稳定在千万级别。
 

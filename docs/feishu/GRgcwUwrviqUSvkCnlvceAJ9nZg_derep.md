@@ -1,6 +1,6 @@
 # 蛇年AI红包封面制作与引流变现SOP
 
-> 来源：[https://do28tt9v88.feishu.cn/docx/Hh7NdvLWRoCEUhxMWMVcxuEAnjf](https://do28tt9v88.feishu.cn/docx/Hh7NdvLWRoCEUhxMWMVcxuEAnjf)
+
 
 # 开篇说明
 

@@ -1,6 +1,6 @@
 # 月产20本网文，AI工作室的实操全拆解
 
-> 来源：[https://a1fqpevkli9.feishu.cn/docx/OEG9dL4NJoFEkcxIQqQctEEKnwj](https://a1fqpevkli9.feishu.cn/docx/OEG9dL4NJoFEkcxIQqQctEEKnwj)
+
 
 ## 一、为何切入网文赛道
 

@@ -1,6 +1,6 @@
 # 首次牵头50人线下局：线上再多，不如当面碰一次
 
-> 来源：[https://vcnkc8uq9kjy.feishu.cn/docx/LIkPdEBs1o0djexxjstcPWesnTg](https://vcnkc8uq9kjy.feishu.cn/docx/LIkPdEBs1o0djexxjstcPWesnTg)
+
 
 # 一、唠叨两句
 

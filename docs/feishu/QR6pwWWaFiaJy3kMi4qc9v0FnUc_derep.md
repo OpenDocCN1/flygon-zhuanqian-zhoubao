@@ -1,6 +1,6 @@
 # 幼升小前，我用 Claude Code 给娃做了识字小工具
 
-> 来源：[https://qtemsobxya.feishu.cn/docx/INeedUKsLoN9MpxQL9CcZzewnOc](https://qtemsobxya.feishu.cn/docx/INeedUKsLoN9MpxQL9CcZzewnOc)
+
 
 **01**
 

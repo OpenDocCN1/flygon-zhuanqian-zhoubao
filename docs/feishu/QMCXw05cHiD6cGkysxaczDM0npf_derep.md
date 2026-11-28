@@ -1,6 +1,6 @@
 # 11-04直播复盘｜Workbuddy超级个体9.9元引流课实战：7单成交69元，场观破1300
 
-> 来源：https://ccnx8k9v2rxx.feishu.cn/docx/LPeQdCG4goW2gTx2rfFcW8r0nFc
+
 
 > **直播场次**：2026-11-04 12:49 · 视频号 · 主题「超级个体玩转Workbuddy」
 
@@ -160,7 +160,7 @@
 
 [本场直播逐字稿-20261104.pdf](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Ws0XbIDaWowEUhx7f7WcwbBZnlc)
 
-> 来源：飞书妙记/录音转写《AI超级个体创业直播分享与复盘》国栋·2026-11-04
+
 
 > **录音时段**：12:47:18～14:34:53，约1小时47分钟。以下是真实口播结构，并非播前提词的照搬版。
 

@@ -1,6 +1,6 @@
 # AI时代知识管理体系搭建指南
 
-> 来源：https://vxc3hj17dym.feishu.cn/docx/Fc8Ed7i2goko6uxMvOMcitHEnbb
+
 
 ## 信息、知识、智慧：三者怎么区分？
 

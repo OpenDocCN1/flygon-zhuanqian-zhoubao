@@ -1,6 +1,6 @@
 # AI绘画落地变现实操指南
 
-> 来源：https://arhw4sutfj.feishu.cn/docx/QgEodoffDoLD9XxsvPrcpGW7n2m
+
 
 ## 整体玩法
 

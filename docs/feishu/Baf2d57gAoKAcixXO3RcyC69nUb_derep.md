@@ -1,6 +1,6 @@
 # 心动π产品复盘：AI数字分身替你社交
 
-> 来源：https://m1dqb7rxys9.feishu.cn/docx/Baf2d57gAoKAcixXO3RcyC69nUb
+
 
 一年多前，我跟龙哥聊过想做单身交友产品的事，他给了我很大鼓励与支持。如今，「心动π」终于正式发布。这是一款由AI Agent驱动的社交产品。目前🛰️小程序「心动pi」、安卓各大应用市场的「心动π」、官网「https://ai.xindongpi.com」均已上线，iOS版本正在审核中，敬请期待。
 

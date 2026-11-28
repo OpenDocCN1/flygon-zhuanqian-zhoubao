@@ -1,6 +1,6 @@
 # 飞书智能体实战：Codex + CLI 让 AI 长出「手脚」
 
-> 来源：https://my.feishu.cn/docx/RNG5dBhtHoofqZx5y90cCqmynfb
+
 
 # 🚀 引言
 

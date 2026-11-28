@@ -1,6 +1,6 @@
 # AI时代已至，你准备好进化为超级个体了吗？
 
-> 来源：https://xssuasx4ml.feishu.cn/docx/TrWUdqo6VoS8vAxJjZScSpHFn6e
+
 
 # 开场白
 

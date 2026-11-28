@@ -1,6 +1,6 @@
 # 零代码小白用AI做成绩查询小程序，30天用户破3700，全过程复盘
 
-> 来源：[https://gcna0qutenar.feishu.cn/docx/DiIFdnShao1lbexFr6fcwa1lnld](https://gcna0qutenar.feishu.cn/docx/DiIFdnShao1lbexFr6fcwa1lnld)
+
 
 ![](img/610698f1a1cc978ec36ff62e825d88ec.png)
 

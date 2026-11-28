@@ -1,6 +1,6 @@
 # 外国美女讲中文，AI数字人如何快速涨粉？
 
-> 来源：https://esouqpttmy.feishu.cn/docx/XE5vdUNyuoHLz7xrRXkcJR5wnCg
+
 
 各位朋友，我是XXX，持有“17颗AI之心”身份。“万人大航海”计划现已起航，我担任本期数字人赛道的教练，一直在关注数字人领域的新玩法。最近刚好发现了一个新案例。
 

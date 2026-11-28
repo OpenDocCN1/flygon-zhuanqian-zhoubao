@@ -1,6 +1,6 @@
 # 构图叙事学：让镜头会说话
 
-> 来源：[https://xdazxvvax2.feishu.cn/docx/CjkCdIgmNoNyZKxumuYcmELSnkc](https://xdazxvvax2.feishu.cn/docx/CjkCdIgmNoNyZKxumuYcmELSnkc)
+
 
 ## 一、案例
 

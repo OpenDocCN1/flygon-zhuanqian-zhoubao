@@ -1,6 +1,6 @@
 # Gemini智能体实操局：AI生产力的“核弹”时刻
 
-> 来源：[https://ai.feishu.cn/docx/PtQedBpcmoEOHYxbvSic3cLhnSg](https://ai.feishu.cn/docx/PtQedBpcmoEOHYxbvSic3cLhnSg)
+
 
 2026年元旦过后的第二天，武汉的天气冷得让人发抖。出门时我下意识地把衣领拉高了一点，但等我踏进武汉广场公寓B座那间小会议室，一股热气就直扑面门。这股热气并非来自空调，而是来自现场二十六位朋友的热情。我们这次“Gemini智能体实操”线下局，就这么开始了。
 

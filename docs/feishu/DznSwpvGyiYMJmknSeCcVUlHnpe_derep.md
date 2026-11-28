@@ -1,6 +1,6 @@
 # AI 👸号商单实操全指南：起名、标题、封面、内容、闭环
 
-> 来源：[https://my.feishu.cn/docx/YwpJdbGfIolLO7xuir1cjLBunSd](https://my.feishu.cn/docx/YwpJdbGfIolLO7xuir1cjLBunSd)
+
 
 近半个月，我在👸号上密集发布了23篇文章，总阅读量超过25万，新增粉丝3000多，单篇阅读最高达到3万+，商单变现2万元，资金投入1万元，其余成本仅为个人时间投入。
 

@@ -1,6 +1,6 @@
 # 0819 AI俱乐部全国见面会：八小时实战全复盘
 
-> 来源：[https://axwj7ckhk8l.feishu.cn/docx/UZ62dd9BwoZxoix0iYLchifinYc](https://axwj7ckhk8l.feishu.cn/docx/UZ62dd9BwoZxoix0iYLchifinYc)
+
 
 # 开场白
 

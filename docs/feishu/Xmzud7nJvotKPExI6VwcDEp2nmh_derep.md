@@ -1,6 +1,6 @@
 # Midjourney全攻略：从注册到进阶的AI绘画完整手册
 
-> 来源：[https://gql7hsphkme.feishu.cn/docx/Xmzud7nJvotKPExI6VwcDEp2nmh](https://gql7hsphkme.feishu.cn/docx/Xmzud7nJvotKPExI6VwcDEp2nmh)
+
 
 > 本篇为你奉上专属Midjourney知识手册，涵盖从入门、进阶到变现的完整流程！认真研读并动手实践，相信会有不少收获！
 

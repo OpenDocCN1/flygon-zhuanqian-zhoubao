@@ -1,6 +1,6 @@
 # 零广告，2.5 万用户：我的浏览器插件实战复盘
 
-> 来源：[https://my.feishu.cn/docx/AVnEdzED7oz1IWxs2j2cKOzfnfg](https://my.feishu.cn/docx/AVnEdzED7oz1IWxs2j2cKOzfnfg)
+
 
 大家好，我是刘同学。日常主要研究 AI 应用、🛰️小程序以及浏览器插件。
 

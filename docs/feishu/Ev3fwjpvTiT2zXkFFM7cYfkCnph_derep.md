@@ -1,6 +1,6 @@
 # Sora 2 深度实战：原理、用法与案例拆解
 
-> 来源：[https://metafengai.feishu.cn/docx/Fm47dhmD5oclZExCXdCc8JQPnXf](https://metafengai.feishu.cn/docx/Fm47dhmD5oclZExCXdCc8JQPnXf)
+
 
 嗨，大家好，我是XXX。欢迎来到 AI 赚钱社群。
 

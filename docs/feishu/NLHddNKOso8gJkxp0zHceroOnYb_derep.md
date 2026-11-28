@@ -1,6 +1,6 @@
 # 零基础嵌入式工程师，12天靠AI上线首个小程序
 
-> 来源：[https://my.feishu.cn/docx/NLHddNKOso8gJkxp0zHceroOnYb](https://my.feishu.cn/docx/NLHddNKOso8gJkxp0zHceroOnYb)  
+
 > AI小程序行动营实战复盘 作者：XXX
 
 ---

@@ -1,6 +1,6 @@
 # 拼多多AI代写店铺：单店月入过万实操手册
 
-> 来源：[https://cxqeimz77vr.feishu.cn/docx/PfFfdW99to13R5xXbD1cAA4Zn3c](https://cxqeimz77vr.feishu.cn/docx/PfFfdW99to13R5xXbD1cAA4Zn3c)
+
 
 > 朋友们好，我是XXX。
 

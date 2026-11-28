@@ -1,6 +1,6 @@
 # Skills + Codex + Wiki：Obsidian 知识网络自动生长实录
 
-> 来源：[https://aaf55djl41.feishu.cn/docx/YCsHdFARxoFDWLxed1OcGAG8n6d](https://aaf55djl41.feishu.cn/docx/YCsHdFARxoFDWLxed1OcGAG8n6d)
+
 
 # 🤖 Skills + Codex + Wiki：Obsidian 知识网络自动生长实录
 

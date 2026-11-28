@@ -1,6 +1,6 @@
 # AI 赋能视频创作：单片产出从 40 分钟压缩至 10 分钟
 
-> 来源：[https://ccav9ey9jd.feishu.cn/docx/QcQVdH7jWollF3xD9H5cmrFgn4c](https://ccav9ey9jd.feishu.cn/docx/QcQVdH7jWollF3xD9H5cmrFgn4c)
+
 
 你好，我是XXX名“一舟”，后因重名更改为现名）。
 

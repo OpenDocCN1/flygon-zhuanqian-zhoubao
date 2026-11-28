@@ -1,6 +1,6 @@
 # 用 Codex 把业务 SOP 变成 AI 产品：不会代码的产品人两次实战复盘
 
-> 来源：https://lcn6ntmjl3km.feishu.cn/docx/IxZBdRBWEo1lQIxqg9qcbp6TnBc
+
 
 一位零代码背景的 ERP 产品负责人，如何将业务标准作业与最小可行产品思路，通过 AI 编程逐步落地为可用产品，共两个实战项目的完整复盘。
 

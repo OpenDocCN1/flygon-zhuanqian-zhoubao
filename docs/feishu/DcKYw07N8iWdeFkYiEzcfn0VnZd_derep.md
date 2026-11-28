@@ -1,6 +1,6 @@
 # 本地 Obsidian 知识库 + 智能内容产线：0-1 搭建全流程
 
-> 来源：[https://xiyangshiai.feishu.cn/docx/NWjRd89oIovz2jxwZ32cIsl0n0Y](https://xiyangshiai.feishu.cn/docx/NWjRd89oIovz2jxwZ32cIsl0n0Y)
+
 
 ![](img/f0d2969c976a0dba7219f4fb949abdcc.png)
 

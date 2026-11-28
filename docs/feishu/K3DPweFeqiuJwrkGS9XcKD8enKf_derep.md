@@ -1,6 +1,6 @@
 # 商标人用AI签下74万大单：高客单价逆袭实录
 
-> 来源：[https://bcn9v3z7nkgt.feishu.cn/docx/JavEdlN7goeQaQxYliYcoUeQnGg](https://bcn9v3z7nkgt.feishu.cn/docx/JavEdlN7goeQaQxYliYcoUeQnGg)
+
 
 进入赚钱社群前，我每天都在担心AI会抢走我们的生意。现在，借助AI工具，我直接对接高客单价业务，最低一单都是五位数起。
 

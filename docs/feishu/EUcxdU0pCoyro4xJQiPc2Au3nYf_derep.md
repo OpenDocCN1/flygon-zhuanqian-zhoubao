@@ -1,6 +1,6 @@
 # 视频号卖货四个月破百万，风口窗口期已开启！
 
-> 来源：[https://k4h4dcpi91.feishu.cn/docx/EUcxdU0pCoyro4xJQiPc2Au3nYf](https://k4h4dcpi91.feishu.cn/docx/EUcxdU0pCoyro4xJQiPc2Au3nYf)
+
 
 各位朋友，大家好，我是XXX。2022年开始接触自媒体，做过📕，也运营过视频号，如今主攻视频号赛道。
 

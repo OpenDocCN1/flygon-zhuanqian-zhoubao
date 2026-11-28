@@ -1,6 +1,6 @@
 # ima知识库实操全指南：打造个人专属AI知识空间
 
-> 来源：https://e0gtie917z1.feishu.cn/docx/LwJpd2fsAowvluxSQHucxsDOnCh
+
 
 各位朋友大家好，我是XXX，长期担任“赚钱”AI提示词与👸号AIP行动营的首席教练，主攻AI提示词与👸号AIP搭建，以帮新手快速上手而闻名。我习惯用大白话配合生动场景，把AI提示词、AIP构建等干货讲得透彻易懂。
 

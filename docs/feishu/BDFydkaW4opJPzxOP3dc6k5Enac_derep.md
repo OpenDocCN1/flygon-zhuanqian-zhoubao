@@ -1,6 +1,6 @@
 # AI 赛博机车项目复盘：一个月涨粉近3000，收益破千
 
-> 来源：[https://h92sm71uoa.feishu.cn/docx/BDFydkaW4opJPzxOP3dc6k5Enac](https://h92sm71uoa.feishu.cn/docx/BDFydkaW4opJPzxOP3dc6k5Enac)
+
 
 你好，我是老六（网名 panshaller），目前正在上第三期「AI 之心」写作营。围绕“AI 赛博机车”这个主题深耕约一个月，📕新增粉丝 2700 多，获赞接近一万，单篇笔记播放量突破 50 万；抖音也涨粉 400 多。把接图佣金和收徒加起来，总收益已超过 1200 元。
 

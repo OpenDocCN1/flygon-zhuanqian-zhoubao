@@ -1,6 +1,6 @@
 # 当AI培训创始人当志愿者：一场赚钱大会的深度复盘
 
-> 来源：[https://my.feishu.cn/docx/KgL1dDzlIoRm65xlSZzcL5XYn0f](https://my.feishu.cn/docx/KgL1dDzlIoRm65xlSZzcL5XYn0f)
+
 
 # 序章｜动笔这十五万字的起因
 

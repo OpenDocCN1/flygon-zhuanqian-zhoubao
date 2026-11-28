@@ -1,6 +1,6 @@
 # 48页、12小时、155元：极限赶稿后，我终于明白接单的底气何在
 
-> 来源：[https://nipcvqq602d.feishu.cn/docx/BY3cdWzVpojF8SxHv4tcXMSDn8d](https://nipcvqq602d.feishu.cn/docx/BY3cdWzVpojF8SxHv4tcXMSDn8d)
+
 
 ## —— 石油工人AIPPT实战复盘：30天，13次竞标，4单345元，以及一套逼出来的交付流程
 

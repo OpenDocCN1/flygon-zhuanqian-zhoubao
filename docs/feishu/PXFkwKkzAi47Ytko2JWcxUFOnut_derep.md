@@ -1,6 +1,6 @@
 # AI虚拟人带货复盘：素人40天斩获40万GMV
 
-> 来源：[https://oqybu5una4b.feishu.cn/docx/YhNLdgTMeoNgqaxwQqcc4rDMned](https://oqybu5una4b.feishu.cn/docx/YhNLdgTMeoNgqaxwQqcc4rDMned)
+
 
 # 感恩赚钱，感谢龙哥
 

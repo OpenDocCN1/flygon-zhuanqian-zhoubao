@@ -1,6 +1,6 @@
 # AI 编程实战：用 Cursor 搭建一个 RAG 知识库
 
-> 来源：[https://fdbs3cqzmm.feishu.cn/docx/BqE1dJwvkoNXcPxbcTLcp7DMnPb](https://fdbs3cqzmm.feishu.cn/docx/BqE1dJwvkoNXcPxbcTLcp7DMnPb)
+
 
 > 你好，我是XXX。
 

@@ -1,6 +1,6 @@
 # 借一部爆剧，我在视频号躺赚两个月
 
-> 来源：[https://icna29poazys.feishu.cn/docx/V4tjdRw72oxzZ3xlcmzcVenSnag](https://icna29poazys.feishu.cn/docx/V4tjdRw72oxzZ3xlcmzcVenSnag)
+
 
 大家好，我是XXX，白天是上班族，内心始终向往自由职业，也一直在探索如何跳出固定职场。2025年2月，我偶然进入“赚钱”社区，彻底打开了新世界的大门：课余时间居然还能有这么多赚钱渠道，人生居然能有这么多种样子。
 

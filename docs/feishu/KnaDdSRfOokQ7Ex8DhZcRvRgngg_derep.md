@@ -1,6 +1,6 @@
 # n8n零代码搭建🛰️群聊自动摘要工具
 
-> 来源：[https://uaqlg5hlhg3.feishu.cn/docx/KnaDdSRfOokQ7Ex8DhZcRvRgngg](https://uaqlg5hlhg3.feishu.cn/docx/KnaDdSRfOokQ7Ex8DhZcRvRgngg)
+
 
 # 先说说为什么要做这个工具
 

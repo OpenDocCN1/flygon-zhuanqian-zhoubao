@@ -1,6 +1,6 @@
 # 零基础AI自媒体变现复盘：8100+收益与6700+商单全流程拆解
 
-> 来源：[https://wcn2eeulf7ra.feishu.cn/docx/GBHFd5Wxto7ZW4x6VyrcVIgZnFg](https://wcn2eeulf7ra.feishu.cn/docx/GBHFd5Wxto7ZW4x6VyrcVIgZnFg)
+
 
 # 一、开篇寄语：拥抱AI时代，顺势而上
 

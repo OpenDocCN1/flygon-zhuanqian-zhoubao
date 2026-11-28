@@ -1,6 +1,6 @@
 # Midjourney 机械动物实战笔记：日拱一卒，功不唐捐
 
-> 来源：[https://vkg4ozcps1.feishu.cn/docx/R0UBd9j0volAynxWphTc00Wrnhe](https://vkg4ozcps1.feishu.cn/docx/R0UBd9j0volAynxWphTc00Wrnhe)
+
 
 我把在 Midjourney 上的摸索笔记和实战经验整理进了飞书文档，供大家参考查阅。完整内容可点击下方链接查看👇
 

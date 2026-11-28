@@ -1,6 +1,6 @@
 # 二本女生逆袭AI超级个体：00后的赚钱两年
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/Dl4zdB0MAoP7o9xzjwccytNBnEd](https://d16rg8unadx.feishu.cn/docx/Dl4zdB0MAoP7o9xzjwccytNBnEd)
+
 
 嗨，我是XXX，一个00后，赚钱行动家，现任龙哥的业务助理。正在赶3月24日赚钱AI超级个体嘉年华的上线节奏。
 

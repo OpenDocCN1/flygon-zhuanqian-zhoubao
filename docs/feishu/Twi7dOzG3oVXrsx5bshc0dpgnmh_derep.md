@@ -1,6 +1,6 @@
 # 2026👸号贴图：普通人低门槛流量实操指南
 
-> 来源：[https://kcnejdl74i8n.feishu.cn/docx/Twi7dOzG3oVXrsx5bshc0dpgnmh](https://kcnejdl74i8n.feishu.cn/docx/Twi7dOzG3oVXrsx5bshc0dpgnmh)
+
 
 进入2026年，👸号的流量版图正在重塑。一种轻量化的“贴图”形式正迅速走红，越来越多创作者将其视为新的流量蓝海。它已不再是传统的长篇图文，而是以图片为主体、文字为辅的卡片式呈现，很像📕那种图文卡片。
 

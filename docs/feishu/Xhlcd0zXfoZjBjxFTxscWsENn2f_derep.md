@@ -1,6 +1,6 @@
 # AI洞察007：MCP与A2A，智能体红利如何捕获？
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/Xhlcd0zXfoZjBjxFTxscWsENn2f](https://d16rg8unadx.feishu.cn/docx/Xhlcd0zXfoZjBjxFTxscWsENn2f)
+
 
 本期内容技术浓度较高，包含不少硬核科普，如果部分概念暂时看不懂也没关系，朋友们可以直接跳到最后，重点阅读关于创业方向和赚钱机会的预测。
 

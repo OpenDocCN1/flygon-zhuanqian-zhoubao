@@ -1,6 +1,6 @@
 # AI 数字人有“温度”了！微软新语音太逼真
 
-> 来源：https://esouqpttmy.feishu.cn/docx/EAQhda1dQozTTdx5uVjcPKImnnh
+
 
 ![](img/0a765d57e9b0fb4263c67d1ec69d206d.png)
 

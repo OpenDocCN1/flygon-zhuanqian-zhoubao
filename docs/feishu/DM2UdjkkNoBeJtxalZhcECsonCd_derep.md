@@ -1,6 +1,6 @@
 # AI Agent 四层心智拆解：提示词、上下文、装置、循环一次讲透
 
-> 来源：[https://aiawaken.feishu.cn/docx/DM2UdjkkNoBeJtxalZhcECsonCd](https://aiawaken.feishu.cn/docx/DM2UdjkkNoBeJtxalZhcECsonCd)
+
 
 > 四项工程，组成一套 Agent 心智架构。
 

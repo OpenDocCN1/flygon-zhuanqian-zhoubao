@@ -1,6 +1,6 @@
 # 一年两本AI书：普通人借AI出书的全流程复盘
 
-> 来源：[https://kcnejdl74i8n.feishu.cn/docx/ZdOIdg6HBov5LFxvIP0cPOGPnHv](https://kcnejdl74i8n.feishu.cn/docx/ZdOIdg6HBov5LFxvIP0cPOGPnHv)
+
 
 ## 一、起点与现状：从AI新手到出版作者
 

@@ -1,6 +1,6 @@
 # Cursor零基础入门：新手从安装到实战全指南
 
-> 来源：https://d16rg8unadx.feishu.cn/docx/GgGidFD3go1K7mxiHjDc2JQdnHk
+
 
 想做个自己的网站，听说Cursor很火，就决定亲自上手试试。此前完全没接触过这个工具，所以下面就用纯新手视角，把上手全过程记录下来。
 

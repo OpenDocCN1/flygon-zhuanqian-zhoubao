@@ -1,6 +1,6 @@
 # AI 做 PPT 换生产线？两单老订单实测了 Codex
 
-> 来源：[https://my.feishu.cn/docx/X449dQGbloFV7ZxqbOhc00CrnSc](https://my.feishu.cn/docx/X449dQGbloFV7ZxqbOhc00CrnSc)
+
 
 > 先打通最小闭环，再聊全自动化。
 

@@ -1,6 +1,6 @@
 # AI赚钱首战：俱乐部与达武创服深度复盘
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/Jx6BdzUmaoh9fvx4xdOcJxgWnGe](https://d16rg8unadx.feishu.cn/docx/Jx6BdzUmaoh9fvx4xdOcJxgWnGe)
+
 
 很荣幸能参与AI龙哥盟和达武创服联合的首场投融资项目会。短短数小时，我们从投资人视角剖析了当前创业生态、资本底层逻辑与认知升级，还聆听了多位AI创始人真挚的初心与突围历程。
 

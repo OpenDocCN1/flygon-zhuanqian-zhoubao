@@ -1,6 +1,6 @@
 # Codex 接上“无限画布”，AI 改图告别翻翻找找
 
-> 来源：[https://rvfdqgohv5q.feishu.cn/docx/QHCudVLmSoPWEZxpMS9cQg55ndg](https://rvfdqgohv5q.feishu.cn/docx/QHCudVLmSoPWEZxpMS9cQg55ndg)
+
 
 各位好，我是XXX，正在上手 Codex。用 AI 出图现在挺普遍，我也封装了个生图 Skill，在 Codex 里一句话就能生成一张封面图。
 

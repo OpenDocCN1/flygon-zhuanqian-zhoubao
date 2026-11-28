@@ -1,6 +1,6 @@
 # 军令状交卷：30天变现1140元，狼狈但过线了
 
-> 来源：[https://my.feishu.cn/docx/XTiTdSpYYoNbKqxsJcQcGM4TnAg](https://my.feishu.cn/docx/XTiTdSpYYoNbKqxsJcQcGM4TnAg)
+
 
 > 慢本身不是问题，真正的问题是原地踏步。
 

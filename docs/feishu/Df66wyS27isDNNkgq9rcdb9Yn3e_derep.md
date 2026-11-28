@@ -1,6 +1,6 @@
 # N8N🛰️节点开发实记：Claude Code全流程拆解（XXX）
 
-> 来源：[https://arhw4sutfj.feishu.cn/docx/TNCTddZ1toAFkQxuRBfcL518n2g](https://arhw4sutfj.feishu.cn/docx/TNCTddZ1toAFkQxuRBfcL518n2g)
+
 
 你好，我是XXX。最近一直在研究AI视频、AI智能体和AI编程的结合，在使用Claude Code的过程中发现，N8N把消息或视频文件推送到🛰️并不方便，插件市场也没找到现成方案。于是我尝试用Claude Code独立开发，经过几天的摸索，终于做出了这个节点，名为n8n-nodes-weixin-wechat。欢迎大家试用并反馈问题。
 

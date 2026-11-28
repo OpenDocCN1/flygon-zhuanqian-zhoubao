@@ -1,6 +1,6 @@
 # 05后在校生，零经验零资金，AI“视频+图文”低成本卖货，0到1赚过千！
 
-> 来源：[https://qcn5n5i7nl9r.feishu.cn/docx/UYWodmbRgogTY0xuf6Sc41fGn4e](https://qcn5n5i7nl9r.feishu.cn/docx/UYWodmbRgogTY0xuf6Sc41fGn4e)
+
 
 # 一、自我介绍与起点
 

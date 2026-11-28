@@ -1,6 +1,6 @@
 # 45 岁单亲爸爸：30 天零代码上线 3 个小程序，📕单篇 1.5 万，AI 实战复盘
 
-> 来源：[https://my.feishu.cn/docx/MCiydCHyboGolmxVQ2Zcfoisn3W](https://my.feishu.cn/docx/MCiydCHyboGolmxVQ2Zcfoisn3W)
+
 
 ## 开篇：我的 30 天成果清单
 

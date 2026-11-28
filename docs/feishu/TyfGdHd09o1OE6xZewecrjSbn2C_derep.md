@@ -1,6 +1,6 @@
 # AI 漫剧实操指南：从0到1的完整制作路径
 
-> 来源：[https://ai.feishu.cn/docx/TyfGdHd09o1OE6xZewecrjSbn2C](https://ai.feishu.cn/docx/TyfGdHd09o1OE6xZewecrjSbn2C)
+
 
 近期AI漫剧十分火爆，但能直接拿来学习、复制的完整制作教程，其实并不多见。许多创作者想入局，却常卡在同一个点上：不知道AI漫剧具体该如何操作，缺少一条从零开始就能跑通的落地路径。
 

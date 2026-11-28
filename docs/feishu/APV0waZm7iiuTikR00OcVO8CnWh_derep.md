@@ -1,6 +1,6 @@
 # 国内稳定使用海外顶尖大模型的全指南：方案、原理与实操（含最新模型）
 
-> 来源：https://axsppz4oyvj.feishu.cn/docx/If9KdL5NGooOGax27nZc6xh0n34
+
 
 # 一、为何本指南值得你投入时间
 

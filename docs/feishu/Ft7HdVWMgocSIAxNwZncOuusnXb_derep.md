@@ -1,6 +1,6 @@
 # 职场表达难？Prompt 助你理清沟通逻辑
 
-> 来源：[https://e0tolnpfkgm.feishu.cn/docx/Ft7HdVWMgocSIAxNwZncOuusnXb](https://e0tolnpfkgm.feishu.cn/docx/Ft7HdVWMgocSIAxNwZncOuusnXb)
+
 
 在日常职场对话中，你是否经常遇到这种局面：
 

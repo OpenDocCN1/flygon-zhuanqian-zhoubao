@@ -1,6 +1,6 @@
 # 行动家入伙半年，AI代写业绩从1到10飙升
 
-> 来源：[https://xcnpidz82m12.feishu.cn/docx/IwGudo8bfo4Twzxq6ppcpZtinFe](https://xcnpidz82m12.feishu.cn/docx/IwGudo8bfo4Twzxq6ppcpZtinFe)
+
 
 > 大家好，我是盖子，主打AI写作落地交付的实操玩家。
 

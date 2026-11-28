@@ -1,6 +1,6 @@
 # AI人物故事线跑通一周，我为何暂停批量出片？
 
-> 来源：[https://wcnmcjni3uxt.feishu.cn/docx/OxwZdlQ6LoWcVExomRCcv1uJnHf](https://wcnmcjni3uxt.feishu.cn/docx/OxwZdlQ6LoWcVExomRCcv1uJnHf)
+
 
 问题不在系统能否运行。事实上，字幕拆分、接口配音、时间轴生成、动态剪辑、1080P合成全都实现了自动化。让我按下暂停键的，是一个更棘手的议题：AI能快速量产视频，却能否稳定量产优质内容？
 

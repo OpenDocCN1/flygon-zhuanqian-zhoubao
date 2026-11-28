@@ -1,6 +1,6 @@
 # 零代码前端小白，三周搞定多智能体系统：DeepSeek 规划 + OpenClaw 实战全记录
 
-> 来源：https://my.feishu.cn/docx/NFNidSdVHoC7TWxeirKcjDHvnXg
+
 
 > **战果速览：**没前端开发底子，靠【DeepSeek 拆解任务 + 8 个 AI 智能体协作】，独立开发出人员信息检索系统，把原先每次 15 分钟的跨部门信息对齐压缩到 3 分钟自助查询。整套方法已拆解，照着做就能复现。
 

@@ -1,6 +1,6 @@
 # 笔记两千多，写作仍抓瞎？Obsidian+AI 两个月盘活知识库
 
-> 来源：[https://my.feishu.cn/docx/ObRmdir2ooeRIFxkc2Qc8mYHnlh](https://my.feishu.cn/docx/ObRmdir2ooeRIFxkc2Qc8mYHnlh)
+
 
 ## 一、我是谁，如何与“赚钱”结缘
 

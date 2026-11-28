@@ -1,6 +1,6 @@
 # AI赚钱社群优质帖速览（持续更新）
 
-> 来源：飞书文档 [查看原始文档](https://d16rg8unadx.feishu.cn/docx/FVzcd4TcaodEsuxj0LmcBiAmnub)
+
 
 这里汇总了AI龙哥盟社区内近期的精彩讨论与干货分享，内容涉及AI商业变现、个人影响力构建、提示词实操等多个领域，供大家按需检索学习。
 

@@ -1,6 +1,6 @@
 # AI 视频「赚钱行动」教练复盘：新手友好上手笔记
 
-> 来源：https://mvb2zlo95or.feishu.cn/docx/UHp1dea9BoXgNtxHHylcX0S4nkh
+
 
 各位好，我是XXX，身兼 AI 视频「赚钱行动」教练与龙哥盟合伙人。
 

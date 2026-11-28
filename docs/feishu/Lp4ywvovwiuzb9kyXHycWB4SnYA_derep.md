@@ -1,6 +1,6 @@
 # OpenClaw 装完不会用？20 个 Skills 让 AI 助手真正“上手”
 
-> 来源：[https://my.feishu.cn/docx/RUuLdDdAco33W8xQJBXcfKtGnhq](https://my.feishu.cn/docx/RUuLdDdAco33W8xQJBXcfKtGnhq)
+
 
 ![](img/5b993718feacfec5b952506637af66e5.png)
 

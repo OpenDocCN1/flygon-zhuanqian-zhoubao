@@ -1,6 +1,6 @@
 # WorkBuddy全流程拆解：我怎么批量产出500条📕笔记
 
-> 来源：[https://my.feishu.cn/docx/Vcp4dyDY5oVcoaxqYUbcfHPSnIg](https://my.feishu.cn/docx/Vcp4dyDY5oVcoaxqYUbcfHPSnIg)
+
 
 之前我在朋友圈提过，靠WorkBuddy一天出了300条📕笔记。消息发出后，不少朋友私信问我：具体是怎么操作的？
 

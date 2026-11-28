@@ -1,6 +1,6 @@
 # 零基础30天冲刺千万播放！YouTube Shorts多号矩阵实操SOP
 
-> 来源：[https://my.feishu.cn/docx/VLvIdjLToozh6dxbzChc6X7HnXc](https://my.feishu.cn/docx/VLvIdjLToozh6dxbzChc6X7HnXc)
+
 
 高中学历、英语不通，行动营期间摸索出YouTube Shorts海外AI视频0到1的全路径，双频道冲到千万播放并拿下YPP权限！附数据证明
 

@@ -1,6 +1,6 @@
 # AI 一天搞出痛风伴侣 H5：前后端、部署、大模型全通吃
 
-> 来源：https://sqm685cmohb.feishu.cn/docx/J8UtdOR8BoAwF0xZCdTc7iKunQe
+
 
 ## 作者自我介绍
 

@@ -1,6 +1,6 @@
 # 📕流量暴涨指南：ChatGPT全流程实操（SEO+文案+封面）
 
-> 来源：https://c9udwbvfqq.feishu.cn/docx/I5CEd5Gjvo8jVTxyMQ5cZVlKnpD
+
 
 # 一. 📕与ChatGPT基础认知
 

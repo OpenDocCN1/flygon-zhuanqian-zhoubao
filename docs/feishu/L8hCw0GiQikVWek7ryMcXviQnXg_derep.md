@@ -1,6 +1,6 @@
 # 半年狂涨20万粉，我是如何在赚钱里突围的
 
-> 来源：[https://ai.feishu.cn/docx/JIGKdf8Khog4f1xU9nucWOwYnEe](https://ai.feishu.cn/docx/JIGKdf8Khog4f1xU9nucWOwYnEe)
+
 
 # 一、半年破20万粉：多平台同步爆发的增长复盘
 

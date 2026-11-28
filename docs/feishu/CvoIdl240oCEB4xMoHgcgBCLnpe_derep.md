@@ -1,6 +1,6 @@
 # 新手也能上手：Cursor AI聊天应用全实战指南
 
-> 来源：https://dxfsnjwiij9.feishu.cn/docx/CvoIdl240oCEB4xMoHgcgBCLnpe
+
 
 ## 作者寄语
 

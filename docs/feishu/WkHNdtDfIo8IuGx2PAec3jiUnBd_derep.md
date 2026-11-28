@@ -1,6 +1,6 @@
 # AI编程助我斩获7万商单：后端开发的跨界接单记
 
-> 来源：[https://sp6vq94iij.feishu.cn/docx/WkHNdtDfIo8IuGx2PAec3jiUnBd](https://sp6vq94iij.feishu.cn/docx/WkHNdtDfIo8IuGx2PAec3jiUnBd)
+
 
 我是XXX。早前我拆解过一笔智能体商单的交付过程，后来经老同学引荐，又接了一个安卓平板应用的需求。起初我并不觉得这单有必要拆解出来聊聊，表面上就是按需求做交付，因此搁置了许久，也迟迟没有下笔的想法。后来和小林老师交流，把挣钱这一层放一边，重新回溯当时的做法，挖掘出一些可以复用的底层思路，于是才有了这篇复盘。
 

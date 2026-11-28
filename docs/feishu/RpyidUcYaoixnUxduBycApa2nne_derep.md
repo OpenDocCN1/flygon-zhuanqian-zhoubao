@@ -1,6 +1,6 @@
 # 零基础做AI短剧：单条视频破25万，我的踩坑复盘
 
-> 来源：[https://fcnhbrvhamik.feishu.cn/docx/RpyidUcYaoixnUxduBycApa2nne](https://fcnhbrvhamik.feishu.cn/docx/RpyidUcYaoixnUxduBycApa2nne)
+
 
 作为长期在技术圈打滚的从业者，我对视频剪辑完全是门外汉。上次碰视频还要追溯到十几年前，那时候用“会声会影”给儿子录制成长纪录片——找素材、剪辑、配乐、加字幕，全靠手工，剪得怀疑人生，之后就再也不想碰视频。
 

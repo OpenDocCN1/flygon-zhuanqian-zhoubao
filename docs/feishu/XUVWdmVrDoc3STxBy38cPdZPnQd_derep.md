@@ -1,6 +1,6 @@
 # AI视频实战30天：奖项到手，四位数订单到账
 
-> 来源：https://zvjjl00ygq.feishu.cn/docx/XUVWdmVrDoc3STxBy38cPdZPnQd
+
 
 ## 一、前言
 

@@ -1,6 +1,6 @@
 # 视频号卖货实战记：单日销售额破3.8万，单条带货短片播放近300万
 
-> 来源：[https://ft6vgl737z.feishu.cn/docx/NRNQdNkpjoYlYpxsPzqcclKonPd](https://ft6vgl737z.feishu.cn/docx/NRNQdNkpjoYlYpxsPzqcclKonPd)
+
 
 # 关于我
 

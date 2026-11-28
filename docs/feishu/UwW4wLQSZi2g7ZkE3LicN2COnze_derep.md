@@ -1,6 +1,6 @@
 # AI短视频带货复盘：三个月苦战，三天收获1.6万GMV
 
-> 来源：https://yqff48t06sy.feishu.cn/docx/DEOrdreLJoBULnxp9ricnvjGnv0
+
 
 # 一：缘起
 

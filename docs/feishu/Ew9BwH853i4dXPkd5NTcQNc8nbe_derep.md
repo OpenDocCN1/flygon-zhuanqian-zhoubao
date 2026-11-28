@@ -1,6 +1,6 @@
 # 9天涨粉4万，视频号AIP保姆级复盘
 
-> 来源：[https://yirv9lfu4sq.feishu.cn/docx/IYhwdzJ6hoSiCJxIApLcOCwBn2f](https://yirv9lfu4sq.feishu.cn/docx/IYhwdzJ6hoSiCJxIApLcOCwBn2f)
+
 
 大家好，初次在赚钱平台分享，先简单做个自我介绍。
 

@@ -1,6 +1,6 @@
 # 甩店名，15 分钟出一篇点评笔记：文案配图全 AI 包办，实测发布流水线
 
-> 来源：[https://my.feishu.cn/docx/CGD1dZdsqo2bnAxEOqNcjCLMnrb](https://my.feishu.cn/docx/CGD1dZdsqo2bnAxEOqNcjCLMnrb)
+
 
 大家好，我是XXX，赚钱社群老朋友，星火讲师、优秀教练和领队。
 

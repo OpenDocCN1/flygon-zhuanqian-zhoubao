@@ -1,6 +1,6 @@
 # 📕AI美女矩阵揭秘：Flux工作流12小时实战拆解
 
-> 来源：https://jrnoijjrwm.feishu.cn/docx/CJUqdITrsoiS7Ax4ZlLcNOKTnhd
+
 
 9月12日晚，我很荣幸作为龙哥孵化的IP，在龙哥直播间连麦，拆解个人IP如何从零到一。那场几千人同屏的直播，感受与以往完全不同。翻看评论区，发现圈外朋友对AI存在明显认知盲区：
 

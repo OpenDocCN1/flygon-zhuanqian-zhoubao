@@ -1,6 +1,6 @@
 # 全职妈妈靠小说推文两个月收近两万，实操拆解来了
 
-> 来源：[https://my.feishu.cn/docx/O5DSdJ2Eao32gOxJpfTco7P1nVf](https://my.feishu.cn/docx/O5DSdJ2Eao32gOxJpfTco7P1nVf)
+
 
 # 一、真诚致谢与收益回顾
 

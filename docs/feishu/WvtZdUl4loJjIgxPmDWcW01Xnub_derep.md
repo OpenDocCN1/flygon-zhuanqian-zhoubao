@@ -1,6 +1,6 @@
 # AI代写月入六位数：00后大学生从零到团队的复盘
 
-> 来源：[https://qqkoylly0zm.feishu.cn/docx/WvtZdUl4loJjIgxPmDWcW01Xnub](https://qqkoylly0zm.feishu.cn/docx/WvtZdUl4loJjIgxPmDWcW01Xnub)
+
 
 # 序言
 

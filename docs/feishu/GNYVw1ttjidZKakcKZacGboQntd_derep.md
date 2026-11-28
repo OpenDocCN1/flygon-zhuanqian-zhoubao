@@ -1,6 +1,6 @@
 # 05后大学生做留学作业辅导月入5万，22分钟定位咨询助我突破七位数天花板
 
-> 来源：[https://my.feishu.cn/docx/Da6odvKhJofj4RxzfYLcRqIrnEd](https://my.feishu.cn/docx/Da6odvKhJofj4RxzfYLcRqIrnEd)
+
 
 **2026年4月21日晚上9点07分，**我与龙哥进行了一次时长22分05秒的定位对谈。
 

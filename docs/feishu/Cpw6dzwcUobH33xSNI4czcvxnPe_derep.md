@@ -1,6 +1,6 @@
 # TRAE 中落地 Spec Coding：手把手掌握 AI Skills 实操
 
-> 来源：[https://my.feishu.cn/docx/Cpw6dzwcUobH33xSNI4czcvxnPe](https://my.feishu.cn/docx/Cpw6dzwcUobH33xSNI4czcvxnPe)
+
 
 2026年伊始，AI领域的风向标已经明显转向。以前大家常为修改一两句提示词绞尽脑汁，而 Anthropic 推出的 Agent Skills 让整个行业为之震动，AI Skills 目前热度极高。
 

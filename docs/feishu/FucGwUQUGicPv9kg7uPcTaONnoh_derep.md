@@ -1,6 +1,6 @@
 # AI PPT接单实操：07后大学生月入过万全流程
 
-> 来源：[https://tcnlq7vivyrb.feishu.cn/docx/IEk1doccPoUwihxzshzcE7Odnkh](https://tcnlq7vivyrb.feishu.cn/docx/IEk1doccPoUwihxzshzcE7Odnkh)
+
 
 # 开篇：我如何靠AI做PPT月入破万
 

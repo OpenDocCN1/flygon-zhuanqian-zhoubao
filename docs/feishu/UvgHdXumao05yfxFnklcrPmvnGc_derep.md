@@ -1,6 +1,6 @@
 # AI 👸号接单变现实操笔记
 
-> 来源：[https://my.feishu.cn/docx/UvgHdXumao05yfxFnklcrPmvnGc](https://my.feishu.cn/docx/UvgHdXumao05yfxFnklcrPmvnGc)
+
 
 我是XXX，👸号运营始于2018年，第一桶金也来自这个平台。
 

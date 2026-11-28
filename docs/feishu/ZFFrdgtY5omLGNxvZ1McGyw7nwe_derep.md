@@ -1,6 +1,6 @@
 # 22天GMV 4.5万：30个AI播客账号全自动出片实录
 
-> 来源：[https://my.feishu.cn/docx/ZFFrdgtY5omLGNxvZ1McGyw7nwe](https://my.feishu.cn/docx/ZFFrdgtY5omLGNxvZ1McGyw7nwe)
+
 
 嗨，我是XXX，专注AI电商带货赛道。我的打法是：用openclaw批量产出带货文案，再借助AI写代码把视频自动化生产出来，单人即可打理30个账号矩阵。日常只抓两件事——撰写文案、发布视频。没有一条视频亲自剪辑，从文案到成片全靠程序跑完。这次分享的不是教程，而是我亲身跑通的一套实战玩法。文案如何批量产出、视频如何无人化出片、30个账号如何运转，我都会如实拆解。
 

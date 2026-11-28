@@ -1,6 +1,6 @@
 # 副业复盘：三个月靠ChatGPT搜索流量变现五万+
 
-> 来源：[https://xq6mz7nkknp.feishu.cn/docx/CP0WdXDBxooCgZxLzUTcEBwCnxh](https://xq6mz7nkknp.feishu.cn/docx/CP0WdXDBxooCgZxLzUTcEBwCnxh)
+
 
 笔者台风，长期钻研AI指令，擅长用提示词构建不同的GPT人格，希望能让ChatGPT的应用模式在国内被更多人了解。
 

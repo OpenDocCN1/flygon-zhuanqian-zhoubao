@@ -1,6 +1,6 @@
 # 副业两年半，赚钱一年半：我的 AIP 转型实录
 
-> 来源：[https://viy7tklh1i.feishu.cn/docx/DkrZdTs8KofxUexLbxtc2HrUnMh](https://viy7tklh1i.feishu.cn/docx/DkrZdTs8KofxUexLbxtc2HrUnMh)
+
 
 大家好，我是XXX，赚钱社群二期学员。白天在上海当程序员，晚上做自媒体副业，已经两年半有余。
 

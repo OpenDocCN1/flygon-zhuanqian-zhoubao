@@ -1,6 +1,6 @@
 # 行动营志愿者实操全攻略：新手从小白到优秀的进阶指南
 
-> 来源：[https://u188igb1o3h.feishu.cn/docx/D8jXd0XT2ogwipxAQXRc2YAunbc](https://u188igb1o3h.feishu.cn/docx/D8jXd0XT2ogwipxAQXRc2YAunbc)
+
 
 我是XXX，长期活跃于赚钱系列活动，主要负责社群运营、团队管理、沟通协调和文案创作。
 

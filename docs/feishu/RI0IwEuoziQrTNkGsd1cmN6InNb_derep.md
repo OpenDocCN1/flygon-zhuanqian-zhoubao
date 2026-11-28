@@ -1,6 +1,6 @@
 # AI个人IP一年破十万：我的赚钱实战笔记
 
-> 来源：[https://esouqpttmy.feishu.cn/docx/KUxFd37eooVXvmxdppdcWSQrnKh](https://esouqpttmy.feishu.cn/docx/KUxFd37eooVXvmxdppdcWSQrnKh)
+
 
 你好，我是XXX，属于AI赚钱合伙人的早期成员之一。一年前，我对这个圈子既陌生又期待，完全不知道未来会是什么样子。如今回望，这一年的成长与惊喜，真的远超预期。
 

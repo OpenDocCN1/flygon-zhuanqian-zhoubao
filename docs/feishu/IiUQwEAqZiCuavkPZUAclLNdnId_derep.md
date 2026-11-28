@@ -1,6 +1,6 @@
 # 用 AI 编程从零搭建商业级 API 平台，全过程开源
 
-> 来源：[https://zzi7a49xoa.feishu.cn/docx/QY6adjMz3ohumrxFYlWcwly3nwf](https://zzi7a49xoa.feishu.cn/docx/QY6adjMz3ohumrxFYlWcwly3nwf)
+
 
 我是XXX，今天给大家拆解一个真实案例。
 

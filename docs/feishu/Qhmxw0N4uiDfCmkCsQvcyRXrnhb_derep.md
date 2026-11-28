@@ -1,6 +1,6 @@
 # 45岁失业建筑师，靠AI“跨时对话”两年签下10万大单
 
-> 来源：[https://ai.feishu.cn/docx/RaeYdXOOQo1dVbxejsdcxindg](https://ai.feishu.cn/docx/RaeYdXOOQo1dVbxejsdcxindg)
+
 
 日历翻到2025年12月8号深夜，窗外寒风呼啸，冷风从窗缝里灌进工作室，冻得手指发麻。我夹着烟，屏幕上AI设计工具正在跑家装方案的3D漫游，几条线在虚拟空间里延伸、重组，很快就拼出一个完整的家居场景。这曾经得三个人熬两天两夜才赶出的活儿，现在只需下几个提示词，等半小时就搞定了。
 

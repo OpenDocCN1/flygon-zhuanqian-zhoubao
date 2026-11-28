@@ -1,6 +1,6 @@
 # AI视频遇上资本：三天会谈后的商业真相
 
-> 来源：[https://arhw4sutfj.feishu.cn/docx/M9zOdSln0ovngDx4fS4c0wsEnUM](https://arhw4sutfj.feishu.cn/docx/M9zOdSln0ovngDx4fS4c0wsEnUM)
+
 
 > 作者 / 小石学长
 

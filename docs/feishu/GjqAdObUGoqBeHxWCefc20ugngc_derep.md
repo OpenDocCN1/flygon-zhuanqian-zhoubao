@@ -1,6 +1,6 @@
 # AI 企服九个月复盘：技术出身如何从零订单做到千万级
 
-> 原文链接：[https://uv31v1xfgt.feishu.cn/docx/GjqAdObUGoqBeHxWCefc20ugngc](https://uv31v1xfgt.feishu.cn/docx/GjqAdObUGoqBeHxWCefc20ugngc)
+
 
 # 1 · 2025 年 10 月入场至今，交出了怎样的成绩单
 

@@ -1,6 +1,6 @@
 # 大健康从业者AI笔记库90天实战：把碎片经验变成订单（附工具清单+避坑SOP）
 
-> 来源：https://my.feishu.cn/docx/U1YmdDLcaoyMzBxdZc0cvcZnnCf
+
 
 ## 开篇：沉默15分钟，我白白错失一单
 

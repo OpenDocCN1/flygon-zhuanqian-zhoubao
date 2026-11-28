@@ -1,6 +1,6 @@
 # 05后大学生：负债1.5万逆袭，搭建留学AI写作工作室月入5万
 
-> 来源：[https://ai.feishu.cn/docx/EaBUd48I5oKU76xdFqxc3IgGnog](https://ai.feishu.cn/docx/EaBUd48I5oKU76xdFqxc3IgGnog)
+
 
 > **温馨提示：用电脑端阅读，体验比手机好十倍以上~**
 

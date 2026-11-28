@@ -1,6 +1,6 @@
 # 赚钱AI带货系统新手快速上手指南
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/A8l9dzdSAoByW5x9DFMcuRrvnve](https://d16rg8unadx.feishu.cn/docx/A8l9dzdSAoByW5x9DFMcuRrvnve)
+
 
 ## 一、系统快速上手
 

@@ -1,6 +1,6 @@
 # 深圳AI行动家峰会拆解：商业底层、IP能量与系统构建
 
-> 来源：[飞书文档链接](https://ccnx8k9v2rxx.feishu.cn/wiki/Xv1kw856niEfggkU7ercqHoKnRg?from=from_copylink)
+
 
 2026年7月，深圳。我是XXX，下面这篇是我参加完“AI赚钱行动家峰会”后，花两天整理出来的全部拆解笔记。
 

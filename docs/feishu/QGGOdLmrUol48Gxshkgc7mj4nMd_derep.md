@@ -1,6 +1,6 @@
 # Claude 3.7 编程实力爆表，MATLAB 用户值得关注
 
-> 来源：https://t4plzmhc07.feishu.cn/docx/QGGOdLmrUol48Gxshkgc7mj4nMd
+
 
 各位好，我是XXX，算是大学生圈子里钻研 MATLAB 较深的一位。今天不聊我本人，主角是克劳德 3.7。
 

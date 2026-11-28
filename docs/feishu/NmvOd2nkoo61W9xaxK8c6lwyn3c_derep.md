@@ -1,6 +1,6 @@
 # AI 编程突围记：00 后学生如何用 Cursor 赚到第一个 1000 元
 
-> 来源：https://dxfsnjwiij9.feishu.cn/docx/NmvOd2nkoo61W9xaxK8c6lwyn3c
+
 
 ## 开篇自述
 

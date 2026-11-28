@@ -1,6 +1,6 @@
 # 提示词进阶实操：五位数商单背后的AI调教心法
 
-> 来源：[https://fizaghzgugc.feishu.cn/docx/YSjxdLFLkoeKnqxsmmCcYFQ9nMe](https://fizaghzgugc.feishu.cn/docx/YSjxdLFLkoeKnqxsmmCcYFQ9nMe)
+
 
 各位好，我是XXX，很高兴再次和大家见面。
 

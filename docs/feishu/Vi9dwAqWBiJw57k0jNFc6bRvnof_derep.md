@@ -1,6 +1,6 @@
 # 零代码搭建初中数学知识网站，阿里云 OSS 免费部署全攻略
 
-> 来源：[https://y1wlzvhuwaa.feishu.cn/docx/NulwdtTjXotFOpx9y75cMs0Kngb](https://y1wlzvhuwaa.feishu.cn/docx/NulwdtTjXotFOpx9y75cMs0Kngb)
+
 
 你好，我是XXX。
 

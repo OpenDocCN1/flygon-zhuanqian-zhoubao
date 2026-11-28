@@ -1,6 +1,6 @@
 # 赚钱千人大会现场记：一个普通人的AI转型复盘
 
-> 来源：[https://ai.feishu.cn/docx/HBnEd6uTDoxyC3xnidccBh2bnxb](https://ai.feishu.cn/docx/HBnEd6uTDoxyC3xnidccBh2bnxb)
+
 
 ![](img/8e396737b00bffdfe22e454a4c93a049.png)
 

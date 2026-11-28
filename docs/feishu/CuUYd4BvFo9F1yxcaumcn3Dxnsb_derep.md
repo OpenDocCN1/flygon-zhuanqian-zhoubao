@@ -1,6 +1,6 @@
 # AI搜索优化实操：让大模型主动为你的品牌背书
 
-> 来源：[https://vgn5lmhcay.feishu.cn/docx/CuUYd4BvFo9F1yxcaumcn3Dxnsb](https://vgn5lmhcay.feishu.cn/docx/CuUYd4BvFo9F1yxcaumcn3Dxnsb)
+
 
 大家好，我是XXX，人工智能营销机构联合创始人。迄今已为百余家企业提供AI营销赋能，协助学员与企业客户在各平台实现确定性增长。
 

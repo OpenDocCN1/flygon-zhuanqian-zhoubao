@@ -1,6 +1,6 @@
 # AI👸号细分IP，新榜第四，月入五位数：我的亲身复盘
 
-> 来源：https://jrnoijjrwm.feishu.cn/docx/FCuYdFgCHo2CGlxF5QXcSprznVc
+
 
 大家好，我是行者，定居深圳，平时是一名产品经理，业余时间专注AI视频与个人IP打造（很多人以为我已经全职做AI了，其实并没有）。我拿过北京国际电影节AIGC奖项，2月在新榜👸号AI自媒体榜上排第四，也担任过赚钱行动AI视频绘画行动营第08期的主讲教练。
 

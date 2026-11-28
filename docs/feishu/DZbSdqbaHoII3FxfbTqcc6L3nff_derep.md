@@ -1,6 +1,6 @@
 # 杭州百人全天活动实战复盘
 
-> 来源：[https://drwnsc5veu.feishu.cn/docx/DZbSdqbaHoII3FxfbTqcc6L3nff](https://drwnsc5veu.feishu.cn/docx/DZbSdqbaHoII3FxfbTqcc6L3nff)
+
 
 我是XXX。刚在杭州落地一场近百人的全天线下聚会，趁经历还新鲜，把整个组织过程梳理一遍，分享给正在筹备全天场的组局官。
 

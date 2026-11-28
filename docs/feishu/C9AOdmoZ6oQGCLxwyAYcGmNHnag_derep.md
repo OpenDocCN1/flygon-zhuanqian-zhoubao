@@ -1,6 +1,6 @@
 # AI 编程：让“想法”直接变成软件
 
-> 来源：[https://drwnsc5veu.feishu.cn/docx/C9AOdmoZ6oQGCLxwyAYcGmNHnag](https://drwnsc5veu.feishu.cn/docx/C9AOdmoZ6oQGCLxwyAYcGmNHnag)
+
 
 你好，我是XXX。最近花了半个月时间游学，拜访了多位编程和人工智能领域的前沿专家。本文汇集了我的思考、案例拆解和未来判断，全部来自一线实战经验。
 

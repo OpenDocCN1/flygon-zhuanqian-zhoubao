@@ -1,6 +1,6 @@
 # OpenClaw 提示词 6 连发：告别「你好」，产出翻 3 倍
 
-> 来源：[https://my.feishu.cn/docx/PDsBdCYB7o3LqTxlrvCcsqWlnDg](https://my.feishu.cn/docx/PDsBdCYB7o3LqTxlrvCcsqWlnDg)
+
 
 连续两周，每天晚上和 OpenClaw 反复调试，我终于摸清一个核心规律：只要换一套开场白，AI 的输出质量就能翻三倍。
 

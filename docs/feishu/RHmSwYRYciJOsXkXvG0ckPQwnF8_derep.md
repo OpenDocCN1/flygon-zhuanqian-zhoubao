@@ -1,6 +1,6 @@
 # 一人公司 AI 档案管理实操手册（社群分享版）
 
-> 来源：https://aiawaken.feishu.cn/docx/EpwCd8IIIotGPNx8vNZcOeQpnMd
+
 
 ![](img/8f59d31d11197ac82036d2d2e7a27f97.png)
 

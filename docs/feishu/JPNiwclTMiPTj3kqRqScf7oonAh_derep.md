@@ -1,6 +1,6 @@
 # AI 短剧 2026 实战 SOP：全流程落地指南
 
-> 来源：[https://my.feishu.cn/docx/K8T3dP6Jaoio65xFQfqcy8rlnmQ](https://my.feishu.cn/docx/K8T3dP6Jaoio65xFQfqcy8rlnmQ)
+
 
 我是行者，深耕 AI 视频与个人 IP 打造，双身 AI 绘画及 AI 视频教练，北影节 AIGC 获奖者。✨
 

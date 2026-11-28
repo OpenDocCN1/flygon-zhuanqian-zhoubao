@@ -1,6 +1,6 @@
 # 4小时爆产100条带货短视频全流程
 
-> 来源：[https://kvzxobgfzw3.feishu.cn/docx/PgW4dmdvCohVytx06rJc0Y2YnTj](https://kvzxobgfzw3.feishu.cn/docx/PgW4dmdvCohVytx06rJc0Y2YnTj)
+
 
 大家好，我是XXX，网名星哥，平时在某头部物联网公司担任中层管理。加入赚钱社群之前，我曾在TikTok、抖音、快手、🛰️视频号、闲鱼、百家号、👸号等多个平台操作过副业；入社后也参加过十期行动营，对各大主流平台的运营玩法比较熟悉，一直专注研究提效工具，去年八月自学了RPA，深刻体会到自动化技术的强大威力。
 

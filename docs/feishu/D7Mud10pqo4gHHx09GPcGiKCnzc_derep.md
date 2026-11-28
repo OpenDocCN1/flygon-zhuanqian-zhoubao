@@ -1,6 +1,6 @@
 # 2024年终盘点：从算法岗到AI超级个体的实战复盘
 
-> 来源：[https://fqlmqo0hnlm.feishu.cn/docx/D7Mud10pqo4gHHx09GPcGiKCnzc](https://fqlmqo0hnlm.feishu.cn/docx/D7Mud10pqo4gHHx09GPcGiKCnzc)
+
 
 # 一、个人介绍
 

@@ -1,6 +1,6 @@
 # Codex 实操：📕二创工作流拆解，多篇笔记突破 5 万阅读
 
-> 来源：[https://my.feishu.cn/docx/Pks9dzJzSoi79VxgByYcUnYunDb](https://my.feishu.cn/docx/Pks9dzJzSoi79VxgByYcUnYunDb)
+
 
 最近，我利用 Codex 搭建了一套针对📕的二创流程。虽然步骤不算繁琐，但实际效果不错，已经产出多篇阅读量超过 5 万的笔记。
 

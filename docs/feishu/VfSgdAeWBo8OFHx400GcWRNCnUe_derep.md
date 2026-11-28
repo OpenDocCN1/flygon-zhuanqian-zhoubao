@@ -1,6 +1,6 @@
 # 1 一个人带四个AI，28天把维权小游戏做出来
 
-> 来源：[https://my.feishu.cn/docx/VfSgdAeWBo8OFHx400GcWRNCnUe](https://my.feishu.cn/docx/VfSgdAeWBo8OFHx400GcWRNCnUe)
+
 
 我是老朱，赚钱社区编号13775，在圈子里待了三年。年轻时搞过Flash小游戏，也学过一点AS 2.0，但离程序员差得远。制作《算了咩》的时候，我几乎没把自己当程序员。
 

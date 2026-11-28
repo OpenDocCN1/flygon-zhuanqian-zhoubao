@@ -1,6 +1,6 @@
 # 文科零基础，5天用Cursor上线海外AI网站（新手实操全记录）
 
-> 来源：[https://k17nynzip8.feishu.cn/docx/XlwYdhjKcont8Dx5THNcm5W5nvL](https://k17nynzip8.feishu.cn/docx/XlwYdhjKcont8Dx5THNcm5W5nvL)
+
 
 大家好，我是小机学 AI，出身文科，对“域名解析”这类词汇一窍不通。
 

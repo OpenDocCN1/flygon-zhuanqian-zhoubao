@@ -1,6 +1,6 @@
 # AI短剧挂载副业：我的实操复盘
 
-> 来源：[https://v0458d4y8fj.feishu.cn/docx/SQ0bdqGgzoYbRdxzUtlcOl4DnNc](https://v0458d4y8fj.feishu.cn/docx/SQ0bdqGgzoYbRdxzUtlcOl4DnNc)
+
 
 各位好，我是XXX。初次在赚钱社区发声。
 

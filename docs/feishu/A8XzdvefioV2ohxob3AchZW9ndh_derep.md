@@ -1,6 +1,6 @@
 # 📕单账号投流实战：15天引500人，代写月入5万
 
-> 来源：[https://tv250chtq0.feishu.cn/docx/A8XzdvefioV2ohxob3AchZW9ndh](https://tv250chtq0.feishu.cn/docx/A8XzdvefioV2ohxob3AchZW9ndh)
+
 
 嗨，我是XXX，初创公司合伙人，一线流量实战派，擅长多渠道获客。目前我正在放大代写流量，目标从10做到100，手下有50多位写手，专攻写作变现。
 

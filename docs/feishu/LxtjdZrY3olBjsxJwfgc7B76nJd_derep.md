@@ -1,6 +1,6 @@
 # 零粉起步做AI壁纸号，五个月📕变现破万，实操复盘
 
-> 来源：[https://wq2jdzmzsvu.feishu.cn/docx/LxtjdZrY3olBjsxJwfgc7B76nJd](https://wq2jdzmzsvu.feishu.cn/docx/LxtjdZrY3olBjsxJwfgc7B76nJd)
+
 
 ## 一.账号运营数据
 

@@ -1,6 +1,6 @@
 # Gemini 3.0 Pro 实测：谷歌新模型到底强在哪？（附提示词）
 
-> 来源：[https://cxc7eefnae6.feishu.cn/docx/OWNLdRdaOoAfcDxxRm7c3f4rnDb](https://cxc7eefnae6.feishu.cn/docx/OWNLdRdaOoAfcDxxRm7c3f4rnDb)
+
 
 大家好，我是XXX。距离上次发文已经过去九个月，主要是最近日常事务太多。恰逢 Gemini 3.0 正式上线，又因为我的作息与大多数人不同，趁大家还在睡觉，我抢先跟大家聊聊谷歌这款被称作“GPT 杀手”的新模型，究竟表现如何。
 

@@ -1,6 +1,6 @@
 # AI 副业第二年，半年 GMV 突破 50 万复盘
 
-> 来源：[https://l0lupq5bcjq.feishu.cn/docx/Hi3GdzXX9o3TmzxymIqc9RTEnUh](https://l0lupq5bcjq.feishu.cn/docx/Hi3GdzXX9o3TmzxymIqc9RTEnUh)
+
 
 # 一.开篇寄语
 

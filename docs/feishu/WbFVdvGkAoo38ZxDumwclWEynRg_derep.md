@@ -1,6 +1,6 @@
 # 零门槛实操！Deforum“瞬息全宇宙”穿越视频制作手册
 
-> 来源：[https://ry5hwpuf7b.feishu.cn/docx/WbFVdvGkAoo38ZxDumwclWEynRg](https://ry5hwpuf7b.feishu.cn/docx/WbFVdvGkAoo38ZxDumwclWEynRg)
+
 
 各位好，我是XXX，专注把难懂的AI工具讲成人话，让新手也能快速上手。全部配套素材已放在👸号「XXXAI」。
 

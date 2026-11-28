@@ -1,6 +1,6 @@
 # AI代写教练小鱼：从烧猪脚到月入17万的0-1复盘
 
-> 来源：[https://cil574q4c6y.feishu.cn/docx/DbIVdurnAo2F9IxGy9GcZmBkneE](https://cil574q4c6y.feishu.cn/docx/DbIVdurnAo2F9IxGy9GcZmBkneE)
+
 
 各位朋友，大家好，我是XXX，在“赚钱行动”里担任代写流量教练，自己也是从零基础小白一路成长，特别明白新手会遇到哪些坑。目前正在跟随小林老师的第9期“AI之心写作营”学习。
 

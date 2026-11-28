@@ -1,6 +1,6 @@
 # 新人首次线下分享会，一天客满：可复制的组局实战笔记
 
-> 来源：[https://kcnp8p7tih7k.feishu.cn/docx/PuCkdzAmtoT7d8xIrzccibGTnJg](https://kcnp8p7tih7k.feishu.cn/docx/PuCkdzAmtoT7d8xIrzccibGTnJg)
+
 
 大家好，我是可人，七零后。上周末，我在广州首次主持一场线下分享会，主题是「OPC+👸号：如何连续 15 天把阅读量做到 5000+」。
 

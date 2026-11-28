@@ -1,6 +1,6 @@
 # 📕AI虚拟产品实操：宝妈单日破3K+、细分品类小头部复盘
 
-> 来源：[https://acnezyn0ybuw.feishu.cn/docx/Nmmbd2GKAotagxxwnA6c6wJ9nug](https://acnezyn0ybuw.feishu.cn/docx/Nmmbd2GKAotagxxwnA6c6wJ9nug)
+
 
 ## 一、我是谁：全职二胎宝妈的副业突围
 

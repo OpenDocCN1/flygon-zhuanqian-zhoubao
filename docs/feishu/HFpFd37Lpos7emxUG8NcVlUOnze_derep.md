@@ -1,6 +1,6 @@
 # 日班夜兼：AI带货单条视频GMV冲破9.5万的全过程复盘
 
-> 来源：[https://dwwc4nz84yk.feishu.cn/docx/HFpFd37Lpos7emxUG8NcVlUOnze](https://dwwc4nz84yk.feishu.cn/docx/HFpFd37Lpos7emxUG8NcVlUOnze)
+
 
 # 一、开场白
 

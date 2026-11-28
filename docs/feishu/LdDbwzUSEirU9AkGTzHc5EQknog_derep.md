@@ -1,6 +1,6 @@
 # AI 带货月入近6万，零基础起号与爆单SOP全复盘
 
-> 来源：[https://changyiwh.feishu.cn/docx/TcXYdXREcowAcExMBYGcMgWqnMc](https://changyiwh.feishu.cn/docx/TcXYdXREcowAcExMBYGcMgWqnMc)
+
 
 # 一、关于我
 

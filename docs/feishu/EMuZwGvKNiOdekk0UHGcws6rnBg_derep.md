@@ -1,6 +1,6 @@
 # 老板必看：企业AI改造的7件必知事
 
-> 来源：[https://ccnx8k9v2rxx.feishu.cn/docx/SM6qdj4FpoNmsfxeqBmc8B2Unyg](https://ccnx8k9v2rxx.feishu.cn/docx/SM6qdj4FpoNmsfxeqBmc8B2Unyg)
+
 
 本文不教你写Prompt，也不安利具体AI产品。这是一份帮企业老板理清“AI如何重塑公司经营”的战略行动手册。
 

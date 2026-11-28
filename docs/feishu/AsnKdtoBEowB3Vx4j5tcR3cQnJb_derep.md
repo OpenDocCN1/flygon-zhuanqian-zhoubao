@@ -1,6 +1,6 @@
 # 把Mac变成全自动AI工作站：Claude Code + 15款终端工具实战
 
-> 来源：[https://drwnsc5veu.feishu.cn/docx/AsnKdtoBEowB3Vx4j5tcR3cQnJb](https://drwnsc5veu.feishu.cn/docx/AsnKdtoBEowB3Vx4j5tcR3cQnJb)
+
 
 各位好，我是XXX。
 

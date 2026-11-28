@@ -1,6 +1,6 @@
 # 赚钱行动家大会复盘：AI 时代，普通人如何把机会变成长期竞争力
 
-> 来源：[https://my.feishu.cn/docx/HuNXdVbeLoxVb3x27xpcAOp8nhg](https://my.feishu.cn/docx/HuNXdVbeLoxVb3x27xpcAOp8nhg)
+
 
 嗨，我是 fish，常驻广州。
 

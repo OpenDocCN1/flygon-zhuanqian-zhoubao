@@ -1,6 +1,6 @@
 # 用AI项目库选项目，先筛再动手
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/NydRdABL6oiObqxFR47cWNRDnGW](https://d16rg8unadx.feishu.cn/docx/NydRdABL6oiObqxFR47cWNRDnGW)
+
 
 # 开场白
 

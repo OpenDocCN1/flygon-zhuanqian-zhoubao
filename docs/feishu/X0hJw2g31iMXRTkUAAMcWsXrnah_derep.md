@@ -1,6 +1,6 @@
 # OpenClaw + Skills + MCP：零基础打造📕自动运营系统，效率飙升5倍
 
-> 来源：[https://my.feishu.cn/docx/KRHfdbwlHo5eecx4GSKcZysInKb](https://my.feishu.cn/docx/KRHfdbwlHo5eecx4GSKcZysInKb)
+
 
 # 一、前言
 

@@ -1,6 +1,6 @@
 # 零成本搭👸号监控系统：WorkBuddy + wewe-rss + 飞书多维表格 + 群消息推送
 
-> 来源：[https://a0e3bazi4ho.feishu.cn/docx/NFo1dk4GkoDwfyx2j4Cc9UNznje](https://a0e3bazi4ho.feishu.cn/docx/NFo1dk4GkoDwfyx2j4Cc9UNznje)
+
 
 你好，我是XXX。长期专注智能体效率提升与👸号商业变现，同时也是机械工业出版社《DeepSeek超简单入门》的作者。
 

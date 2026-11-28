@@ -1,6 +1,6 @@
 # 程序员转AI自媒体，3个月涨粉6万，避坑指南
 
-> 来源：[https://fw7llh49dwg.feishu.cn/docx/DHP6dieIMo7TjBxryjfctRkrnye](https://fw7llh49dwg.feishu.cn/docx/DHP6dieIMo7TjBxryjfctRkrnye)
+
 
 # 一、起步：从几百播放到六万粉丝
 

@@ -1,6 +1,6 @@
 # 韦达：Obsidian+Claude 13 步打造爆款内容产线，AI 小白也能出精华帖
 
-> 来源：https://my.feishu.cn/docx/UXe9dU0qlo3N7GxHTrvcG5XTnwb
+
 
 ## 写作路上，你是不是也踩过这些坑？
 

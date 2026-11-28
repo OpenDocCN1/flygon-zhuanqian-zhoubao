@@ -1,6 +1,6 @@
 # Kimi 指令手册
 
-> 来源：https://vxc3hj17dym.feishu.cn/docx/F6sSd000not2aaxBE4fcZ17tnwe
+
 
 # 【会议记录】高效整理会议内容，确保信息完整、精准且简洁
 

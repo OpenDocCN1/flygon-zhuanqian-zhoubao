@@ -1,6 +1,6 @@
 # 2024，一次赚钱，让我完成了人生大逆转
 
-> 来源：[https://tv250chtq0.feishu.cn/docx/DjAKdnZDpof1SXxqG1XcINcsnkb](https://tv250chtq0.feishu.cn/docx/DjAKdnZDpof1SXxqG1XcINcsnkb)
+
 
 各位好，我是XXX。一个四线城市出来的小镇青年，没有背景，一路靠自己摸爬滚打，走到了今天。
 

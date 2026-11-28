@@ -1,6 +1,6 @@
 # 3套AI自动化系统，移民机构月GMV破百万
 
-> 来源：[https://my.feishu.cn/docx/ETeJdTw9oo9ekIxtvY9cGirun9b](https://my.feishu.cn/docx/ETeJdTw9oo9ekIxtvY9cGirun9b)
+
 
 ## 一、实战结果
 

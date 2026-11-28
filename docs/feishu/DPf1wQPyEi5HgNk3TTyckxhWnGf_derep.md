@@ -1,6 +1,6 @@
 # 别再迷信"AI 一人公司"：真正大赚钱的人都在低调组队
 
-> 来源：[https://x0ja7r6cdhw.feishu.cn/docx/WkyFd9nJSoITyjxxqW7c4gejnrg](https://x0ja7r6cdhw.feishu.cn/docx/WkyFd9nJSoITyjxxqW7c4gejnrg)
+
 >
 > 本文整理自右军在深圳赚钱大会上的主题分享《从 OPC 到团队：业务规模化的反共识》。
 

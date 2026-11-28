@@ -1,6 +1,6 @@
 # 淘宝卖了50万！AI老照片修复暴利揭秘：Flux.1 Kontext+可灵AI，旧照片开口说话实操
 
-> 来源：[https://esouqpttmy.feishu.cn/docx/NSQhdCaAWojv3kx2LNYcPH2cnVg](https://esouqpttmy.feishu.cn/docx/NSQhdCaAWojv3kx2LNYcPH2cnVg)
+
 
 ![](img/1ab3ea08d2e2f4f1b801d48953120ff8.png)
 

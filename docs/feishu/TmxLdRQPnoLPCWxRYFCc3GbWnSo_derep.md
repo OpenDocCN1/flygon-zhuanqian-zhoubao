@@ -1,6 +1,6 @@
 # 零代码本地配音：用 Codex 在 Windows 部署 Qwen3-TTS，9 款官方音色免云端额度
 
-> 来源：[https://my.feishu.cn/docx/TmxLdRQPnoLPCWxRYFCc3GbWnSo](https://my.feishu.cn/docx/TmxLdRQPnoLPCWxRYFCc3GbWnSo)
+
 
 [Codex生成AI带货视频第一弹：不用会编程，用 Codex 从视频中提取高质量背景音乐的保姆级教程](https://my.feishu.cn/docx/NUOfdfIvhoVyK8xK0MIc17bvnCf)
 

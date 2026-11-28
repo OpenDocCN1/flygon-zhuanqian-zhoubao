@@ -1,6 +1,6 @@
 # N8N+飞书多维表格+MCP 打造📕图文自动化工厂
 
-> 来源：[https://fcnyd8nggrgd.feishu.cn/docx/L2YGdZd7OoGUdKx0LbqcuZYKnk5](https://fcnyd8nggrgd.feishu.cn/docx/L2YGdZd7OoGUdKx0LbqcuZYKnk5)
+
 
 # 关于作者
 

@@ -1,6 +1,6 @@
 # 人物故事视频快速出产法：把单条产出从整天压到一小时（附 2 个实用 Skill）
 
-> 来源：[https://my.feishu.cn/docx/GQDydZAPDoSSfHxH1IXcu5uenob](https://my.feishu.cn/docx/GQDydZAPDoSSfHxH1IXcu5uenob)
+
 
 # 一、实战数据：首条作品耗时整天，现仅需约 60 分钟
 

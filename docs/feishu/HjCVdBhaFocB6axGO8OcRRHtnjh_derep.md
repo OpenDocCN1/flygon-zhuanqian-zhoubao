@@ -1,6 +1,6 @@
 # Claude Code 周限额收紧？Token 精打细算实战手册
 
-> 来源：https://egtmutdg24.feishu.cn/docx/HjCVdBhaFocB6axGO8OcRRHtnjh
+
 
 Claude 官方最近把账号周度配额大幅砍了一刀，跟之前比起来差不多缩水了 80% 左右，Token 消耗速度肉眼可见地变快了。不少用户都开始焦虑，这种紧张感，可以参考某位 Twitter 用户发布的短文：
 

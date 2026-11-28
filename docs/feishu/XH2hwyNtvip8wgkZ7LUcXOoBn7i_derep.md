@@ -1,6 +1,6 @@
 # AI内容创业：普通人打造盈利私域的实操路径
 
-> 来源：[https://vcno5nore5z3.feishu.cn/docx/V3THdpdEroEuXGxB3NdcPwnnnke](https://vcno5nore5z3.feishu.cn/docx/V3THdpdEroEuXGxB3NdcPwnnnke)
+
 
 本文拆解为四个核心篇章：
 

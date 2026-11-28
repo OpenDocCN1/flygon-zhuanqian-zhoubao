@@ -1,6 +1,6 @@
 # AI 📕个人 IP：起号到月入十万的实战拆解
 
-> 来源：[https://e0tolnpfkgm.feishu.cn/docx/HLZbdktF3onqpux550kc35f5n0e](https://e0tolnpfkgm.feishu.cn/docx/HLZbdktF3onqpux550kc35f5n0e)
+
 
 我是XXX，曾经是知识付费圈的重度“韭菜”。2023年，我踩对节奏，进入了正确的圈子，变现才真正打通。4月份我再次下场实战，摸爬滚打半年，终于豁然开朗。今天我把自己在2023年10月找准节奏后，副业从零起盘的完整过程拆解给大家。
 

@@ -1,6 +1,6 @@
 # 单月变现1.3万！教培人在📕经营AI数字店铺，四步打造自动赚钱系统
 
-> 来源：https://tirmwjf0zm.feishu.cn/docx/WPBWdOSnYocwXHxDiwOc5a1QnEf
+
 
 > **【核心内容概览】**
 

@@ -1,6 +1,6 @@
 # 三天AI开发小程序，变现两千元
 
-> 来源：[https://uqc12fa6esh.feishu.cn/docx/XJXDdNdLwolfGxxnfFxcBqKznmd](https://uqc12fa6esh.feishu.cn/docx/XJXDdNdLwolfGxxnfFxcBqKznmd)
+
 
 AI大模型迭代飞快，编程门槛正在快速降低。哪怕你不懂代码，只要能清晰表达需求，也能亲手打造自己的软件。
 

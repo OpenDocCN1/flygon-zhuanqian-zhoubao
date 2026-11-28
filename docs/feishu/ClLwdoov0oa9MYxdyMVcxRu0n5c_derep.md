@@ -1,6 +1,6 @@
 # AI求职副业实操：小白也能月入过万
 
-> 来源：[https://t1zfnw1kdsz.feishu.cn/docx/ClLwdoov0oa9MYxdyMVcxRu0n5c](https://t1zfnw1kdsz.feishu.cn/docx/ClLwdoov0oa9MYxdyMVcxRu0n5c)
+
 
 各位好，我是XXX，赚钱项目联合创始人。此前在互联网大厂从事HR招聘与百万级猎头工作八年，服务过阿里、字节等企业，亲手审过上万份简历，面试超4800人。加入赚钱后，我专注求职赛道，借助AI工具，累计帮助500多位求职者拿到高薪Offer（最高薪资翻倍，最快一周上岸）。经过多次赚钱行动营的锤炼，结合AI，我在求职赛道的副业已轻松实现月入五位数。
 

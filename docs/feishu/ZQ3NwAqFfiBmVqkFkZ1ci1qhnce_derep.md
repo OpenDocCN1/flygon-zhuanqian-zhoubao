@@ -1,6 +1,6 @@
 # DeepSeek R1 本地部署避坑指南：保姆级安装步骤 + 真实测评
 
-> 来源：[https://ult16lvzhl.feishu.cn/docx/MNdadJErAo8q8Xxm9hhcf28Vnwc](https://ult16lvzhl.feishu.cn/docx/MNdadJErAo8q8Xxm9hhcf28Vnwc)
+
 
 ![](img/1f91ffbdbb24e905a5fa97e75253257e.png)
 

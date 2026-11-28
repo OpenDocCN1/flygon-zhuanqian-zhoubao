@@ -1,6 +1,6 @@
 # 三十而立：背负百万债务，AI 视频助我变现破十万
 
-> 来源：[https://bxa7qp482x.feishu.cn/docx/OUTIdd8WvofRjrxwIJuc89wdnge](https://bxa7qp482x.feishu.cn/docx/OUTIdd8WvofRjrxwIJuc89wdnge)
+
 
 你好，我是偷影子的麋鹿。曾经在腾讯担任软件开发工程师，现今在人工智能研究院从事 AIGC 工程工作，也曾担任两期 AI 视频行动营的教练。目前我把精力主要放在 AI 视频领域。接下来想跟大家聊聊我的个人经历，全文篇幅较长，先谢谢大家的阅读。
 

@@ -1,6 +1,6 @@
 # 🛰️读书 MCP 本地部署：用 Cursor 搭建私人读书知识库
 
-> 来源：https://ult16lvzhl.feishu.cn/docx/TjQ5dAhMyoD6TixoWpUcxY7wnWN
+
 
 > 嗨，我是XXX，赚钱精英教练，长期专注 RPA、智能体以及 AI 编程方向。本期要跟大家分享一款我亲手打磨的 AI 小工具。
 

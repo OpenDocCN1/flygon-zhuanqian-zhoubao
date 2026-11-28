@@ -1,6 +1,6 @@
 # AI影像生意经：从古代人物短片切入，再接家庭纪录片订单
 
-> 来源：[https://my.feishu.cn/docx/QXped69FYouv25xfsTNca3vJnph](https://my.feishu.cn/docx/QXped69FYouv25xfsTNca3vJnph)
+
 
 ## 开篇：这不是“AI还原已故亲人”的实操手册，而是一次项目设计拆解
 

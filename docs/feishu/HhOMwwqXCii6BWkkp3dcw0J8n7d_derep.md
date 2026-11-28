@@ -1,6 +1,6 @@
 # 开口说话，N8N 工作流自动生成！7.2K 星神器实测
 
-> 来源：https://metafengai.feishu.cn/docx/DehZdPprroWzilxoYwocqU1Znrc
+
 
 面对 N8N 那密密麻麻的节点和连线，很多新手都会卡住：心里清楚想要什么效果，却不知道怎么拼接。有没有一种方法，能让开口说话就自动生成工作流？
 

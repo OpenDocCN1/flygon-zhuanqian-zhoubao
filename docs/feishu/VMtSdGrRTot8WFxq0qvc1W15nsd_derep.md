@@ -1,6 +1,6 @@
 # 用 AI 拍科幻微电影？《选择》制作实录全揭秘
 
-> 来源：[https://vvs5bvcsflg.feishu.cn/docx/VMtSdGrRTot8WFxq0qvc1W15nsd](https://vvs5bvcsflg.feishu.cn/docx/VMtSdGrRTot8WFxq0qvc1W15nsd)
+
 
 你好，我是 Damon，AI 龙哥盟联合创始人，航海实战营数字人导师，小林战队核心成员。主战场是 AI 视频制作与声音克隆，长期钻研 AI 视频创作。最近我在视频号上线的 AI 作品《选择》，四天播放量破 4 万，单条涨粉超 1000，还收到多个视频创作社区的邀请，在赚钱星球的分享获得 450 多个赞，同时也有不少朋友私信交流，特此感谢大家的支持。
 

@@ -1,6 +1,6 @@
 # 零基础上手Manus，新手收藏指南（含内测码技巧）
 
-> 来源：https://cftfzv3x1g.feishu.cn/docx/SQ5Xd6lHXoFVgox04CHcu5bznbc  
+
 > 本文由东鹏非AI团队耗时8小时撰写完成，初稿于凌晨五点半定稿，后续将持续更新。
 
 ## 一、Manus基础科普

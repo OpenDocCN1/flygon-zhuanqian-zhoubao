@@ -1,6 +1,6 @@
 # 飞书版已经能用，我为何还要从头再来？
 
-> 来源：[https://my.feishu.cn/docx/Iqy7dbcOtodWyCxhE2ecVdnpnwo](https://my.feishu.cn/docx/Iqy7dbcOtodWyCxhE2ecVdnpnwo)
+
 
 ## 功能已经闭环，为何还要推倒重来？
 

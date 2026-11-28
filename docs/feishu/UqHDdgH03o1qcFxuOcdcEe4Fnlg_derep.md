@@ -1,6 +1,6 @@
 # 零基础也能用ChatGPT开发自己的Chrome浏览器插件
 
-> 来源：[https://zzi7a49xoa.feishu.cn/docx/UqHDdgH03o1qcFxuOcdcEe4Fnlg](https://zzi7a49xoa.feishu.cn/docx/UqHDdgH03o1qcFxuOcdcEe4Fnlg)
+
 
 ## 写在前面
 

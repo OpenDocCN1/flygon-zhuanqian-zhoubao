@@ -1,6 +1,6 @@
 # 建好知识库，曾经做过的事都会回报你
 
-> 来源：[https://j1ohuigiiff.feishu.cn/docx/BS03dxOGvo5R2VxwFaQckzTHnTh](https://j1ohuigiiff.feishu.cn/docx/BS03dxOGvo5R2VxwFaQckzTHnTh)
+
 
 ![](img/03cb4b173eb52d259365cf8e5d342c3d.png)
 

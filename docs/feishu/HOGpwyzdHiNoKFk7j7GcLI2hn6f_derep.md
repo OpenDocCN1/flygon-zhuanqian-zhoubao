@@ -1,6 +1,6 @@
 # 全职创业半年，我的真实复盘与思考
 
-> 来源：[https://qokjqc033w.feishu.cn/docx/YFJjdqw0konLsUxH0eYcNLiEnVe](https://qokjqc033w.feishu.cn/docx/YFJjdqw0konLsUxH0eYcNLiEnVe)
+
 
 很久没有在赚钱发文了。今天是9月10日，对我有特殊意义——既是生日，也是全职投入创业整整半年。趁这个时间点，我想梳理这半年的进展，聊聊未来的打算，以及一些心得体会。对我们团队还不熟悉的朋友，可以先回顾一下去年的总结：https://wx.zsxq.com/group/15552545485212/topic/4848222422551228
 

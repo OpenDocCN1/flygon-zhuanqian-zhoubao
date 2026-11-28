@@ -1,6 +1,6 @@
 # 摄影师转AI：微课零退单制作全揭秘（第1篇）
 
-> 来源：[https://xcnpidz82m12.feishu.cn/docx/OyPmdpb7eobuasxrf8fc7TyPnYd](https://xcnpidz82m12.feishu.cn/docx/OyPmdpb7eobuasxrf8fc7TyPnYd)
+
 
 > 你好，我是XXX，AI绘画和视频领域的实践者。
 

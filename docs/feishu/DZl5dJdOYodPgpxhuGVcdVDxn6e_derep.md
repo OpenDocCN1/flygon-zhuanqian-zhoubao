@@ -1,6 +1,6 @@
 # 用好 ChatGPT，让输出质量翻十倍
 
-> 来源：[https://d830ayi6qs.feishu.cn/docx/DZl5dJdOYodPgpxhuGVcdVDxn6e](https://d830ayi6qs.feishu.cn/docx/DZl5dJdOYodPgpxhuGVcdVDxn6e)
+
 
 ## 引言
 

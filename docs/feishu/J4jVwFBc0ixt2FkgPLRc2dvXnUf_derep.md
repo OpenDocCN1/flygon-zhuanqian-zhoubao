@@ -1,6 +1,6 @@
 # AI萌宠账号快速涨粉特训营
 
-> 来源：[https://l18xnspfvrf.feishu.cn/docx/CEJcdOApioG0rQxZXZccvJ1BnEb](https://l18xnspfvrf.feishu.cn/docx/CEJcdOApioG0rQxZXZccvJ1BnEb)
+
 
 > 出品方：水月、羊羊、奥伏
 

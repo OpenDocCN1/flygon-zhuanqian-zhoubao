@@ -1,6 +1,6 @@
 # AIP特训营35天：40条短视频，撬动18万商单
 
-> 来源：[https://nqd2nfhgunv.feishu.cn/docx/E1cTdEe0voVnJ2xMLAlclKZOnwe](https://nqd2nfhgunv.feishu.cn/docx/E1cTdEe0voVnJ2xMLAlclKZOnwe)
+
 
 # 一、主角是谁
 

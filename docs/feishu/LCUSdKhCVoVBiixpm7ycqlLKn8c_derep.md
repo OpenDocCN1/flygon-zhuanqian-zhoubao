@@ -1,6 +1,6 @@
 # 零代码60天，非技术人如何杀进AI赛道全国前五？全流程实操复盘
 
-> 来源：[https://zhz2aph04k.feishu.cn/docx/LCUSdKhCVoVBiixpm7ycqlLKn8c](https://zhz2aph04k.feishu.cn/docx/LCUSdKhCVoVBiixpm7ycqlLKn8c)
+
 
 「AI 参赛与个人成长 IP 搭建的逐步实操拆解」
 

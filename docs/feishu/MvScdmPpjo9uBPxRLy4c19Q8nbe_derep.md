@@ -1,6 +1,6 @@
 # Coze + 飞书多维表格：📕对标采集与拆解系统搭建指南（保姆级教程）
 
-> 来源：[https://mailabmarket.feishu.cn/docx/MvScdmPpjo9uBPxRLy4c19Q8nbe](https://mailabmarket.feishu.cn/docx/MvScdmPpjo9uBPxRLy4c19Q8nbe)
+
 
 各位好，我是XXX，一名实战沉淀一年半的赚钱探索者。
 

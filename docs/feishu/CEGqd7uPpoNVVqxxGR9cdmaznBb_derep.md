@@ -1,6 +1,6 @@
 # 3个月涨粉46万！AI美女数字人短视频+CPS带货实操全拆解
 
-> 来源：[https://esouqpttmy.feishu.cn/docx/CEGqd7uPpoNVVqxxGR9cdmaznBb](https://esouqpttmy.feishu.cn/docx/CEGqd7uPpoNVVqxxGR9cdmaznBb)
+
 
 > AI数字人短视频配合CPS带货，是目前的超级蓝海赛道。
 

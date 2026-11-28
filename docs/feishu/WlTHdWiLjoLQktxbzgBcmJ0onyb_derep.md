@@ -1,6 +1,6 @@
 # ControlNet v1.1 使用全攻略
 
-> 来源：https://rc2h2t247v.feishu.cn/docx/WlTHdWiLjoLQktxbzgBcmJ0onyb
+
 
 ## 一、ControlNet（内控网）到底是什么？
 

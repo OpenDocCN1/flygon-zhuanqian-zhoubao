@@ -1,6 +1,6 @@
 # Coze无代码搭建：双语儿歌视频一键出片（新手友好版）
 
-> 来源：[https://ncnrhrn6vjdu.feishu.cn/docx/XpMJdWmqdoGP3ixRqUdc5BnSnac](https://ncnrhrn6vjdu.feishu.cn/docx/XpMJdWmqdoGP3ixRqUdc5BnSnac)
+
 
 **关于作者**：二康，70后Java后端工程师，专注AI智能体与AI编程赛道。
 

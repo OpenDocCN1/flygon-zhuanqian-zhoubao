@@ -1,6 +1,6 @@
 # Sora 正式登场！OpenAI 视频生成工具开放体验
 
-> 来源：[https://esouqpttmy.feishu.cn/docx/N0pLdJzjaoIi9pxxQsXcHqISn9c](https://esouqpttmy.feishu.cn/docx/N0pLdJzjaoIi9pxxQsXcHqISn9c)
+
 
 ![](img/46256a4bc1669683bb5c110119385eb4.png)
 

@@ -1,6 +1,6 @@
 # 让孩子照片动起来：2D转3D定制故事视频全攻略
 
-> 来源：[https://laqomfhmseb.feishu.cn/docx/CcYFdtYU0oxbSLxiv7OcKZftnJc](https://laqomfhmseb.feishu.cn/docx/CcYFdtYU0oxbSLxiv7OcKZftnJc)
+
 
 # 一、用ZelinAi生成视频文案
 

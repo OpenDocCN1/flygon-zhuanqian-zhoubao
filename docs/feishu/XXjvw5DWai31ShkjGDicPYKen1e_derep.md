@@ -1,6 +1,6 @@
 # 老照片“动”起来：3 天播放 15.3 万，收入过千
 
-> 来源：[https://esouqpttmy.feishu.cn/docx/KaeYdJQTQoSmqbx7atNcNgTjnTg](https://esouqpttmy.feishu.cn/docx/KaeYdJQTQoSmqbx7atNcNgTjnTg)
+
 
 ![](img/7016fbe19fe4b7a10e794b9c78788121.png)
 

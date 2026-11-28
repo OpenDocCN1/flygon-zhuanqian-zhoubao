@@ -1,6 +1,6 @@
 # Codex 做图书竖屏带货片：《悉达多》实操全拆解
 
-> 来源：https://my.feishu.cn/docx/USLPd8cmYoylJvxNwkucOJ2Znve
+
 
 > 你会交付什么
 

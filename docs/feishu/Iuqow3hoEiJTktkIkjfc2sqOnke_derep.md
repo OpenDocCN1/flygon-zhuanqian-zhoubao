@@ -1,6 +1,6 @@
 # 零基础三天打通视频号带货，涨粉两万+，我的0-1实战复盘
 
-> 来源：[https://yvzm0s0p1k6.feishu.cn/docx/MioCdqegYoRAUaxMWGPcAef7nke](https://yvzm0s0p1k6.feishu.cn/docx/MioCdqegYoRAUaxMWGPcAef7nke)
+
 
 # 一、开篇寄语
 

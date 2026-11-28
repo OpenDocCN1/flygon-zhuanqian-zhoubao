@@ -1,6 +1,6 @@
 # 月入两万！00后研究生📕虚拟商品实操复盘
 
-> 来源：[https://v9rpg79rfj.feishu.cn/docx/MRxgdmyRTooyyoxkPACcBye0nRd](https://v9rpg79rfj.feishu.cn/docx/MRxgdmyRTooyyoxkPACcBye0nRd)
+
 
 我是XXX，00后，研究生刚毕业，现居杭州。目前在做两件事：一头扎进📕虚拟商品生意，一头投身AI创业；和布丁姐联手打造杭州AI夜校、青少年AI项目，也为企业提供AI解决方案。
 

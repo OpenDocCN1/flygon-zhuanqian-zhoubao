@@ -1,6 +1,6 @@
 # 24条视频涨粉3万，GMV近5万：AI短视频带货实战复盘
 
-> 来源：https://o19y2hwbz3k.feishu.cn/docx/WbKwdwAFBoUkSoxpvWZc0mmLndg
+
 
 # 一、我的背景
 

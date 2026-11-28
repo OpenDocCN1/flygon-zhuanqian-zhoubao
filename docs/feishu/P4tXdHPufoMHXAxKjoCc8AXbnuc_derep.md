@@ -1,6 +1,6 @@
 # 个人IP从0.1到1：效率密码与工作流底层逻辑
 
-> 来源：[https://kmokoechm5.feishu.cn/docx/P4tXdHPufoMHXAxKjoCc8AXbnuc](https://kmokoechm5.feishu.cn/docx/P4tXdHPufoMHXAxKjoCc8AXbnuc)
+
 
 本文适合已加入赚钱合伙人约三周的朋友，也适合那些入职心仪企业、前景看似不错，却干满两年仍未见晋升机会、甚至看不到晋升希望的职场人。我把这个阶段称为个人品牌IP（或职场价值IP）从0.1到1的起飞前期。
 

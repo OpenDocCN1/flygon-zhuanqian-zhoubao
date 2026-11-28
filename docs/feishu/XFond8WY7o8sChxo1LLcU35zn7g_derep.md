@@ -1,6 +1,6 @@
 # 28天油管冷启动：3500万播放、274美元收益，高级YPP全程复盘
 
-> 来源：https://iq2ysbhhkmy.feishu.cn/docx/XFond8WY7o8sChxo1LLcU35zn7g
+
 
 ### 一、阶段性成果一览
 

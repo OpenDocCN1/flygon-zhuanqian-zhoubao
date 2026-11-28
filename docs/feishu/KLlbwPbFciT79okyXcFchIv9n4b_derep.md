@@ -1,6 +1,6 @@
 # 67岁零基础，21天交出18条AI视频，我的实战复盘
 
-> 来源：[https://xcnyqfw18ycw.feishu.cn/docx/P0EzdYw5Cox7EIxNO7McPxNznFb](https://xcnyqfw18ycw.feishu.cn/docx/P0EzdYw5Cox7EIxNO7McPxNznFb)
+
 
 # 一、21天实战成绩单
 

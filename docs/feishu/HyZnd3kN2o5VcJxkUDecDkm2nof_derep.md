@@ -1,6 +1,6 @@
 # AI脑洞作图零基础入门教程
 
-> 来源：https://p1rxcetk1uu.feishu.cn/docx/HyZnd3kN2o5VcJxkUDecDkm2nof
+
 
 # 注：学前须知
 

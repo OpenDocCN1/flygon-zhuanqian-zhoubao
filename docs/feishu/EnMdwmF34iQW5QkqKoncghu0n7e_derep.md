@@ -1,6 +1,6 @@
 # 赚钱私塾3天2夜回顾：10个核心认知升级
 
-> 来源：[https://qokjqc033w.feishu.cn/docx/CHardNFrWo2Dc4xAsr1cgjf1ndd](https://qokjqc033w.feishu.cn/docx/CHardNFrWo2Dc4xAsr1cgjf1ndd)
+
 
 回来后，我把赚钱私塾线下3天2夜的笔记反复研读，手册里的干货极其密集，得放慢速度、分段咀嚼，才能真正吸收转化为自己的能力。
 

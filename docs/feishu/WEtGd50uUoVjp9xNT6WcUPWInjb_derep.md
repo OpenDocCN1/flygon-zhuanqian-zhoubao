@@ -1,6 +1,6 @@
 # 零基础素人如何靠 AIP 直播卖出百单？我的完整复盘
 
-> 来源：[https://jrnoijjrwm.feishu.cn/docx/WEtGd50uUoVjp9xNT6WcUPWInjb](https://jrnoijjrwm.feishu.cn/docx/WEtGd50uUoVjp9xNT6WcUPWInjb)
+
 
 我是行者，三月加入赚钱，担任 AI 绘画行动营教练，主攻 AI 绘画视频赛道。入驻赚钱九个月，我从零开始搭建起自己的 AIP 体系。
 

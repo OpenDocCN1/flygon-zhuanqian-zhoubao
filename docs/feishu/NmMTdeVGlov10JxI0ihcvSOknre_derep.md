@@ -1,6 +1,6 @@
 # AI 👸号 10 个月变现破万：垂直赛道实战笔记
 
-> 来源：[https://my.feishu.cn/docx/NmMTdeVGlov10JxI0ihcvSOknre](https://my.feishu.cn/docx/NmMTdeVGlov10JxI0ihcvSOknre)
+
 
 **核心成绩：**
 

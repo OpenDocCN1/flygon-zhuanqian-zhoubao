@@ -1,6 +1,6 @@
 # 新项目三个月破十万：一人公司搞钱实操拆解
 
-> 来源：[https://u56l96290c.feishu.cn/docx/XSJndvEPyofcZTxBdSOcCSy5nxc](https://u56l96290c.feishu.cn/docx/XSJndvEPyofcZTxBdSOcCSy5nxc)
+
 
 > 这篇文章记录的是我近三个月新项目从零起盘的实操复盘，涉及策略、方法、工具等多个层面，只供参考，不作绝对指导。
 >

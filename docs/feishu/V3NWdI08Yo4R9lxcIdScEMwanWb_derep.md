@@ -1,6 +1,6 @@
 # LeiaPix Converter：2D图片免费变3D立体图
 
-> 来源：[https://esouqpttmy.feishu.cn/docx/V3NWdI08Yo4R9lxcIdScEMwanWb](https://esouqpttmy.feishu.cn/docx/V3NWdI08Yo4R9lxcIdScEMwanWb)
+
 
 ![](img/368222ecbc15ff0312b5955589dd7850.png)
 

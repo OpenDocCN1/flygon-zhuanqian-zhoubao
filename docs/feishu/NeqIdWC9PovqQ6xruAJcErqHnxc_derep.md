@@ -1,6 +1,6 @@
 # ControlNet终极指南：7天搞定15种模型
 
-> 来源：[https://ry5hwpufb.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpufb.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)
+
 
 大家好，我是XXX
 

@@ -1,6 +1,6 @@
 # 2026年，AI提示词怎么学？Prompt只是入场券
 
-> 来源：https://my.feishu.cn/docx/N1kNdLr0toz2uWxKNZTc7i8unAb
+
 
 私信和社群里，一个反复出现的问题是：“老师，有没有一款能写出爆文的超级提示词？”或“求一个万能提示词模板。”
 

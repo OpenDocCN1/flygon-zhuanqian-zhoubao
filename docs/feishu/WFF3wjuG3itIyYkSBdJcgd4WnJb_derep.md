@@ -1,6 +1,6 @@
 # AI文旅片「AI 我江西」全流程拆解与复盘
 
-> 来源：[https://bxa7qp482x.feishu.cn/docx/VEotdPNProKseQx62DRcSZkPnyf](https://bxa7qp482x.feishu.cn/docx/VEotdPNProKseQx62DRcSZkPnyf)
+
 
 ![](img/bb8afce3550355713a7c7046ece0346d.png)
 

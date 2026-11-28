@@ -1,6 +1,6 @@
 # 20天筹办千人峰会，我们在死磕什么？
 
-> 来源：[https://d16rg8unadx.feishu.cn/docx/U6xfdaghWokDgGx6JhBc18uDnyY](https://d16rg8unadx.feishu.cn/docx/U6xfdaghWokDgGx6JhBc18uDnyY)
+
 
 你好，我是XXX，00后，隶属于龙哥团队，担任业务助手，同时也是此次活动的总负责人。
 

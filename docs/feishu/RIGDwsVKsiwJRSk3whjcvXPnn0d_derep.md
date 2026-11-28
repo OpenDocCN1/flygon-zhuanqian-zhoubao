@@ -1,6 +1,6 @@
 # 全职妈妈逆袭：单月涨粉2万，收益破万二
 
-> 来源：https://ai.feishu.cn/docx/G475dLHr9o8mYsxUfQyctNRinjf
+
 
 # 一、先致谢，再晒单：这个月，我真的突围了
 

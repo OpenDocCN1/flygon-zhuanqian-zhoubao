@@ -1,6 +1,6 @@
 # 飞书多维表格全攻略：新手进阶宝典
 
-> 来源：[https://ucnxt6oajyqe.feishu.cn/docx/Muitd9l0joGaLwx7AsIctDvmntc](https://ucnxt6oajyqe.feishu.cn/docx/Muitd9l0joGaLwx7AsIctDvmntc)
+
 
 > 送福利~
 

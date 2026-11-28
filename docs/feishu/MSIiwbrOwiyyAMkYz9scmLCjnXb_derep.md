@@ -1,6 +1,6 @@
 # 零基础30天，AI健康书单如何跑出4万GMV
 
-> 来源：https://ccnp2mlzo7ik.feishu.cn/docx/DQUQdrNrsoiwSxxWi1mca9WwnAe
+
 
 ## 一、30天逆袭：一个新手的带货成绩单
 

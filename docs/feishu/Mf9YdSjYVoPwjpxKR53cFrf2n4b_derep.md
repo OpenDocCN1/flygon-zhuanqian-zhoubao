@@ -1,6 +1,6 @@
 # 数字人口播带货：从单号变现到工作室组建
 
-> 来源：[https://yb449hin5g.feishu.cn/docx/Mf9YdSjYVoPwjpxKR53cFrf2n4b](https://yb449hin5g.feishu.cn/docx/Mf9YdSjYVoPwjpxKR53cFrf2n4b)
+
 
 各位好，我是@攀登者，赚钱合伙人，同时也是数字人领域的教练，正在跟随小林老师参加第8期“AI之心”写作营。
 

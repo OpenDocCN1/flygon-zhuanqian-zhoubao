@@ -1,6 +1,6 @@
 # 28 人全员完赛，我只用了 4 个服务法子
 
-> 来源：[https://mynhkbykqf.feishu.cn/docx/NlB9d1l9GoIplCxY5TAcdmTinlZ](https://mynhkbykqf.feishu.cn/docx/NlB9d1l9GoIplCxY5TAcdmTinlZ)
+
 
 你好，我是老朱，赚钱社区编号 13775，在这里第三个年头了。
 
