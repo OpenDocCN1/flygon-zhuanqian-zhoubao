@@ -1091,6 +1091,7 @@
 +   [摒弃铁饭碗，AI代写BP让我在拼多多月入过万](WaXxd540ooPfLGxxDdGci4DenOf_derep.md)
 +   [半个月破两万GMV：我的数字人变现实战复盘](WaYvdxCUuoGwArxehp5cHp5tn6e_derep.md)
 +   [零门槛实操！Deforum“瞬息全宇宙”穿越视频制作手册](WbFVdvGkAoo38ZxDumwclWEynRg_derep.md)
++   [WorkBuddy联手即梦仿拍高赞短片](WbcdwwlVdiW6Ptk9FNqcA94hnCf_derep.md)
 +   [2025年AI应用：四个突破人类认知局限的路径](WbyYwh7WzibzdGksIaocTI2Tnie_derep.md)
 +   [3个月，10年设计经验沉淀为专属AI Skills：虚拟电商与👸号全接管（附搭建流程）](WcLBwY5jSiXz6jkfVfjc1DbHnDg_derep.md)
 +   [Scaling Laws：大模型变聪明的底层规则](WfyGdKobtosf6Yxh7yvcnsv7nNf_derep.md)
