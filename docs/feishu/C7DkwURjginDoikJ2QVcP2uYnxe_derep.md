@@ -1,6 +1,6 @@
 # AI+IP创业实录：两年从零做到300万营收，全网70万粉丝
 
-来源：[https://ai.feishu.cn/docx/S2xvdatLEoJ2MwxZYWWcNL9InIb](https://ai.feishu.cn/docx/S2xvdatLEoJ2MwxZYWWcNL9InIb)
+
 
 各位好，我叫林文冠，创办了必火AI，在AI赚钱私塾里也是实践者之一。
 

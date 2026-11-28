@@ -1,6 +1,6 @@
 # 30天涨粉破万，AIP账号零基础实操指南
 
-来源：[https://yf4niapxuw.feishu.cn/docx/XmVXdzb0aoP4aAx5LU2coOLYnyU](https://yf4niapxuw.feishu.cn/docx/XmVXdzb0aoP4aAx5LU2coOLYnyU)
+
 
 大家好，我是XXX。
 

@@ -1,6 +1,6 @@
 # 零基础小白做📕虚拟产品，行动营助我变现3000+
 
-来源：[https://my.feishu.cn/docx/CecDdpOtmoLY2IxvaD8cUeEynnK](https://my.feishu.cn/docx/CecDdpOtmoLY2IxvaD8cUeEynnK)
+
 
 **纯素人零基础**，参加一场行动营后实现**3000+**变现，目前日均收入过**100+**。
 

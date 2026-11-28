@@ -1,6 +1,6 @@
 # 首次当领队，结业率登顶：我的赚钱行动复盘
 
-来源：[https://rnug6vsiu1.feishu.cn/docx/Qw1Fd95rxol3FSxAlwQcDmB9neJ](https://rnug6vsiu1.feishu.cn/docx/Qw1Fd95rxol3FSxAlwQcDmB9neJ)
+
 
 大家好，我是朱老师，许久未聊。本次想跟大家分享一下我在十月份“赚钱行动03期”里担任领队的亲身经历。首先要感谢龙哥搭建的“AI龙哥盟”平台，也要感谢闲在给予我的这个机会。
 

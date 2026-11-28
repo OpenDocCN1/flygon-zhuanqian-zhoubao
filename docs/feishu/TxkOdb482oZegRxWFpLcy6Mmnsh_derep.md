@@ -1,6 +1,6 @@
 # 90后五个月赚钱：从AI零基础到三重身份，如何拿下十万收入
 
-来源：https://dqdrtbhhl9a.feishu.cn/docx/TxkOdb482oZegRxWFpLcy6Mmnsh
+
 
 ### 一、敞开心扉，开启AI自我重构之旅
 

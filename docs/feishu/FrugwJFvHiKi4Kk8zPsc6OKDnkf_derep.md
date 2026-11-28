@@ -1,6 +1,6 @@
 # AIP自媒体0-1起号全攻略：一个月涨粉两万，五位数变现实操手册
 
-来源：[https://r1t27dy36n4.feishu.cn/docx/GTgEdzaCMogqAExCv4EcMB2anud](https://r1t27dy36n4.feishu.cn/docx/GTgEdzaCMogqAExCv4EcMB2anud)
+
 
 你好，我是XXX。短短一个月之前，我还是自媒体领域的新人；如今全平台粉丝已突破两万，变现收入进入五位数，单条广告最高曾拿到1800元。作为毕业仅一年、从前当过教师、月薪四千的普通青年，这个成绩已经超越了以往的固定薪水。
 

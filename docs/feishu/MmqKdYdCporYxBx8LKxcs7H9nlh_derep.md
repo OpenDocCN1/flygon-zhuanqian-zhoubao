@@ -1,6 +1,6 @@
 # 赚钱卡壳？普通人最容易掉进的18个认知坑
 
-来源：https://gqo8exltxkf.feishu.cn/docx/MmqKdYdCporYxBx8LKxcs7H9nlh
+
 
 这期邀请到的分享嘉宾叫小七，99年深圳本地人，2021年大学毕业，目前走的是自由职业路线。
 

@@ -1,6 +1,6 @@
 # 宝爸AI教育副业半年赚钱：10万+变现实录
 
-来源：[https://vcn6xxxe60r1.feishu.cn/docx/OUp9d5OsrouZdRxSGW9cnQHWnce](https://vcn6xxxe60r1.feishu.cn/docx/OUp9d5OsrouZdRxSGW9cnQHWnce)
+
 
 上次在朋友圈发长文，已经是276天前的事了。这半年，我把业余时间都用来钻研“AI+教育”副业，试图找到敲开这扇门的方法。
 

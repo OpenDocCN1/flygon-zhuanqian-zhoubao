@@ -1,6 +1,6 @@
 # AI 视频起号实操：Claude Code + MCP 打造油管爆款
 
-来源：https://dxr9qmoialm.feishu.cn/docx/SnredfvrboHvaKxHqWRcAzzanns
+
 
 各位好，我是XXX。加入赚钱行动家社群也将近两个月。此前在字节跳动等头部互联网企业任职，并在国资央企累计了十五年以上的互联网与云计算从业经验，涵盖 IaaS、PaaS、SaaS、公有云、混合云、容器、微服务以及人工智能应用等方向。目前专注于 AI 企业培训、AI 编程及出海落地，希望将 AI 真正落地，赋能有需要的客户，实现降本增效。
 

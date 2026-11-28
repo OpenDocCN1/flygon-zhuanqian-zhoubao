@@ -1,6 +1,6 @@
 # AI变现异常值案例库（第1期）
 
-来源：https://ry5hwpuf7b.feishu.cn/docx/LLvLdO3s8oHRoTxniOscOKDanEd
+
 
 本期带来5个方向、10个真实案例，为副业项目提供灵感参考。
 

@@ -1,6 +1,6 @@
 # 一年AI教育随想：伦理、组局与新关系
 
-来源：https://m5duxfuldp.feishu.cn/docx/AS5XdeCfso8BonxH6AEc5m45nNe
+
 
 大家好，我是XXX。我负责“AI 之心”相关项目，同时也担任“AI+教育与资料整理、信息搜索行动营”的教练。
 

@@ -1,6 +1,6 @@
 # 裸辞90天，百余简历杳无音信：AI+PPT让我首单试稿即中
 
-来源：[https://my.feishu.cn/docx/Cnt8dp6yxogHBAxRAXec5k01nOc](https://my.feishu.cn/docx/Cnt8dp6yxogHBAxRAXec5k01nOc)
+
 
 ![](img/ea49fc77737b4923b59422b27a4d1c18.png)
 

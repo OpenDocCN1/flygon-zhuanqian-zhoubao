@@ -1,6 +1,6 @@
 # Claude Code 一个月实战：AI 训练营踩坑避雷全记录
 
-来源：https://rizt54v3rsw.feishu.cn/docx/PJIJd3N61ofBU8xODXVccBeMnFg
+
 
 过去一个月，我跟着 AI 编程训练营用 Claude Code 完成了从页面制作到线上部署的全流程，全程 AI 协作。我是XXX，主攻 AI 编程与智能体方向。
 

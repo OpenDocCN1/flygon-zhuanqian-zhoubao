@@ -1,6 +1,6 @@
 # 新手首办32人局，到座率竟达88.88%
 
-来源：[https://nxtg2bp4owz.feishu.cn/docx/UcJKdyd3loKPZLxIcLzcSra3nKc](https://nxtg2bp4owz.feishu.cn/docx/UcJKdyd3loKPZLxIcLzcSra3nKc)
+
 
 大家好，我是泰勒匠，一位90后宝爸，立志在AI时代正向影响500万人。经历十年职场生涯，公司现金流紧张，频繁降薪裁员。人工智能大模型今年爆发，我做出判断：与其等待被淘汰，不如主动拥抱变革，抓住时代机遇。
 

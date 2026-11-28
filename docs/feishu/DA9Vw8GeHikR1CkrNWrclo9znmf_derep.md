@@ -1,6 +1,6 @@
 # 用 Cursor 快速搭建 AI 心值榜，全程零门槛
 
-来源：[https://lacbnuivxb9.feishu.cn/docx/C3tydIfHWoOG0WxmIONcsfodnzh](https://lacbnuivxb9.feishu.cn/docx/C3tydIfHWoOG0WxmIONcsfodnzh)
+
 
 各位好，我是XXX，AI 龙哥盟联合创始人，西安线下分享会嘉宾，AI 翻唱实战营首席教练，同时负责赚钱行动系统。
 

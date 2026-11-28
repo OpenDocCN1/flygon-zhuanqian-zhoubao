@@ -1,6 +1,6 @@
 # AI赛博机车图：抢占极早期流量红利
 
-来源：https://ry5hwpuf7b.feishu.cn/docx/WZxLdRYwZoX7kpxtH7qcCmMFnne
+
 
 你好，我是XXX。
 

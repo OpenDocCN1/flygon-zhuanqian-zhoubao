@@ -166,7 +166,7 @@ New Domain
 
 ```
 &quot;&quot;&quot;
-作者：miracleeliu
+
 日期：2025年08月06日
 &quot;&quot;&quot;
 from flask import Flask, request
@@ -390,7 +390,7 @@ Gewechat 采用“协议逆向 + 客户端行为模拟”的混合思路，通�
 
 ```
 &quot;&quot;&quot;
-作者：miracleeliu
+
 日期：2025年07月23日
 &quot;&quot;&quot;
 import torch
@@ -459,7 +459,7 @@ class IntentClassifier(nn.Module):
 
 ```
 &quot;&quot;&quot;
-作者：miracleeliu
+
 日期：2025年07月26日
 &quot;&quot;&quot;
 from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
@@ -1067,7 +1067,7 @@ RAGFlow 支持 OpenAI 风格 API，所以它的调用方式跟大模型 API 基�
 &quot;&quot;&quot;
 LLM客户端工具类
 封装OpenAI风格API调用，支持智能回复生成
-作者：miracleeliu
+
 日期：2025年08月10日
 &quot;&quot;&quot;
 from openai import OpenAI

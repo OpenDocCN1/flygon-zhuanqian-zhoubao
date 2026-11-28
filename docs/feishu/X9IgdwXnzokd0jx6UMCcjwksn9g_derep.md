@@ -1,6 +1,6 @@
 # 带货短视频制作助手即将公测
 
-来源：[https://d16rg8unadx.feishu.cn/docx/X9IgdwXnzokd0jx6UMCcjwksn9g](https://d16rg8unadx.feishu.cn/docx/X9IgdwXnzokd0jx6UMCcjwksn9g)
+
 
 ![](img/0d7966b0771f228ff6947e5ae3a8dc65.png)
 

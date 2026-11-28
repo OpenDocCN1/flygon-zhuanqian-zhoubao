@@ -1,6 +1,6 @@
 # 全自动人工智能早报系统，零代码搭建指南
 
-来源：https://drwnsc5veu.feishu.cn/docx/Mc7LdCeTVoOyiex6q1Kc98PYnQh
+
 
 大家好，我叫小林，隶属于元Coding，本次案例由成员苍何完成。
 

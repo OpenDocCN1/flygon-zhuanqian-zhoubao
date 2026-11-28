@@ -1,6 +1,6 @@
 # 我用一个月的实战成绩，谈下了三万人高校，并把AI设计课开进了大学
 
-来源：[https://my.feishu.cn/docx/OHH4dbyr6oDXB0xPjnRcBKE5nhb](https://my.feishu.cn/docx/OHH4dbyr6oDXB0xPjnRcBKE5nhb)
+
 
 # AI设计实战一个月，我拿下三万人高校，把课开进了大学
 

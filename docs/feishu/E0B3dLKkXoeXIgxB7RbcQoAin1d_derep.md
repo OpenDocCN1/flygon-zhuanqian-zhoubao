@@ -1,6 +1,6 @@
 # AI企业内训：千亿级蓝海机遇
 
-来源：https://d16rg8unadx.feishu.cn/docx/E0B3dLKkXoeXIgxB7RbcQoAin1d
+
 
 今天我要为大家深度剖析一个即将爆发的千亿级新领域——企业人工智能培训。生成式人工智能浪潮下，这个赛道正迎来前所未有的发展窗口。
 

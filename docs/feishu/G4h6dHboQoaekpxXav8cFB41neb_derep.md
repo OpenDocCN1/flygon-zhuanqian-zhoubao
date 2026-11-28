@@ -1,6 +1,6 @@
 # Obsidian + Claude Code：我把👸号从“周更”改成“日更”的完整方法
 
-来源：https://my.feishu.cn/docx/G4h6dHboQoaekpxXav8cFB41neb
+
 
 过去一周只能产出一篇，如今订阅号和视频号都能每日更新，甚至靠接代写活儿多赚了两千块。中间的关键，就是一套内容生产线。
 

@@ -117,7 +117,7 @@
 
 推荐语定稿后，先用手机预览一遍，确认没有异常再点发布。
 
-原文链接：https://mp.weixin.qq.com/s/LpQdjjTiq4tSnA4CIYFQ5A
+
 
 好了，这篇《借助DeepSeek辅助IP做自媒体内容》的教程就讲完了，你掌握了吗？
 

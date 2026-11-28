@@ -1,6 +1,6 @@
 # N8N 入门指南：自动化 AI 日报，🛰️群一键分发
 
-来源：https://ult16lvzhl.feishu.cn/docx/HD0MdchUvoOa0NxTe9pcecHynCf
+
 
 各位朋友好，我是XXX，长期钻研 RPA 与人工智能领域，担任赚钱优秀志愿者及教练，同时也是《风变》AI 编程讲师。之前几个月，我主要研究 AI 编程和智能体，用 AI 代码做了几个网站；近期则把重心放在了当下很火的 N8N 上。
 

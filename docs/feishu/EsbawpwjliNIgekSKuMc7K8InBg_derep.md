@@ -1,6 +1,6 @@
 # 零代码起步，两个月在📕卖AI虚拟产品月入过万
 
-来源：[https://ecnl4mhx3j74.feishu.cn/docx/L8FCdUhzFoadDcxC9CQcjmW7nPf](https://ecnl4mhx3j74.feishu.cn/docx/L8FCdUhzFoadDcxC9CQcjmW7nPf)
+
 
 AI龙哥盟 · 2月📕领航训练营  
 2周打通 · 盈利超1.3万 · 付费买家580+

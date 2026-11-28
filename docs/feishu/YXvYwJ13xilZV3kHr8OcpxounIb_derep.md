@@ -1,6 +1,6 @@
 # 20小时，零代码用Claude Code做出X平台AI信息采集器
 
-来源：https://d16rg8unadx.feishu.cn/docx/N3wpd9p67oUS9AxGRklcLCacnse
+
 
 # 上周，业余时间我用 Claude Code 开发了一款 X 平台 AI 信息自动采集器
 

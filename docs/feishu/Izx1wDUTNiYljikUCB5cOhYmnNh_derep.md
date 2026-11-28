@@ -1,6 +1,6 @@
 # 零技术背景，地产老兵8个月跨界成AI企培讲师的实战笔记
 
-来源：https://ai.feishu.cn/docx/XIx4dTtIXoPNXGxGhhRcOOLynlb
+
 
 我是XXX。
 

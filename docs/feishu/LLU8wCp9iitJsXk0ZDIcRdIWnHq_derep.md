@@ -1,6 +1,6 @@
 # N8N 与 Coze 联手：AI 👸号全自动写作流，7 天实战复盘
 
-来源：https://ocnh25sxi8ai.feishu.cn/docx/IenPdkndho3yAhxUed9cHuCUnfg
+
 
 大家好，我是工作流实践者小鱼。
 

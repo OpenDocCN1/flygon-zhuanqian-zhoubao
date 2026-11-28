@@ -1,6 +1,6 @@
 # 小绿书30天实战复盘：零基础也能出爆款，月入过千不是梦
 
-来源：[https://g9b7q6p1o2.feishu.cn/docx/PKFxdJmd1okREQxOKhqcrOcPngc](https://g9b7q6p1o2.feishu.cn/docx/PKFxdJmd1okREQxOKhqcrOcPngc)
+
 
 👸号里正悄悄兴起一种轻图文玩法，大家管它叫小绿书。这个赛道目前正处于流量窗口期，红利非常可观。我们用一个保险垂直账号实战了整整30天，战绩如下：5篇阅读量破10万，11篇突破5万，22篇过万。30天累计阅读量达到204.7万，日均约6.8万，其中96.17%全部来自平台算法推荐，如图
 

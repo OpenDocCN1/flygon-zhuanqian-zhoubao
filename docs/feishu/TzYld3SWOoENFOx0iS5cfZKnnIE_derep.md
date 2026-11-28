@@ -1,6 +1,6 @@
 # AI 工具测评👸号：从0到1的运营手册（赚钱圈专属）
 
-来源：https://my.feishu.cn/docx/TzYld3SWOoENFOx0iS5cfZKnnIE
+
 
 我是XXX，平时从事AI产品经理工作，同时也是赚钱行动家、星火师，全网粉丝约40万，长期专注AI工具实测。
 

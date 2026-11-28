@@ -1,6 +1,6 @@
 # 📕虚拟资料复盘：休整两月复出，半月收益近5K，单月突破1万
 
-来源：https://gcnybv5w122h.feishu.cn/docx/ZDXxdbL1kohJpFxaWkxcuJeMn4e
+
 
 先向龙哥以及AI龙哥盟平台致谢，同时也要感谢卡尔老师、教练与助教的陪伴。
 

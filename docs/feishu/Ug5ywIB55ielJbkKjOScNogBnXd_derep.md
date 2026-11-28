@@ -1,6 +1,6 @@
 # 首秀就分享给70位大佬？我的AI智能体分享会复盘
 
-来源：https://zi49mrmlbna.feishu.cn/docx/PMtDdb1gUou0a0xSyHlcOHSgnuI
+
 
 我是盼君，一名专注AI技术落地与经验分享的AI编程爱好者。目前，我正在深耕RPA（机器人流程自动化）、AI智能体与AI编程的融合领域，致力于把前沿技术转化为可落地的生产力。
 

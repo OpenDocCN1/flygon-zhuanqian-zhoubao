@@ -1,12 +1,12 @@
 # 7天实测：Hermes 搭建 Telegram 全自动 AI 情报站
 
-来源：[https://aaf55djl41.feishu.cn/docx/L56Wdpx0doNQhcxN7yqcykognUc](https://aaf55djl41.feishu.cn/docx/L56Wdpx0doNQhcxN7yqcykognUc)
+
 
 # 3个项目，7天专测，Hermes 的实测发现
 
 # 第四章：案例二｜Telegram 无人值守 AI 情报站（第 3–5 天）
 
-作者：一只阿木木
+
 
 > 💬 阿木木说：前两天，我们见证了技能的诞生与首次复用。那两天我始终在场，下达任务、观察执行、记录数据。从第 3 天起，我选择退后。我要搭建一套自动化流水线，让 Hermes 在我入睡后自主运转，每天早上 8:30 把 AI 情报推送到 Telegram。未来 3 天，完全无人值守，我不干预任何一次执行。本章记录的，就是 Agent 独立运作时的真实情况——做得对的，也做错的。
 

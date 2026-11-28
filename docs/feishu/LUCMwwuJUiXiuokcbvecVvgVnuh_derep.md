@@ -1,6 +1,6 @@
 # 🛰️读书笔记自动化入库：Skills + Obsidian 实操 SOP
 
-来源：https://aaf55djl41.feishu.cn/docx/X9X8dah5vod7oIxQ7BMcMvm1nde
+
 
 文：一只阿木木
 

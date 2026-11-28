@@ -1,6 +1,6 @@
 # AI 创业趋势深度解读
 
-来源：[https://drwnsc5veu.feishu.cn/docx/Zc22dXlQbojFX5xwObncYhXEn8b](https://drwnsc5veu.feishu.cn/docx/Zc22dXlQbojFX5xwObncYhXEn8b)
+
 
 各位好，我是XXX。近段时间，我陆续参加了多家互联网大厂及投资机构的线下交流会，从中汲取了许多启发。
 

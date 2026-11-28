@@ -1,6 +1,6 @@
 # 裁员后转行带货，8个月成交额突破百万
 
-来源：https://my.feishu.cn/docx/ZoI2dX7EdodwxWxXvnNcfAwqnIg
+
 
 你好，我是XXX。
 

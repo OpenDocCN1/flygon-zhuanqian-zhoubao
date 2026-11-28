@@ -1,6 +1,6 @@
 # 腾讯元宝AI全攻略：提示词实操与👸号写作指南
 
-来源：https://e0gtie917z1.feishu.cn/docx/NN9HdmLxCoRC0txRbGFc8RSSnwc
+
 
 你好，我是XXX，曾在“赚钱”担任AI提示词与👸号AIP的首席教练，专注新手友好的AI实操教学。
 

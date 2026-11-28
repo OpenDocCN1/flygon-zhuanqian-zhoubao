@@ -1,6 +1,6 @@
 # 50岁妈妈靠AI代写月入过万，真实故事拆解
 
-来源：https://j1ohuigiiff.feishu.cn/docx/V4D1dF3uToKsylxwT9PcTjsynqf
+
 
 # 00丨起源：我是XXX之路的
 

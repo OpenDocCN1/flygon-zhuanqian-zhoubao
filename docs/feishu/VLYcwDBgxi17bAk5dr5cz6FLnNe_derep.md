@@ -1,8 +1,8 @@
 # 小龙虾 OpenClaw 实战：6 套自媒体工作流，👸号视频朋友圈统统搞定
 
-来源：https://my.feishu.cn/docx/VriMdzgEWoWXH9xscKlcpovhnEc
 
-作者：行者，专注 AI 视频与个人 IP 构建，AI 视频及绘画主讲师，北影节 AIGC 获奖者。✨
+
+
 
 入手 OpenClaw（小龙虾）后，不少人用两天就搁置。
 

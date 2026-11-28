@@ -1,6 +1,6 @@
 # 90%结业率复盘：多期绘画航线领队与写真教练实战总结
 
-来源：[https://wq32eyd5cdf.feishu.cn/docx/Wj0Cd9XmUoEfVuxQb56cyBT1nIg](https://wq32eyd5cdf.feishu.cn/docx/Wj0Cd9XmUoEfVuxQb56cyBT1nIg)
+
 
 各位好，我是XXX。正在跟随小林老师参加第七期“AI之心”写作营。本文回顾我多次担任赚钱行动绘画航线领队，以及一次担任AI肖像摄影教练的经历，试图从组织者与指导者的双重视角，给大家提供一些不同于常规的启发。
 

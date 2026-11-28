@@ -278,7 +278,7 @@ git clone https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite 
 
 ```
 标题：//div[@class=&quot;article&quot;]/h1/text() → 爬虫入门
-作者：//p[@class=&quot;author&quot;]/text() → 作者：小明
+
 时间：//p[@class=&quot;time&quot;]/text() → 2025-08-21
 链接：//div[@class=&quot;article&quot;]/a/@href → /detail/123
 

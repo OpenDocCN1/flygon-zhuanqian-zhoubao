@@ -28,7 +28,7 @@
 # Role: 律例文写作助手
 
 ## Profile:
-作者：T
+
 模型：Chatgpt4.0
 语言：中文
 

@@ -1,6 +1,6 @@
 # 离开大厂十五载，我转身做AI个体创业
 
-来源：[https://guhy6yopwd.feishu.cn/docx/KbDWdhIDaoQGwQxKLVccREXjnvd](https://guhy6yopwd.feishu.cn/docx/KbDWdhIDaoQGwQxKLVccREXjnvd)
+
 
 大家好，我是XXX，聚焦大健康赛道下的鼻腔健康细分领域，也是AI赚钱项目的创始合伙人。我和太太、孩子一家三口都被鼻炎困扰。亲身经历鼻塞带来的痛苦，让我对帮助同样受鼻腔问题困扰的人，产生了强烈的使命感。脱离职场自主创业已有两年多，期间我深耕鼻炎调理，也逐步形成了一套自己的方法论。
 

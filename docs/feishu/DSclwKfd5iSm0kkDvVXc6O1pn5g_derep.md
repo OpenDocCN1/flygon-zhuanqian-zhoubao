@@ -214,7 +214,7 @@ services:  # 定义服务列表
 ```
 image: evil0ctal/douyin_tiktok_download_api  # 使用的 Docker 镜像
 
-来源：Docker Hub 上的公共镜像
+
 功能：抖音/TikTok 视频下载 API
 ```
 

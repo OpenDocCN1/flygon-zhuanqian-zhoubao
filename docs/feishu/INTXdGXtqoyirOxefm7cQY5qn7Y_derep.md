@@ -1,6 +1,6 @@
 # 深圳AI赚钱局友会：教育赛道复盘
 
-来源：[https://tvlss988u9r.feishu.cn/docx/INTXdGXtqoyirOxefm7cQY5qn7Y](https://tvlss988u9r.feishu.cn/docx/INTXdGXtqoyirOxefm7cQY5qn7Y)
+
 
 各位好，我是XXX，初创合伙人，深圳本地。上周六，我在深圳与一群志同道合的赚钱伙伴面基。这是我主持的首期线下赚钱会谈复盘。网上再热络，也不如当面碰撞一次来得真实。下面就来聊聊，这次线下见面擦出了怎样的火花。
 

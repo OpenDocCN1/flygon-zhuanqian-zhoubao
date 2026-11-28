@@ -1,6 +1,6 @@
 # 一个人用AI跑通电商：30天变现超3万的实战拆解
 
-来源：https://tzg4mojpyk.feishu.cn/docx/NUd1doSlQoOqPkxBHc7cyBRunze
+
 
 我是XXX，赚钱初创项目合伙人。
 

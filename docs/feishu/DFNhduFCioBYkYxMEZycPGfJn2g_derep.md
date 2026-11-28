@@ -1,6 +1,6 @@
 # 2026 普通人AI零起点学习指南
 
-来源：[https://metaturing.feishu.cn/docx/DFNhduFCioBYkYxMEZycPGfJn2g](https://metaturing.feishu.cn/docx/DFNhduFCioBYkYxMEZycPGfJn2g)
+
 
 ![](img/af200d71133d4e0693d5c6987c95604f.png)
 

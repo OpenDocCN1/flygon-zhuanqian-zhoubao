@@ -1,6 +1,6 @@
 # AI短视频获客，效率提升千倍
 
-来源：[https://esouqpttmy.feishu.cn/docx/BG55duLUpo3jSSx5E7NclQc5nmh](https://esouqpttmy.feishu.cn/docx/BG55duLUpo3jSSx5E7NclQc5nmh)
+
 
 各位好，我是XXX，主攻AI数字人营销获客与带货实操训练。
 

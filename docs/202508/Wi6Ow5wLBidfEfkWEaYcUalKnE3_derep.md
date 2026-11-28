@@ -195,7 +195,7 @@ git clone https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite 
 
 # 爬虫入门
 
-作者：小明
+
 
 2025-08-21
 
@@ -213,7 +213,7 @@ XPath 是一种路径语言，在 HTML 当中查找元素，就跟用文件夹�
 
 ```
 标题：//div[@class="article"]/h1/text() → 爬虫入门
-作者：//p[@class="author"]/text() → 作者：小明
+
 时间：//p[@class="time"]/text() → 2025-08-21
 链接：//div[@class="article"]/a/@href → /detail/123
 

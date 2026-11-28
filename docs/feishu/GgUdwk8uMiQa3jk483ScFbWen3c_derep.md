@@ -1,6 +1,6 @@
 # AI 副业九个月实录：从职场迷茫到月入四千
 
-来源：[https://gv1xx0fyxct.feishu.cn/docx/YXyHdxhXmoS6BwxFQKUcDEHPnZd](https://gv1xx0fyxct.feishu.cn/docx/YXyHdxhXmoS6BwxFQKUcDEHPnZd)
+
 
 各位好，我是XXX。白天在一家外企担任技术经理，业余时间专注 RPA 与 AI 智能体副业，同时也是 AI 赚钱社群的合伙人。今天想和大家聊聊我入局副业以来的真实经历和收获，希望能给正处于副业起步阶段的朋友一些启发。
 

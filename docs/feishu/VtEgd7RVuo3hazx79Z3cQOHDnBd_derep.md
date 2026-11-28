@@ -1,6 +1,6 @@
 # 零基础网吧学 SD，半年变现五位数
 
-来源：https://hsrz6vlc68.feishu.cn/docx/VtEgd7RVuo3hazx79Z3cQOHDnBd
+
 
 各位好，我叫湾湾。我是XXX会的嘉宾，也是龙哥商业 IP 课程“林潘战队”的操盘手成员之一。过去一年，我在 AI 绘画赛道依托 SD 团队实现了 30 万的营收，个人分润同样突破五位数。
 

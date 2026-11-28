@@ -1,6 +1,6 @@
 # 📕爆款笔记批量采集，无需RPA也能轻松搭建
 
-来源：https://svox0dxsvym.feishu.cn/docx/ZkdpdBtxZocTRfxVuCucJbV5nGh
+
 
 我是XXX，长期研究自动化流程与AI应用，专注分享RPA、智能体及编程类提效方法。
 

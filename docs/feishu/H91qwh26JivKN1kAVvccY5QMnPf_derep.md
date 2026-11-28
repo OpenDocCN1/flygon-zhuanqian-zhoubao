@@ -1,6 +1,6 @@
 # Seedream 4.0双榜夺冠！4K超清实测，八大场景全拆解（附提示词）
 
-来源：https://jrnoijjrwm.feishu.cn/docx/DTkrdZou4ocgfzxMe78cCKwHn0b
+
 
 当下的AI绘图领域，竞争程度堪比外卖平台的价格战，新模型层出不穷，让人应接不暇。
 

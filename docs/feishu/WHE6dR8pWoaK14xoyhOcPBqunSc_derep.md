@@ -1,6 +1,6 @@
 # 2024 AI赚钱全复盘：一年跨越，从打工仔到公司股东
 
-来源：https://yb449hin5g.feishu.cn/docx/WHE6dR8PwoaK14xoyhOcPBqunSc
+
 
 大家好，我是攀登者，赚钱行动家，此前已拿下9颗AI之心。
 

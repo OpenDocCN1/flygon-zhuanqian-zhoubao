@@ -1,6 +1,6 @@
 # AI编程实战：零代码门槛做油管资料库，📕虚拟产品一个月变现3000+
 
-来源：https://egtmutdg24.feishu.cn/docx/L2ncdBFUhoVDEMxJBp2cNtuqnPc
+
 
 大家好，我是XXX。曾在上市公司任职程序员，后来辞职全职投入 AI，主要使用 Claude Code 等 AI 编程工具开发，致力于在 AI 时代打造一人公司，做出世界级产品。
 

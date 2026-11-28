@@ -1,6 +1,6 @@
 # AI企业内训实操全攻略：新手半年变现7W+，我是如何零基础切入的
 
-来源：[https://my.feishu.cn/docx/OmnAdoNGVowwwbxVoK8c8OBCnHc](https://my.feishu.cn/docx/OmnAdoNGVowwwbxVoK8c8OBCnHc)
+
 
 你好，我是XXX。
 

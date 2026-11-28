@@ -1,8 +1,8 @@
 # 村小毕业展：AI 让孩子对话 28 岁的自己
 
-来源：[https://qtemsobxya.feishu.cn/docx/IR6jdTFtqoiohUxjPMGcS9Gnnve](https://qtemsobxya.feishu.cn/docx/IR6jdTFtqoiohUxjPMGcS9Gnnve)
 
-作者：分众美丽小学前校长王珂
+
+
 
 前言：美小学的办学模式，与美国的特许学校（charter school）颇为接近。它仍是政府出资的公立性质，学生可就近免费入学；但在课程安排、教学方式、校务管理上享有更大自主空间，能够尝试创新的教育模式，招聘教师也不受传统限制。
 

@@ -1,6 +1,6 @@
 # AI绘画×ChatGPT：零基础也能玩转AI摄影
 
-来源：https://afvaywpgyr.feishu.cn/docx/ZNcHdfCtLo3etPxaCZicKUlQnch
+
 
 # 1.绘画和摄影怎么联系？
 

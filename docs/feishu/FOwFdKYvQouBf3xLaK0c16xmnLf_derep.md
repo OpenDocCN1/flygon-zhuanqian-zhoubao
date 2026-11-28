@@ -1,6 +1,6 @@
 # 数字人带货月GMV破百万：从操盘手到独立创业者的真实复盘
 
-来源：https://bvy5x0r419v.feishu.cn/docx/FOwFdKYvQouBf3xLaK0c16xmnLf
+
 
 # 一、创业初期的迷茫
 

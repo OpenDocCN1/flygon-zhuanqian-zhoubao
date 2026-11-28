@@ -1,6 +1,6 @@
 # AI时代风口：我靠这个👸号半年赚近5万
 
-来源：[https://n385jfibvu.feishu.cn/docx/YDzedsJ7voqw8Qx0MBachjnfnLf](https://n385jfibvu.feishu.cn/docx/YDzedsJ7voqw8Qx0MBachjnfnLf)
+
 
 我是XXX，长期专注智能内容创作，在自媒体圈里算是个老玩家了。
 

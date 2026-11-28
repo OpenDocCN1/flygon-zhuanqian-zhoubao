@@ -1,6 +1,6 @@
 # 码农转PPT，首月千元单：双步指令法
 
-来源：https://my.feishu.cn/docx/BaZUdVLZgoU1D1xcLEXcibAenHh
+
 
 ![](img/0f2bbc44637af44f125292a103512a36.png)
 

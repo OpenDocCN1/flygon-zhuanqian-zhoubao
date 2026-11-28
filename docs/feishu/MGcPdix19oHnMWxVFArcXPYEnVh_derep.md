@@ -56,7 +56,7 @@
 
 这本书被誉为“一代新创业者的宣言”，是所有想打造有价值公司的人必读之作。
 
-来源：与必应对话，2023年7月4日
+
 
 参考链接：
 1. Amazon页面：https://www.amazon.com/Minimalist-Entrepreneur-Great-Founders-More/dp/0593192397
@@ -90,7 +90,7 @@ AI回复示例：
 
 你觉得这个章节有帮助吗？😊
 
-来源：与必应对话，2023年7月4日
+
 
 参考链接：
 1. 《极简创业者》书摘与笔记：https://aseemthakar.com/the-minimalist-entrepreneur-sahil-lavingia-book-summary-notes-review/

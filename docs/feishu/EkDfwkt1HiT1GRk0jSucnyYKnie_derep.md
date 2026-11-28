@@ -1,6 +1,6 @@
 # 笨鸟也能先飞：两个月近两万，AI图当赠品卖爆涂色笔
 
-原文链接：https://b1bjvcu0j47.feishu.cn/docx/IQcudtBo5oqq0XxaMU9cHVb9nrB
+
 
 # 一、 战绩先行：60天流水近两万，1125个订单
 

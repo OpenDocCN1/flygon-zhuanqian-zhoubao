@@ -1,6 +1,6 @@
 # AI视频爆款实操：300万播放，2000+变现
 
-来源：[https://jjtcnx4cb8.feishu.cn/docx/DjxwdWF7HoEKkYxFx1DcrnHbnqr](https://jjtcnx4cb8.feishu.cn/docx/DjxwdWF7HoEKkYxFx1DcrnHbnqr)
+
 
 你好，我是 C 妹。7月底，我制作了一条AI视频，全网播放量突破300万，涨粉两千多，变现一千多。
 
