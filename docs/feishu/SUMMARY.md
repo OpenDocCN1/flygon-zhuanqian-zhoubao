@@ -490,6 +490,7 @@
 +   [独立开发者为何都盯上了📕？零粉丝如何冷启动？| 深度复盘](Jmh6w1jHBiz3zNkwRGrcF6hln2f_derep.md)
 +   [机械专业零代码新生，如何靠 AI 编程打造注册用户破万的应用？](Jnydw5gheiXNoSkExTycgRZkn3d_derep.md)
 +   [AI 制作幻灯片全攻略：5 款工具实测与实操流程](JqJ5d9WJ8o3HsfxDX4Scf4vfnPb_derep.md)
++   [可复制文档](Jraaw3II9iJ0OwkjoudchJ1inmb.md)
 +   [3月AI企业培训复盘：从受邀授课到搭建共享库](JvmLdbRESoXebfxyCQ7cN7CInrb_derep.md)
 +   [前蚂蚁P9离职全职投身AI个体：我的13年复盘](Jwc6dsDiXoKQKpxRWbUcbgZ0nMb_derep.md)
 +   [一年逆袭：写作小白如何做到80W GMV工作室主理人](K036dW6c7ozlaUxnYzpcdzjEnme_derep.md)
