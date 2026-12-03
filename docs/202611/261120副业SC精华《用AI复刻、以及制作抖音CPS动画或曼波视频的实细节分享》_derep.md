@@ -2,9 +2,9 @@
 
 261120 副业 SC 精华
 
-整理：公众号懒人搜索（懒人专属群精选）
+整理：👸号懒人搜索（懒人专属群精选）
 
-懒人微信：lazyhelper1
+懒人🛰️：lazyhelper1
 
 ![](img/1ac72d6d3b5ff97708858d7f31f3a5ad_0_0.png)
 
@@ -279,7 +279,7 @@
 
 - 看圈子全部数字资产和上车门槛：https://lazyso.com/insider/
 
-认可价值、准备下场干活的，扫码加我微信 (lazyhelper1)
+认可价值、准备下场干活的，扫码加我🛰️ (lazyhelper1)
 
 备注：【实操上车】，不闲聊
 
@@ -287,4 +287,4 @@
 
 ![](img/1ac72d6d3b5ff97708858d7f31f3a5ad_11_1.png)
 
-微信：lazyhelper1
+🛰️：lazyhelper1

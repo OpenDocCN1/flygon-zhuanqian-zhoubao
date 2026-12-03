@@ -2,9 +2,9 @@
 
 261111 ｜ 副业 SC ｜ 精华
 
-整理来源：懒人搜索公众号 + 懒人专属群精选
+整理来源：懒人搜索👸号 + 懒人专属群精选
 
-微信：lazyhelper1
+🛰️：lazyhelper1
 
 ![](img/e3076c3adb99c7719b74b7531b9a2103_0_0.png)
 
@@ -448,11 +448,11 @@ VoxCPM2 能听懂口语化的音色说明，不必事先备一段参考音频去
 
 https://lazyso.com/insider/
 
-认同价值、准备好真下场的，扫码加我微信（lazyhelper1）
+认同价值、准备好真下场的，扫码加我🛰️（lazyhelper1）
 
 备注：【实操】，闲聊免了
 
-## 微信公号
+## 🛰️公号
 
 懒人搜索
 
@@ -460,4 +460,4 @@ https://lazyso.com/insider/
 
 ![](img/e3076c3adb99c7719b74b7531b9a2103_25_0.png)
 
-微信：lazyhelper1
+🛰️：lazyhelper1
