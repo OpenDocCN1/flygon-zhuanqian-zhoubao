@@ -486,6 +486,7 @@
 +   [AI设计变现一年，我提走了SU7 Ultra](Jgzlw9NByioQgyk8aN6cMt2ZnSe_derep.md)
 +   [N8N 新手避坑全攻略：老司机手把手入门指南](JhLYwtsj2iCYQskHf15c6tuYnmh_derep.md)
 +   [企业RAG落地：上下文才是真正的护城河](Jj8qwxC9UiYmyRkrKRDcZJE8nEe_derep.md)
++   [小红书虚拟产品四步实操指南（校订版）](JkJuwa1KqipFYPkQrRwcY8P3nkg.md)
 +   [零代码30天，3个小程序全上线：我的工具链与避坑指南](JkyWwn3wZi2izukAgsicWMPenMd_derep.md)
 +   [用AI提示词轻松搞定PPT高级封面](JmRndEY5PozR77xu0NgcXDB2nkd_derep.md)
 +   [独立开发者为何都盯上了📕？零粉丝如何冷启动？| 深度复盘](Jmh6w1jHBiz3zNkwRGrcF6hln2f_derep.md)
