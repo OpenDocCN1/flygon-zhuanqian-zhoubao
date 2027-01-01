@@ -48,6 +48,7 @@
 +   [龙哥赚钱周报 202609](docs/202609/README.md)
 +   [龙哥赚钱周报 202610](docs/202610/README.md)
 +   [龙哥赚钱周报 202611](docs/202611/README.md)
++   [龙哥赚钱周报 202612](docs/202612/README.md)
 +   [龙哥赚钱周报 AI 专题](docs/ai-zhuanti/README.md)
 +   [飞书文档](docs/feishu/README.md)
 +   [商机分析与软件方案](docs/shangji/README.md)
